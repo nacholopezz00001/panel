@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T19:25+00:00",
+ "generado": "2026-12-21T20:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 12,
-     "visitas_total": 849,
-     "visitas_7d": 849,
-     "publicados_7d": 12,
+     "publicaciones": 13,
+     "visitas_total": 851,
+     "visitas_7d": 851,
+     "publicados_7d": 13,
      "compartidos_7d": 0,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-21T18:27:00+00:00"
+     "visionado_medio_s": 4.4,
+     "actualizado": "2026-12-21T19:44:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T19:44:19+00:00",
+      "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
+      "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-21T14:42:38+00:00",
@@ -39,8 +53,8 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 42,
-      "alcance": 39,
+      "visitas": 44,
+      "alcance": 42,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -288,17 +302,17 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 4,
-     "visitas_recientes": 4089,
+     "visitas_recientes": 4246,
      "videos_recientes": 6,
-     "visitas_7d": 4089,
+     "visitas_7d": 4246,
      "publicados_7d": 6,
      "largos": 1,
      "a28": {
-      "visitas": 216,
-      "horas": 0.5,
-      "duracion_media_s": 13,
-      "porcentaje_visto": 46.2,
-      "sus_ganados": 0,
+      "visitas": 1163,
+      "horas": 15.9,
+      "duracion_media_s": 59,
+      "porcentaje_visto": 20.2,
+      "sus_ganados": 1,
       "sus_perdidos": 0
      },
      "horas_largos_365": 0.0,
@@ -312,8 +326,8 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 276,
-      "me_gusta": 2
+      "visitas": 434,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
@@ -348,8 +362,11 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 791,
-      "me_gusta": 2
+      "visitas": 790,
+      "me_gusta": 2,
+      "visionado_medio_s": 117,
+      "porcentaje_visto": 17.0,
+      "horas": 13.1
      },
      {
       "plataforma": "youtube",
@@ -359,9 +376,9 @@
       "tipo": "short",
       "visitas": 816,
       "me_gusta": 5,
-      "visionado_medio_s": 13,
-      "porcentaje_visto": 46.2,
-      "horas": 0.5
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 71.2,
+      "horas": 2.8
      }
     ]
    },
@@ -407,9 +424,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 0,
-     "visitas_recientes": 164,
+     "visitas_recientes": 260,
      "videos_recientes": 1,
-     "visitas_7d": 164,
+     "visitas_7d": 260,
      "publicados_7d": 1,
      "largos": 0,
      "a28": {
@@ -431,7 +448,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 164,
+      "visitas": 260,
       "me_gusta": 3
      }
     ]
@@ -448,5 +465,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.4 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
