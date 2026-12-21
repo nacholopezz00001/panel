@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T08:36+00:00",
+ "generado": "2026-12-21T08:40+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -170,45 +170,59 @@
    "tema": "Encuentra el emoji distinto",
    "instagram": {
     "resumen": {
-     "usuario": "parecementira5",
+     "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
-     "seguidores": 0,
-     "publicaciones": 2,
-     "visitas_total": 264,
-     "visitas_7d": 264,
-     "publicados_7d": 2,
+     "seguidores": 1,
+     "publicaciones": 3,
+     "visitas_total": 2799,
+     "visitas_7d": 2799,
+     "publicados_7d": 3,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-21T06:49:00+00:00"
+     "visionado_medio_s": 11.5,
+     "actualizado": "2026-12-21T08:39:00+00:00"
     },
     "publicaciones": [
      {
       "plataforma": "instagram",
-      "fecha": "2026-12-20T18:27:48+00:00",
-      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhLi3__slgc/",
+      "fecha": "2026-12-19T16:59:52+00:00",
+      "titulo": "Reto #3 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhI0DeOM_CI/",
       "tipo": "reel",
-      "visitas": 133,
-      "alcance": 114,
-      "me_gusta": 5,
-      "comentarios": 2,
+      "visitas": 1232,
+      "alcance": 1038,
+      "me_gusta": 30,
+      "comentarios": 1,
       "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 14.2
+      "guardados": 2,
+      "visionado_medio_s": 11.2
      },
      {
       "plataforma": "instagram",
-      "fecha": "2026-12-20T11:53:32+00:00",
-      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhK1yXsgPdK/",
+      "fecha": "2026-12-19T11:55:31+00:00",
+      "titulo": "Reto #2 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhIROBCBgix/",
       "tipo": "reel",
-      "visitas": 131,
-      "alcance": 112,
-      "me_gusta": 0,
+      "visitas": 251,
+      "alcance": 221,
+      "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.3
+      "visionado_medio_s": 9.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T09:56:52+00:00",
+      "titulo": "Reto #1 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhFe2Gvt3_y/",
+      "tipo": "reel",
+      "visitas": 1316,
+      "alcance": 1059,
+      "me_gusta": 32,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 14.1
      }
     ]
    },
@@ -364,11 +378,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "critico",
-   "cuenta": "Reto en 5",
-   "texto": "Instagram: las estadísticas son de @parecementira5, no de @reto_en5."
-  }
- ]
+ "avisos": []
 }
