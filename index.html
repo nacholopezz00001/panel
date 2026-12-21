@@ -107,6 +107,30 @@ th[aria-sort="ascending"]::after { content: " ▴"; }
 tbody tr:hover { background: var(--wash); }
 .etq { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--ring); color: var(--ink-2); }
 .cargando { color: var(--ink-2); padding: 40px 0; text-align: center; }
+/* pestañas */
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 4px; margin-bottom: 10px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink-2); background: transparent; border: 1px solid var(--ring);
+  border-radius: 999px; padding: 8px 14px; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; }
+.tab:hover { background: var(--wash); }
+.tab[aria-current="page"] { color: var(--surface); background: var(--ink); border-color: var(--ink); }
+.redes { display: flex; gap: 0; border: 1px solid var(--ring); border-radius: 12px; overflow: hidden; margin-bottom: 16px; background: var(--surface); }
+.red { flex: 1; font: inherit; font-size: 14px; color: var(--ink); background: transparent; border: 0; border-right: 1px solid var(--ring);
+  padding: 10px 6px; cursor: pointer; text-align: center; white-space: nowrap; }
+.red:last-child { border-right: 0; }
+.red:hover { background: var(--wash); }
+.red[aria-current="page"] { background: var(--s1); color: #fff; font-weight: 650; }
+.red.off { color: var(--ink-2); font-size: 12px; cursor: default; display: flex; align-items: center; justify-content: center; opacity: .7; }
+.cab-red { margin: 16px 0 4px; }
+.cab-red h2 { font-size: 20px; margin: 0 0 2px; }
+.plat-btn { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: transparent; border: 0;
+  border-top: 1px solid var(--grid); margin-top: 12px; padding: 10px 0 0; cursor: pointer; }
+.plat-btn:hover .plat-cab span { color: var(--s1); }
+.plat-btn .cifras { display: grid; }
+.plat-btn .cifra, .plat-btn .n, .plat-btn .l { display: block; }
+.link-cuenta { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.link-cuenta:hover { text-decoration: underline; }
+section.tiles + section, .avisos + .cab-red { margin-top: 16px; }
 @media (max-width: 560px) { .tile .val { font-size: 26px; } .cifra .n { font-size: 18px; } }
 </style>
 </head>
@@ -143,7 +167,22 @@ function hace(iso) {
   return h < 48 ? `hace ${h} h` : `hace ${Math.round(h / 24)} días`;
 }
 
-let DATOS, HIST, estado = {metrica: "seguidores", cuenta: "todas", plataforma: "todas", orden: "fecha", asc: false, tabla: false};
+let DATOS, HIST;
+const estado = {cuenta: "resumen", red: null, metrica: "seguidores", tabla: false, orden: "fecha", asc: false};
+const RED_ICONO = {instagram: "◎", youtube: "▶", tiktok: "♪"};
+
+function leerHash() {
+  const [c, r] = location.hash.replace("#", "").split("/");
+  estado.cuenta = c || "resumen";
+  estado.red = r || null;
+}
+function irA(cuenta, red) {
+  const h = cuenta === "resumen" ? "" : `#${cuenta}${red ? "/" + red : ""}`;
+  if (location.hash !== h) history.pushState(null, "", h || location.pathname);
+  leerHash(); estado.tabla = false; estado.orden = "fecha"; estado.asc = false; pintar();
+  window.scrollTo({top: 0});
+}
+window.addEventListener("popstate", () => { leerHash(); if (DATOS) pintar(); });
 
 async function cargar() {
   const t = Date.now();
@@ -159,10 +198,54 @@ function sumar(...xs) { const v = xs.filter(x => typeof x === "number"); return 
 function seguidoresCuenta(c) {
   return sumar(c.instagram?.resumen.seguidores, c.youtube?.resumen.suscriptores, c.tiktok?.resumen.seguidores);
 }
+const redesDe = c => ["instagram", "youtube", "tiktok"].filter(r => c[r]);
+const dec = (n, suf = "") => n == null ? "—" : `${String(n).replace(".", ",")}${suf}`;
+
+function avisosHtml(lista) {
+  const avisos = lista.length ? lista.slice() : [{nivel: "ok", cuenta: "", texto: "No hay nada raro."}];
+  const orden = {critico: 0, serio: 1, aviso: 2, ok: 3};
+  avisos.sort((a, b) => orden[a.nivel] - orden[b.nivel]);
+  return `<section class="avisos" aria-label="Avisos">${avisos.map(a => `<div class="alerta ${a.nivel}">${NIVELES[a.nivel].ico}
+    <div><span class="et">${NIVELES[a.nivel].et}</span>${a.cuenta ? ` · <b>${esc(a.cuenta)}</b>` : ""} — ${esc(a.texto)}</div></div>`).join("")}</section>`;
+}
+const tile = (titulo, valor, detalle = "", extra = "") =>
+  `<div class="card tile"><div class="sub">${titulo}</div><div class="val">${valor}</div>${detalle ? `<div class="det">${detalle}</div>` : ""}${extra}</div>`;
+const medidor = (v, max, txt) => `<div style="margin-top:10px"><b>${fmt(Math.round(v ?? 0))}</b> <span class="sub">/ ${txt}</span></div>
+  <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="${max}" aria-valuenow="${v ?? 0}"><div style="width:${Math.min(100, (v ?? 0) / max * 100)}%"></div></div>`;
+
+/* ---------- Navegación ---------- */
+function pestanas() {
+  const cs = DATOS.cuentas;
+  let h = `<nav class="tabs" aria-label="Cuentas">
+    <button class="tab" data-ir="resumen" aria-current="${estado.cuenta === "resumen" ? "page" : "false"}">Resumen</button>
+    ${cs.map((c, i) => `<button class="tab" data-ir="${c.id}" aria-current="${estado.cuenta === c.id ? "page" : "false"}">
+      <span class="punto" style="background:${COLORES[i]}"></span>${esc(c.nombre)}</button>`).join("")}</nav>`;
+  const c = cs.find(x => x.id === estado.cuenta);
+  if (c) h += `<nav class="redes" aria-label="Redes de ${esc(c.nombre)}">${["instagram", "youtube", "tiktok"].map(r => c[r]
+      ? `<button class="red" data-red="${r}" aria-current="${estado.red === r ? "page" : "false"}"><span aria-hidden="true">${RED_ICONO[r]}</span> ${PLAT[r]}</button>`
+      : `<span class="red off" title="Esta cuenta no tiene ${PLAT[r]}">${PLAT[r]}: no tiene</span>`).join("")}</nav>`;
+  return h;
+}
 
 function pintar() {
   document.getElementById("actualizado").textContent =
     `Datos de ${fechaCorta(DATOS.generado)} (${hace(DATOS.generado)}) · se actualiza solo cada hora`;
+  const c = DATOS.cuentas.find(x => x.id === estado.cuenta);
+  if (!c) estado.cuenta = "resumen";
+  if (c && !c[estado.red]) estado.red = redesDe(c)[0];
+  const cont = document.getElementById("contenido");
+  cont.innerHTML = pestanas() + (c ? vistaRed(c, estado.red) : vistaResumen());
+  cont.querySelectorAll("[data-ir]").forEach(b => b.onclick = () => irA(b.dataset.ir, null));
+  cont.querySelectorAll("[data-red]").forEach(b => b.onclick = () => irA(estado.cuenta, b.dataset.red));
+  cont.querySelectorAll("[data-abrir]").forEach(b => b.onclick = () => { const [cc, rr] = b.dataset.abrir.split("/"); irA(cc, rr); });
+  cont.querySelectorAll("[data-metrica]").forEach(b => b.onclick = () => { estado.metrica = b.dataset.metrica; pintar(); });
+  const vt = document.getElementById("ver-tabla");
+  if (vt) vt.onclick = () => { estado.tabla = !estado.tabla; pintar(); };
+  if (c) { graficaRed(c, estado.red); tablaRed(c, estado.red); } else graficaResumen();
+}
+
+/* ---------- Resumen: todas las cuentas ---------- */
+function vistaResumen() {
   const cs = DATOS.cuentas;
   const segTot = sumar(...cs.map(seguidoresCuenta));
   const vis7 = sumar(...cs.flatMap(c => [c.instagram?.resumen.visitas_7d, c.youtube?.resumen.visitas_7d]));
@@ -172,127 +255,131 @@ function pintar() {
   const conHoras = cs.filter(c => c.youtube?.resumen.horas_largos_365 != null)
     .map(c => ({n: c.nombre, h: c.youtube.resumen.horas_largos_365, s: c.youtube.resumen.visitas_shorts_90 ?? 0}));
   const horasYT = conHoras.length ? conHoras.sort((a, b) => b.h - a.h)[0] : null;
-
-  const avisos = DATOS.avisos.length ? DATOS.avisos : [{nivel: "ok", cuenta: "Todas", texto: "No hay nada raro en las cuentas."}];
-  const orden = {critico: 0, serio: 1, aviso: 2, ok: 3};
-  avisos.sort((a, b) => orden[a.nivel] - orden[b.nivel]);
-
-  document.getElementById("contenido").innerHTML = `
-    <section class="avisos" aria-label="Avisos">
-      ${avisos.map(a => `<div class="alerta ${a.nivel}">${NIVELES[a.nivel].ico}
-        <div><span class="et">${NIVELES[a.nivel].et}</span> · <b>${esc(a.cuenta)}</b> — ${esc(a.texto)}</div></div>`).join("")}
-    </section>
-
+  return avisosHtml(DATOS.avisos) + `
     <section class="tiles">
-      <div class="card tile"><div class="sub">Seguidores en total</div><div class="val">${fmt(segTot)}</div>
-        <div class="det">Instagram + YouTube + TikTok, las 3 cuentas</div></div>
-      <div class="card tile"><div class="sub">Visitas de lo publicado en 7 días</div><div class="val">${fmt(vis7)}</div>
-        <div class="det">${fmt(pub7)} publicaciones en Instagram y YouTube</div></div>
-      <div class="card tile"><div class="sub">Camino a cobrar en YouTube</div>
-        <div class="val">${fmt(mejorYT?.s)} <span class="sub">/ 1.000 suscriptores</span></div>
-        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${mejorYT?.s ?? 0}"><div style="width:${Math.min(100, (mejorYT?.s ?? 0) / 10)}%"></div></div>
-        <div class="det">Mejor canal: ${esc(mejorYT?.n ?? "—")}.</div>
-        ${horasYT == null ? `<div class="det" style="margin-top:8px">Además hacen falta 4.000 h de vídeo largo (365 días) o 10 M de visitas en Shorts (90 días).</div>` : `
-        <div style="margin-top:12px"><b>${fmt(Math.round(horasYT.h))}</b> <span class="sub">/ 4.000 h de vídeo largo (365 días)</span></div>
-        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="4000" aria-valuenow="${horasYT.h}"><div style="width:${Math.min(100, horasYT.h / 40)}%"></div></div>
-        <div style="margin-top:10px"><b>${fmt(horasYT.s)}</b> <span class="sub">/ 10.000.000 visitas de Shorts (90 días)</span></div>
-        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="10000000" aria-valuenow="${horasYT.s}"><div style="width:${Math.min(100, horasYT.s / 1e5)}%"></div></div>
-        <div class="det">Mejor canal en horas: ${esc(horasYT.n)}. Analytics va 2–3 días por detrás.</div>`}</div>
+      ${tile("Seguidores en total", fmt(segTot), "Instagram + YouTube + TikTok, las 3 cuentas")}
+      ${tile("Visitas de lo publicado en 7 días", fmt(vis7), `${fmt(pub7)} publicaciones en Instagram y YouTube`)}
+      ${tile("Camino a cobrar en YouTube", `${fmt(mejorYT?.s)} <span class="sub">/ 1.000 suscriptores</span>`, `Mejor canal: ${esc(mejorYT?.n ?? "—")}.`,
+        `<div class="meter" role="meter" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${mejorYT?.s ?? 0}"><div style="width:${Math.min(100, (mejorYT?.s ?? 0) / 10)}%"></div></div>` +
+        (horasYT ? medidor(horasYT.h, 4000, "4.000 h de vídeo largo (365 días)") + medidor(horasYT.s, 1e7, "10.000.000 visitas de Shorts (90 días)") +
+          `<div class="det">Mejor canal en horas: ${esc(horasYT.n)}. Analytics va 2–3 días por detrás.</div>` : ""))}
     </section>
-
     <section class="cuentas">${cs.map((c, i) => tarjeta(c, i)).join("")}</section>
-
     <section class="card">
-      <h2>Evolución</h2>
+      <h2>Evolución de todas las cuentas</h2>
       <div class="filtros" role="group" aria-label="Qué mostrar">
-        <button class="chip" data-metrica="seguidores" aria-pressed="${estado.metrica === "seguidores"}">Seguidores</button>
+        <button class="chip" data-metrica="seguidores" aria-pressed="${estado.metrica !== "visitas"}">Seguidores</button>
         <button class="chip" data-metrica="visitas" aria-pressed="${estado.metrica === "visitas"}">Visitas</button>
         <span class="sep"></span>
         <button class="chip" id="ver-tabla" aria-pressed="${estado.tabla}">Ver como tabla</button>
       </div>
       <div class="grafica" id="grafica"></div>
       <p class="nota" id="nota-grafica"></p>
-    </section>
-
-    <section class="card">
-      <h2>Publicaciones recientes</h2>
-      <div class="filtros" id="filtros-pub"></div>
-      <div class="tabla-env" id="tabla-pub"></div>
-      <p class="nota">Instagram: las últimas 50 de cada cuenta. YouTube: los últimos 15 vídeos públicos de cada canal (los programados no salen hasta que se publican). TikTok no da la lista de vídeos sin iniciar sesión. El «% visto» solo existe en YouTube.</p>
     </section>`;
-
-  document.querySelectorAll("[data-metrica]").forEach(b => b.onclick = () => { estado.metrica = b.dataset.metrica; pintar(); });
-  document.getElementById("ver-tabla").onclick = () => { estado.tabla = !estado.tabla; pintar(); };
-  grafica();
-  publicaciones();
-}
-
-function bloque(nombre, r, cifras, extra = "") {
-  return `<div class="plat"><div class="plat-cab"><b>${nombre}</b>
-    <a href="${esc(r.enlace)}" target="_blank" rel="noopener">${r.usuario ? "@" + esc(r.usuario) : "abrir"}</a></div>
-    <div class="cifras">${cifras.map(([n, l]) => `<div class="cifra"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("")}</div>${extra}</div>`;
 }
 
 function tarjeta(c, i) {
-  let h = `<div class="card cuenta"><h3><span class="punto" style="background:${COLORES[i]}"></span>${esc(c.nombre)}</h3>
+  const fila = (r, cifras) => `<button class="plat-btn" data-abrir="${c.id}/${r}">
+      <span class="plat-cab"><b>${PLAT[r]}</b><span>Ver →</span></span>
+      <span class="cifras">${cifras.map(([n, l]) => `<span class="cifra"><span class="n">${n}</span><span class="l">${l}</span></span>`).join("")}</span></button>`;
+  let h = `<div class="card cuenta"><h3><button class="link-cuenta" data-ir="${c.id}"><span class="punto" style="background:${COLORES[i]}"></span>${esc(c.nombre)}</button></h3>
     <div class="sub">${esc(c.tema)}</div>`;
-  const ig = c.instagram?.resumen;
-  if (ig) h += bloque("Instagram", ig, [
-    [fmt(ig.seguidores), "seguidores"],
-    [fmt(ig.visitas_7d), `visitas (${ig.publicados_7d} reels, 7 días)`],
-    [ig.visionado_medio_s == null ? "—" : `${String(ig.visionado_medio_s).replace(".", ",")} s`, "visionado medio"],
-  ], `<div class="sub" style="margin-top:4px">Datos de Instagram ${hace(ig.actualizado)} · ${fmt(ig.compartidos_7d)} compartidos en 7 días</div>`);
-  else h += `<div class="plat"><div class="plat-cab"><b>Instagram</b></div><div class="vacio">Sin datos.</div></div>`;
-  const yt = c.youtube?.resumen;
-  if (yt) h += bloque("YouTube", yt, [
-    [fmt(yt.suscriptores), "suscriptores"],
-    [fmt(yt.visitas_7d), `visitas (${yt.publicados_7d} vídeos, 7 días)`],
-    [fmt(yt.visitas_recientes), `visitas de los últimos ${yt.videos_recientes}`],
-  ], (yt.a28 ? `<div class="cifras">${[
-      [fmt(yt.a28.horas), "horas vistas (28 días)"],
-      [yt.a28.porcentaje_visto == null ? "—" : `${String(yt.a28.porcentaje_visto).replace(".", ",")} %`, `visto de media (${yt.a28.duracion_media_s ?? "—"} s)`],
-      [`${yt.a28.sus_ganados >= yt.a28.sus_perdidos ? "+" : ""}${fmt((yt.a28.sus_ganados ?? 0) - (yt.a28.sus_perdidos ?? 0))}`, "suscriptores (28 días)"],
-    ].map(([n, l]) => `<div class="cifra"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("")}</div>` : "") +
-    `<div class="sub" style="margin-top:4px"><a href="${esc(yt.studio)}" target="_blank" rel="noopener">Abrir YouTube Studio</a>${yt.a28 ? " · Analytics va 2–3 días por detrás" : " para horas y retención"}</div>`);
-  else h += `<div class="plat"><div class="plat-cab"><b>YouTube</b></div><div class="vacio">Esta cuenta no tiene canal.</div></div>`;
-  const tt = c.tiktok?.resumen;
-  if (tt) h += bloque("TikTok", tt, [[fmt(tt.seguidores), "seguidores"], [fmt(tt.me_gusta), "me gusta"], [fmt(tt.videos), "vídeos"]]);
-  else h += `<div class="plat"><div class="plat-cab"><b>TikTok</b></div><div class="vacio">${c.id === "parecementira" ? "Sin datos esta hora." : "Esta cuenta no tiene TikTok."}</div></div>`;
+  const ig = c.instagram?.resumen, yt = c.youtube?.resumen, tt = c.tiktok?.resumen;
+  if (ig) h += fila("instagram", [[fmt(ig.seguidores), "seguidores"], [fmt(ig.visitas_7d), "visitas 7 días"], [dec(ig.visionado_medio_s, " s"), "visionado medio"]]);
+  if (yt) h += fila("youtube", [[fmt(yt.suscriptores), "suscriptores"], [fmt(yt.visitas_7d), "visitas 7 días"], [dec(yt.a28?.porcentaje_visto, " %"), "visto de media"]]);
+  if (tt) h += fila("tiktok", [[fmt(tt.seguidores), "seguidores"], [fmt(tt.me_gusta), "me gusta"], [fmt(tt.videos), "vídeos"]]);
+  const faltan = ["instagram", "youtube", "tiktok"].filter(r => !c[r]).map(r => PLAT[r]);
+  if (faltan.length) h += `<div class="vacio">Sin cuenta en ${faltan.join(" ni ")}.</div>`;
   return h + "</div>";
 }
 
-/* ---------- Gráfica de líneas: una serie por cuenta ---------- */
-function valorHist(m, id) {
-  const r = m.c[id]; if (!r) return null;
-  return estado.metrica === "seguidores" ? sumar(r.ig_seg, r.yt_sus, r.tt_seg) : sumar(r.ig_vis, r.yt_vis);
+/* ---------- Vista de una cuenta en una red ---------- */
+function vistaRed(c, red) {
+  const r = c[red].resumen;
+  const avisos = DATOS.avisos.filter(a => a.cuenta === c.nombre && (!/^(Instagram|YouTube|TikTok)/.test(a.texto) || a.texto.startsWith(PLAT[red])));
+  let tiles = "", metricas = [["seguidores", red === "youtube" ? "Suscriptores" : "Seguidores"]];
+  if (red === "instagram") {
+    tiles = tile("Seguidores", fmt(r.seguidores), `${fmt(r.publicaciones)} publicaciones en total`) +
+      tile("Visitas en 7 días", fmt(r.visitas_7d), `${fmt(r.publicados_7d)} reels publicados en 7 días`) +
+      tile("Visionado medio", dec(r.visionado_medio_s, " s"), "Media de los últimos 10 reels. Por debajo de 5 s, el gancho no retiene.") +
+      tile("Compartidos en 7 días", fmt(r.compartidos_7d), `Datos de Instagram ${hace(r.actualizado)}`);
+    metricas.push(["visitas", "Visitas"]);
+  } else if (red === "youtube") {
+    const a = r.a28;
+    tiles = tile("Suscriptores", fmt(r.suscriptores), a ? `${(a.sus_ganados ?? 0) >= (a.sus_perdidos ?? 0) ? "+" : ""}${fmt((a.sus_ganados ?? 0) - (a.sus_perdidos ?? 0))} en 28 días` : "",
+        `<div class="meter" role="meter" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${r.suscriptores ?? 0}"><div style="width:${Math.min(100, (r.suscriptores ?? 0) / 10)}%"></div></div><div class="det">de 1.000 para cobrar</div>`) +
+      tile("Visitas en 7 días", fmt(r.visitas_7d), `${fmt(r.publicados_7d)} vídeos publicados en 7 días`) +
+      (a ? tile("Horas vistas (28 días)", dec(a.horas), `${fmt(a.visitas)} visitas en 28 días`) +
+           tile("Visto de media (28 días)", dec(a.porcentaje_visto, " %"), `${a.duracion_media_s ?? "—"} s por visita`) : "") +
+      (r.horas_largos_365 != null ? tile("Camino a cobrar", "", "Analytics va 2–3 días por detrás.",
+           medidor(r.horas_largos_365, 4000, "4.000 h de vídeo largo (365 días)") + medidor(r.visitas_shorts_90, 1e7, "10.000.000 visitas de Shorts (90 días)")) : "");
+    metricas.push(["visitas", "Visitas"]);
+    if (HIST.some(m => m.c[c.id]?.yt_horas != null)) metricas.push(["horas", "Horas de vídeo largo"]);
+  } else {
+    tiles = tile("Seguidores", fmt(r.seguidores)) + tile("Me gusta en total", fmt(r.me_gusta)) + tile("Vídeos", fmt(r.videos));
+    metricas.push(["likes", "Me gusta"]);
+  }
+  if (!metricas.some(m => m[0] === estado.metrica)) estado.metrica = "seguidores";
+  const enlaces = `<a href="${esc(r.enlace)}" target="_blank" rel="noopener">Abrir @${esc(r.usuario)} en ${PLAT[red]}</a>` +
+    (r.studio ? ` · <a href="${esc(r.studio)}" target="_blank" rel="noopener">YouTube Studio</a>` : "");
+  const pubs = red === "tiktok" ? "" : `<section class="card"><h2>Publicaciones</h2><div class="tabla-env" id="tabla-pub"></div>
+      <p class="nota">${red === "instagram" ? "Las últimas 50 publicaciones." : "Los últimos 15 vídeos públicos (los programados salen cuando se publican). La retención llega con 2–3 días de retraso."} Pulsa en una columna para ordenar.</p></section>`;
+  return avisosHtml(avisos) + `
+    <div class="cab-red"><h2>${esc(c.nombre)} · ${PLAT[red]}</h2><div class="sub">${enlaces}</div></div>
+    <section class="tiles">${tiles}</section>
+    <section class="card">
+      <h2>Evolución</h2>
+      <div class="filtros" role="group" aria-label="Qué mostrar">
+        ${metricas.map(([k, t]) => `<button class="chip" data-metrica="${k}" aria-pressed="${estado.metrica === k}">${t}</button>`).join("")}
+        <span class="sep"></span>
+        <button class="chip" id="ver-tabla" aria-pressed="${estado.tabla}">Ver como tabla</button>
+      </div>
+      <div class="grafica" id="grafica"></div>
+      <p class="nota" id="nota-grafica"></p>
+    </section>
+    ${red === "tiktok" ? `<p class="nota">TikTok no deja ver la lista de vídeos sin iniciar sesión, así que aquí solo están las cifras del perfil.</p>` : pubs}`;
 }
 
-function grafica() {
-  const cont = document.getElementById("grafica");
-  const nota = document.getElementById("nota-grafica");
-  const cs = DATOS.cuentas;
-  const series = cs.map((c, i) => ({id: c.id, nombre: c.nombre, color: COLORES[i],
-    puntos: HIST.map(m => ({t: new Date(m.t), v: valorHist(m, c.id)})).filter(p => p.v != null)}));
-  nota.textContent = estado.metrica === "seguidores"
-    ? "Seguidores = Instagram + suscriptores de YouTube + TikTok, sumados por cuenta."
-    : "Visitas = suma de las visitas de las publicaciones que se pueden leer (las 50 últimas de Instagram y los 15 últimos vídeos de YouTube).";
+/* ---------- Gráficas ---------- */
+const CAMPO = {
+  instagram: {seguidores: "ig_seg", visitas: "ig_vis"},
+  youtube: {seguidores: "yt_sus", visitas: "yt_vis", horas: "yt_horas"},
+  tiktok: {seguidores: "tt_seg", likes: "tt_lik"},
+};
+function graficaResumen() {
+  const visitas = estado.metrica === "visitas";
+  document.getElementById("nota-grafica").textContent = visitas
+    ? "Visitas = suma de las visitas de las publicaciones que se pueden leer (las 50 últimas de Instagram y los 15 últimos vídeos de YouTube)."
+    : "Seguidores = Instagram + suscriptores de YouTube + TikTok, sumados por cuenta.";
+  dibujar(DATOS.cuentas.map((c, i) => ({nombre: c.nombre, color: COLORES[i], val: m => {
+    const r = m.c[c.id]; if (!r) return null;
+    return visitas ? sumar(r.ig_vis, r.yt_vis) : sumar(r.ig_seg, r.yt_sus, r.tt_seg);
+  }})));
+}
+function graficaRed(c, red) {
+  const i = DATOS.cuentas.indexOf(c), campo = CAMPO[red][estado.metrica];
+  document.getElementById("nota-grafica").textContent = estado.metrica === "visitas"
+    ? (red === "instagram" ? "Suma de las visitas de las últimas 50 publicaciones." : "Suma de las visitas de los últimos 15 vídeos públicos.") : "";
+  dibujar([{nombre: c.nombre, color: COLORES[i], val: m => m.c[c.id]?.[campo] ?? null}]);
+}
 
+function dibujar(series) {
+  const cont = document.getElementById("grafica");
   if (estado.tabla) {
-    const filas = HIST.slice().reverse();
-    cont.innerHTML = `<div class="tabla-env" style="max-height:320px;overflow-y:auto"><table><thead><tr><th>Fecha</th>${cs.map(c => `<th class="num">${esc(c.nombre)}</th>`).join("")}</tr></thead>
-      <tbody>${filas.map(m => `<tr><td>${fechaCorta(m.t)}</td>${cs.map(c => `<td class="num">${fmt(valorHist(m, c.id))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    cont.innerHTML = `<div class="tabla-env" style="max-height:320px;overflow-y:auto"><table><thead><tr><th>Fecha</th>${series.map(s => `<th class="num">${esc(s.nombre)}</th>`).join("")}</tr></thead>
+      <tbody>${HIST.slice().reverse().map(m => `<tr><td>${fechaCorta(m.t)}</td>${series.map(s => `<td class="num">${fmt(s.val(m))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     return;
   }
-  if (HIST.length < 2) {
+  series.forEach(s => s.puntos = HIST.map(m => ({t: new Date(m.t), v: s.val(m)})).filter(p => p.v != null));
+  const todos = series.flatMap(s => s.puntos);
+  if (todos.length < 2) {
     cont.innerHTML = `<div class="vacio" style="padding:40px 0;text-align:center">La gráfica aparece en cuanto haya 2 horas de datos (se guarda una muestra cada hora).</div>`;
     return;
   }
-
-  const W = cont.clientWidth || 800, H = 300, m = {l: 44, r: 120, t: 12, b: 28};
-  const todos = series.flatMap(s => s.puntos);
+  const varias = series.length > 1;
+  const W = cont.clientWidth || 800, H = 260, m = {l: 44, r: varias ? 120 : 16, t: 12, b: 28};
   const t0 = Math.min(...todos.map(p => p.t)), t1 = Math.max(...todos.map(p => p.t));
   const vmax = Math.max(1, ...todos.map(p => p.v));
-  // paso «redondo» (1, 2, 5, 10, 20, 50…) para unas 4 marcas enteras
   const bruto = Math.max(1, vmax / 4), mag = Math.pow(10, Math.floor(Math.log10(bruto)));
   const paso = [1, 2, 5, 10].map(f => f * mag).find(p => p >= bruto);
   const tope = Math.ceil(vmax / paso) * paso;
@@ -301,15 +388,12 @@ function grafica() {
   const ticks = Array.from({length: Math.round(tope / paso) + 1}, (_, i) => i * paso);
   const diasX = [];
   for (let d = new Date(t0); d <= t1; d = new Date(+d + 86400000)) diasX.push(new Date(d));
-  const cadaX = Math.max(1, Math.ceil(diasX.length / 7));
+  const cadaX = Math.max(1, Math.ceil(diasX.length / (W < 500 ? 4 : 7)));
 
-  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución de ${estado.metrica} por cuenta">`;
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="height:${H}px" role="img" aria-label="Evolución">`;
   ticks.forEach(v => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${v === 0 ? "var(--axis)" : "var(--grid)"}" stroke-width="1"/>
     <text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--ink-2)" style="font-variant-numeric:tabular-nums">${fmt(v)}</text>`);
   diasX.forEach((d, i) => { if (i % cadaX === 0) svg += `<text x="${x(d)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${new Intl.DateTimeFormat("es-ES", {day: "numeric", month: "short", timeZone: "Europe/Madrid"}).format(d)}</text>`; });
-  // etiquetas directas al final, separadas para que no se pisen
-  const finales = series.filter(s => s.puntos.length).map(s => ({s, y: y(s.puntos.at(-1).v)})).sort((a, b) => a.y - b.y);
-  for (let i = 1; i < finales.length; i++) if (finales[i].y - finales[i - 1].y < 16) finales[i].y = finales[i - 1].y + 16;
   series.forEach(s => {
     if (!s.puntos.length) return;
     const d = s.puntos.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join("");
@@ -317,13 +401,16 @@ function grafica() {
     const u = s.puntos.at(-1);
     svg += `<circle cx="${x(u.t)}" cy="${y(u.v)}" r="4" fill="${s.color}" stroke="var(--surface)" stroke-width="2"/>`;
   });
-  finales.forEach(f => svg += `<text x="${W - m.r + 10}" y="${f.y + 4}" font-size="12" fill="var(--ink)">${esc(f.s.nombre)} · ${fmt(f.s.puntos.at(-1).v)}</text>`);
+  if (varias) {
+    const finales = series.filter(s => s.puntos.length).map(s => ({s, y: y(s.puntos.at(-1).v)})).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < finales.length; i++) if (finales[i].y - finales[i - 1].y < 16) finales[i].y = finales[i - 1].y + 16;
+    finales.forEach(f => svg += `<text x="${W - m.r + 10}" y="${f.y + 4}" font-size="12" fill="var(--ink)">${esc(f.s.nombre)} · ${fmt(f.s.puntos.at(-1).v)}</text>`);
+  }
   svg += `<line id="cruz" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)" stroke-width="1" visibility="hidden"/>
     <g id="marcas"></g><rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent" id="zona"/></svg>`;
-  cont.innerHTML = svg + `<div class="tip" id="tip"></div>
-    <div class="leyenda">${series.map(s => `<span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span>`).join("")}</div>`;
+  cont.innerHTML = svg + `<div class="tip" id="tip"></div>` + (varias
+    ? `<div class="leyenda">${series.map(s => `<span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span>`).join("")}</div>` : "");
 
-  // capa de hover: cruz + tooltip con el valor de cada cuenta en la hora más cercana
   const zona = cont.querySelector("#zona"), cruz = cont.querySelector("#cruz"), marcas = cont.querySelector("#marcas"), tip = cont.querySelector("#tip");
   const svgEl = cont.querySelector("svg");
   const mover = ev => {
@@ -333,69 +420,61 @@ function grafica() {
     HIST.forEach(h => { if (Math.abs(x(new Date(h.t)) - px) < Math.abs(x(new Date(mejor.t)) - px)) mejor = h; });
     const cx = x(new Date(mejor.t));
     cruz.setAttribute("x1", cx); cruz.setAttribute("x2", cx); cruz.setAttribute("visibility", "visible");
-    marcas.innerHTML = series.map(s => { const v = valorHist(mejor, s.id); return v == null ? "" :
+    marcas.innerHTML = series.map(s => { const v = s.val(mejor); return v == null ? "" :
       `<circle cx="${cx}" cy="${y(v)}" r="5" fill="${s.color}" stroke="var(--surface)" stroke-width="2"/>`; }).join("");
     tip.innerHTML = `<div class="f">${fechaCorta(mejor.t)}</div>` + series.map(s =>
-      `<div class="r"><span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span><b>${fmt(valorHist(mejor, s.id))}</b></div>`).join("");
+      `<div class="r"><span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span><b>${fmt(s.val(mejor))}</b></div>`).join("");
     tip.style.display = "block";
     const izq = cx * caja.width / W;
-    tip.style.left = Math.min(izq + 12, caja.width - tip.offsetWidth - 4) + "px";
+    tip.style.left = Math.max(0, Math.min(izq + 12, caja.width - tip.offsetWidth - 4)) + "px";
     tip.style.top = "10px";
   };
   zona.addEventListener("pointermove", mover);
+  zona.addEventListener("pointerdown", mover);
   zona.addEventListener("pointerleave", () => { tip.style.display = "none"; cruz.setAttribute("visibility", "hidden"); marcas.innerHTML = ""; });
 }
 
-/* ---------- Tabla de publicaciones ---------- */
-const COLS = [
-  {k: "fecha", t: "Fecha"}, {k: "cuenta", t: "Cuenta"}, {k: "plataforma", t: "Red"}, {k: "titulo", t: "Publicación"},
-  {k: "visitas", t: "Visitas", num: 1}, {k: "me_gusta", t: "Me gusta", num: 1}, {k: "compartidos", t: "Compart.", num: 1},
-  {k: "visionado_medio_s", t: "Visionado medio", num: 1}, {k: "porcentaje_visto", t: "% visto", num: 1},
-];
-function publicaciones() {
-  const filas = DATOS.cuentas.flatMap(c => ["instagram", "youtube"].flatMap(p =>
-    (c[p]?.publicaciones || []).map(x => ({...x, cuenta: c.nombre, cuentaId: c.id}))));
-  const chips = (grupo, opciones) => opciones.map(([v, t]) =>
-    `<button class="chip" data-${grupo}="${v}" aria-pressed="${estado[grupo] === v}">${t}</button>`).join("");
-  document.getElementById("filtros-pub").innerHTML =
-    chips("cuenta", [["todas", "Todas las cuentas"], ...DATOS.cuentas.map(c => [c.id, c.nombre])]) +
-    `<span class="sep"></span>` + chips("plataforma", [["todas", "Todas las redes"], ["instagram", "Instagram"], ["youtube", "YouTube"]]);
-  document.querySelectorAll("[data-cuenta]").forEach(b => b.onclick = () => { estado.cuenta = b.dataset.cuenta; publicaciones(); });
-  document.querySelectorAll("[data-plataforma]").forEach(b => b.onclick = () => { estado.plataforma = b.dataset.plataforma; publicaciones(); });
-
-  let v = filas.filter(f => (estado.cuenta === "todas" || f.cuentaId === estado.cuenta) &&
-                            (estado.plataforma === "todas" || f.plataforma === estado.plataforma));
-  const k = estado.orden;
-  v.sort((a, b) => {
+/* ---------- Tabla de publicaciones de una cuenta en una red ---------- */
+const COLS = {
+  instagram: [{k: "fecha", t: "Fecha"}, {k: "titulo", t: "Publicación"}, {k: "visitas", t: "Visitas", num: 1}, {k: "alcance", t: "Alcance", num: 1},
+    {k: "me_gusta", t: "Me gusta", num: 1}, {k: "comentarios", t: "Coment.", num: 1}, {k: "compartidos", t: "Compart.", num: 1},
+    {k: "guardados", t: "Guard.", num: 1}, {k: "visionado_medio_s", t: "Visionado medio", num: 1}],
+  youtube: [{k: "fecha", t: "Fecha"}, {k: "titulo", t: "Vídeo"}, {k: "visitas", t: "Visitas", num: 1}, {k: "me_gusta", t: "Me gusta", num: 1},
+    {k: "visionado_medio_s", t: "Visionado medio", num: 1}, {k: "porcentaje_visto", t: "% visto", num: 1}, {k: "horas", t: "Horas", num: 1}],
+};
+function tablaRed(c, red) {
+  const cont = document.getElementById("tabla-pub");
+  if (!cont) return;
+  const cols = COLS[red], k = estado.orden;
+  const v = (c[red].publicaciones || []).slice().sort((a, b) => {
     const A = a[k] ?? -Infinity, B = b[k] ?? -Infinity;
     const r = typeof A === "string" && typeof B === "string" ? A.localeCompare(B) : A - B;
     return estado.asc ? r : -r;
   });
-  v = v.slice(0, 100);
-  const celda = (f, c) => {
-    if (c.k === "fecha") return fechaCorta(f.fecha);
-    if (c.k === "plataforma") return `<span class="etq">${PLAT[f.plataforma]}${f.tipo === "vídeo" ? " · largo" : ""}</span>`;
-    if (c.k === "titulo") return f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo);
-    if (c.k === "visionado_medio_s") return f[c.k] == null ? "—" : `${String(f[c.k]).replace(".", ",")} s`;
-    if (c.k === "porcentaje_visto") return f[c.k] == null ? "—" : `${String(f[c.k]).replace(".", ",")} %`;
-    if (c.num) return fmt(f[c.k]);
-    return esc(f[c.k]);
+  const celda = (f, col) => {
+    if (col.k === "fecha") return fechaCorta(f.fecha);
+    if (col.k === "titulo") return `${f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)}${f.tipo === "vídeo" ? ` <span class="etq">largo</span>` : ""}`;
+    if (col.k === "visionado_medio_s") return dec(f[col.k], " s");
+    if (col.k === "porcentaje_visto") return dec(f[col.k], " %");
+    if (col.k === "horas") return dec(f[col.k]);
+    return fmt(f[col.k]);
   };
-  document.getElementById("tabla-pub").innerHTML = v.length ? `<table><thead><tr>${COLS.map(c =>
-      `<th class="${c.num ? "num" : ""}" data-col="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.asc ? "ascending" : "descending"}"` : ""}>${c.t}</th>`).join("")}</tr></thead>
-      <tbody>${v.map(f => `<tr>${COLS.map(c => `<td class="${c.num ? "num" : ""} ${c.k === "titulo" ? "tit" : ""}">${celda(f, c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`
-    : `<div class="vacio">No hay publicaciones con estos filtros.</div>`;
-  document.querySelectorAll("th[data-col]").forEach(th => th.onclick = () => {
+  cont.innerHTML = v.length ? `<table><thead><tr>${cols.map(col =>
+      `<th class="${col.num ? "num" : ""}" data-col="${col.k}" ${k === col.k ? `aria-sort="${estado.asc ? "ascending" : "descending"}"` : ""}>${col.t}</th>`).join("")}</tr></thead>
+      <tbody>${v.map(f => `<tr>${cols.map(col => `<td class="${col.num ? "num" : ""} ${col.k === "titulo" ? "tit" : ""}">${celda(f, col)}</td>`).join("")}</tr>`).join("")}</tbody></table>`
+    : `<div class="vacio">Todavía no hay publicaciones.</div>`;
+  cont.querySelectorAll("th[data-col]").forEach(th => th.onclick = () => {
     if (estado.orden === th.dataset.col) estado.asc = !estado.asc; else { estado.orden = th.dataset.col; estado.asc = false; }
-    publicaciones();
+    tablaRed(c, red);
   });
 }
 
 document.getElementById("recargar").onclick = () => cargar();
 let ancho = window.innerWidth;
-window.addEventListener("resize", () => { if (DATOS && Math.abs(window.innerWidth - ancho) > 40) { ancho = window.innerWidth; grafica(); } });
+window.addEventListener("resize", () => { if (DATOS && Math.abs(window.innerWidth - ancho) > 40) { ancho = window.innerWidth; pintar(); } });
 setInterval(cargar, 5 * 60 * 1000);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) cargar(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && DATOS) cargar(); });
+leerHash();
 cargar().catch(e => { document.getElementById("contenido").innerHTML = `<div class="cargando">No se pudieron cargar los datos: ${esc(e.message)}</div>`; });
 </script>
 </body>
