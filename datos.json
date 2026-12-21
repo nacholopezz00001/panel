@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T08:21+00:00",
+ "generado": "2026-12-21T08:36+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -222,7 +222,18 @@
      "videos_recientes": 4,
      "visitas_7d": 2719,
      "publicados_7d": 4,
-     "largos": 1
+     "largos": 1,
+     "a28": {
+      "visitas": 216,
+      "horas": 0.5,
+      "duracion_media_s": 13,
+      "porcentaje_visto": 46.2,
+      "sus_ganados": 0,
+      "sus_perdidos": 0
+     },
+     "horas_largos_365": 0.0,
+     "visitas_shorts_90": 0,
+     "analytics": true
     },
     "publicaciones": [
      {
@@ -259,7 +270,10 @@
       "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
       "tipo": "short",
       "visitas": 814,
-      "me_gusta": 5
+      "me_gusta": 5,
+      "visionado_medio_s": 13,
+      "porcentaje_visto": 46.2,
+      "horas": 0.5
      }
     ]
    },
@@ -323,7 +337,18 @@
      "videos_recientes": 0,
      "visitas_7d": 0,
      "publicados_7d": 0,
-     "largos": 0
+     "largos": 0,
+     "a28": {
+      "visitas": 0,
+      "horas": 0.0,
+      "duracion_media_s": 0,
+      "porcentaje_visto": null,
+      "sus_ganados": 0,
+      "sus_perdidos": 0
+     },
+     "horas_largos_365": 0.0,
+     "visitas_shorts_90": 0,
+     "analytics": true
     },
     "publicaciones": []
    },
