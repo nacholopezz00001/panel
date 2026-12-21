@@ -23,6 +23,8 @@ jobs:
           python-version: "3.12"
 
       - name: Recoger datos
+        env:
+          YT_OAUTH: ${{ secrets.YT_OAUTH }}
         run: python recolectar.py
 
       - name: Guardar

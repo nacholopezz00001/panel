@@ -161,6 +161,9 @@ function pintar() {
   const pub7 = sumar(...cs.flatMap(c => [c.instagram?.resumen.publicados_7d, c.youtube?.resumen.publicados_7d]));
   const subsYT = cs.filter(c => c.youtube).map(c => ({n: c.nombre, s: c.youtube.resumen.suscriptores ?? 0}));
   const mejorYT = subsYT.sort((a, b) => b.s - a.s)[0];
+  const conHoras = cs.filter(c => c.youtube?.resumen.horas_largos_365 != null)
+    .map(c => ({n: c.nombre, h: c.youtube.resumen.horas_largos_365, s: c.youtube.resumen.visitas_shorts_90 ?? 0}));
+  const horasYT = conHoras.length ? conHoras.sort((a, b) => b.h - a.h)[0] : null;
 
   const avisos = DATOS.avisos.length ? DATOS.avisos : [{nivel: "ok", cuenta: "Todas", texto: "No hay nada raro en las cuentas."}];
   const orden = {critico: 0, serio: 1, aviso: 2, ok: 3};
@@ -180,7 +183,13 @@ function pintar() {
       <div class="card tile"><div class="sub">Camino a cobrar en YouTube</div>
         <div class="val">${fmt(mejorYT?.s)} <span class="sub">/ 1.000 suscriptores</span></div>
         <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${mejorYT?.s ?? 0}"><div style="width:${Math.min(100, (mejorYT?.s ?? 0) / 10)}%"></div></div>
-        <div class="det">Mejor canal: ${esc(mejorYT?.n ?? "—")}. Además hacen falta 4.000 h de vídeo largo o 10 M de visitas en Shorts.</div></div>
+        <div class="det">Mejor canal: ${esc(mejorYT?.n ?? "—")}.</div>
+        ${horasYT == null ? `<div class="det" style="margin-top:8px">Además hacen falta 4.000 h de vídeo largo (365 días) o 10 M de visitas en Shorts (90 días).</div>` : `
+        <div style="margin-top:12px"><b>${fmt(Math.round(horasYT.h))}</b> <span class="sub">/ 4.000 h de vídeo largo (365 días)</span></div>
+        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="4000" aria-valuenow="${horasYT.h}"><div style="width:${Math.min(100, horasYT.h / 40)}%"></div></div>
+        <div style="margin-top:10px"><b>${fmt(horasYT.s)}</b> <span class="sub">/ 10.000.000 visitas de Shorts (90 días)</span></div>
+        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="10000000" aria-valuenow="${horasYT.s}"><div style="width:${Math.min(100, horasYT.s / 1e5)}%"></div></div>
+        <div class="det">Mejor canal en horas: ${esc(horasYT.n)}. Analytics va 2–3 días por detrás.</div>`}</div>
     </section>
 
     <section class="cuentas">${cs.map((c, i) => tarjeta(c, i)).join("")}</section>
@@ -201,7 +210,7 @@ function pintar() {
       <h2>Publicaciones recientes</h2>
       <div class="filtros" id="filtros-pub"></div>
       <div class="tabla-env" id="tabla-pub"></div>
-      <p class="nota">Instagram: las últimas 50 de cada cuenta. YouTube: los últimos 15 vídeos públicos de cada canal (los programados no salen hasta que se publican). TikTok no da la lista de vídeos sin iniciar sesión.</p>
+      <p class="nota">Instagram: las últimas 50 de cada cuenta. YouTube: los últimos 15 vídeos públicos de cada canal (los programados no salen hasta que se publican). TikTok no da la lista de vídeos sin iniciar sesión. El «% visto» solo existe en YouTube.</p>
     </section>`;
 
   document.querySelectorAll("[data-metrica]").forEach(b => b.onclick = () => { estado.metrica = b.dataset.metrica; pintar(); });
@@ -231,7 +240,12 @@ function tarjeta(c, i) {
     [fmt(yt.suscriptores), "suscriptores"],
     [fmt(yt.visitas_7d), `visitas (${yt.publicados_7d} vídeos, 7 días)`],
     [fmt(yt.visitas_recientes), `visitas de los últimos ${yt.videos_recientes}`],
-  ], `<div class="sub" style="margin-top:4px"><a href="${esc(yt.studio)}" target="_blank" rel="noopener">Abrir YouTube Studio</a> para horas y retención</div>`);
+  ], (yt.a28 ? `<div class="cifras">${[
+      [fmt(yt.a28.horas), "horas vistas (28 días)"],
+      [yt.a28.porcentaje_visto == null ? "—" : `${String(yt.a28.porcentaje_visto).replace(".", ",")} %`, `visto de media (${yt.a28.duracion_media_s ?? "—"} s)`],
+      [`${yt.a28.sus_ganados >= yt.a28.sus_perdidos ? "+" : ""}${fmt((yt.a28.sus_ganados ?? 0) - (yt.a28.sus_perdidos ?? 0))}`, "suscriptores (28 días)"],
+    ].map(([n, l]) => `<div class="cifra"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("")}</div>` : "") +
+    `<div class="sub" style="margin-top:4px"><a href="${esc(yt.studio)}" target="_blank" rel="noopener">Abrir YouTube Studio</a>${yt.a28 ? " · Analytics va 2–3 días por detrás" : " para horas y retención"}</div>`);
   else h += `<div class="plat"><div class="plat-cab"><b>YouTube</b></div><div class="vacio">Esta cuenta no tiene canal.</div></div>`;
   const tt = c.tiktok?.resumen;
   if (tt) h += bloque("TikTok", tt, [[fmt(tt.seguidores), "seguidores"], [fmt(tt.me_gusta), "me gusta"], [fmt(tt.videos), "vídeos"]]);
@@ -328,7 +342,7 @@ function grafica() {
 const COLS = [
   {k: "fecha", t: "Fecha"}, {k: "cuenta", t: "Cuenta"}, {k: "plataforma", t: "Red"}, {k: "titulo", t: "Publicación"},
   {k: "visitas", t: "Visitas", num: 1}, {k: "me_gusta", t: "Me gusta", num: 1}, {k: "compartidos", t: "Compart.", num: 1},
-  {k: "visionado_medio_s", t: "Visionado medio", num: 1},
+  {k: "visionado_medio_s", t: "Visionado medio", num: 1}, {k: "porcentaje_visto", t: "% visto", num: 1},
 ];
 function publicaciones() {
   const filas = DATOS.cuentas.flatMap(c => ["instagram", "youtube"].flatMap(p =>
@@ -355,6 +369,7 @@ function publicaciones() {
     if (c.k === "plataforma") return `<span class="etq">${PLAT[f.plataforma]}${f.tipo === "vídeo" ? " · largo" : ""}</span>`;
     if (c.k === "titulo") return f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo);
     if (c.k === "visionado_medio_s") return f[c.k] == null ? "—" : `${String(f[c.k]).replace(".", ",")} s`;
+    if (c.k === "porcentaje_visto") return f[c.k] == null ? "—" : `${String(f[c.k]).replace(".", ",")} %`;
     if (c.num) return fmt(f[c.k]);
     return esc(f[c.k]);
   };

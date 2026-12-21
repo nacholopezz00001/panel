@@ -3,13 +3,17 @@
     python recolectar.py
 
 - Instagram: lee el estadisticas.json que cada repo de publicación genera cada hora (sin tokens aquí).
-- YouTube: datos públicos (feed RSS de los últimos vídeos + suscriptores de la página del canal).
+- YouTube: datos públicos (feed RSS de los últimos vídeos + suscriptores de la página del canal) y, si existe el
+  secreto YT_OAUTH, YouTube Analytics: horas vistas, retención y datos de cada vídeo (con 2-3 días de retraso).
 - TikTok: datos públicos del perfil (seguidores, me gusta, vídeos).
 Solo usa la biblioteca estándar de Python. Si una fuente falla, se apunta un aviso y se sigue.
 """
 import datetime as dt
 import json
+import os
 import re
+import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -148,6 +152,70 @@ def youtube(cfg, avisos, nombre):
     return {"resumen": resumen, "publicaciones": pubs}
 
 
+# ---------- YouTube Analytics (necesita el secreto YT_OAUTH) ----------
+def token_acceso(oauth, clave):
+    datos = urllib.parse.urlencode({"client_id": oauth["client_id"], "client_secret": oauth["client_secret"],
+                                    "refresh_token": oauth["tokens"][clave], "grant_type": "refresh_token"}).encode()
+    with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=datos), timeout=30) as r:
+        return json.loads(r.read())["access_token"]
+
+
+def informe(token, **params):
+    url = "https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode({"ids": "channel==MINE", **params})
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            d = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode(errors="replace")[:200]) from None
+    cols = [c["name"] for c in d.get("columnHeaders", [])]
+    return [dict(zip(cols, fila)) for fila in d.get("rows", [])]
+
+
+def youtube_analytics(clave, yt, avisos, nombre):
+    """Añade a yt['resumen'] horas vistas, retención y suscriptores ganados, y a cada vídeo su retención."""
+    oauth = json.loads(os.environ.get("YT_OAUTH") or "null")
+    if not oauth or clave not in oauth.get("tokens", {}):
+        return
+    hoy = AHORA.date()
+    desde = lambda dias: (hoy - dt.timedelta(days=dias)).isoformat()
+    r = yt["resumen"]
+    try:
+        token = token_acceso(oauth, clave)
+        tot = informe(token, startDate=desde(28), endDate=hoy.isoformat(),
+                      metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,"
+                              "subscribersGained,subscribersLost")
+        t = tot[0] if tot else {}
+        r["a28"] = {"visitas": t.get("views"), "horas": round((t.get("estimatedMinutesWatched") or 0) / 60, 1),
+                    "duracion_media_s": t.get("averageViewDuration"),
+                    "porcentaje_visto": round(t["averageViewPercentage"], 1) if t.get("averageViewPercentage") else None,
+                    "sus_ganados": t.get("subscribersGained"), "sus_perdidos": t.get("subscribersLost")}
+        # Requisitos del Programa de Partners: horas de vídeo largo en 365 días y visitas de Shorts en 90 días.
+        try:
+            por_tipo = informe(token, startDate=desde(365), endDate=hoy.isoformat(), dimensions="creatorContentType",
+                               metrics="views,estimatedMinutesWatched")
+            largo = sum(f["estimatedMinutesWatched"] for f in por_tipo if f["creatorContentType"] == "VIDEO_ON_DEMAND")
+            r["horas_largos_365"] = round(largo / 60, 1)
+            shorts90 = informe(token, startDate=desde(90), endDate=hoy.isoformat(), dimensions="creatorContentType",
+                               metrics="views")
+            r["visitas_shorts_90"] = sum(f["views"] for f in shorts90 if f["creatorContentType"] == "SHORTS")
+        except RuntimeError as e:
+            avisos.append({"nivel": "aviso", "cuenta": nombre, "texto": f"YouTube Analytics (por tipo): {e}"})
+        videos = informe(token, startDate="2020-01-01", endDate=hoy.isoformat(), dimensions="video",
+                         metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage",
+                         sort="-views", maxResults=200)
+        por_id = {v["video"]: v for v in videos}
+        for p in yt["publicaciones"]:
+            v = por_id.get(p["enlace"].rsplit("/", 1)[-1].split("=")[-1])
+            if v:
+                p["visionado_medio_s"] = v["averageViewDuration"]
+                p["porcentaje_visto"] = round(v["averageViewPercentage"], 1)
+                p["horas"] = round(v["estimatedMinutesWatched"] / 60, 1)
+        r["analytics"] = True
+    except Exception as e:
+        avisos.append({"nivel": "serio", "cuenta": nombre, "texto": f"YouTube Analytics: {e}"})
+
+
 # ---------- TikTok ----------
 def tiktok(cfg, avisos, nombre):
     usuario = cfg["usuario"]
@@ -174,6 +242,8 @@ def main():
                   "instagram": instagram(c["ig"], avisos, n) if c.get("ig") else None,
                   "youtube": youtube(c["yt"], avisos, n) if c.get("yt") else None,
                   "tiktok": tiktok(c["tiktok"], avisos, n) if c.get("tiktok") else None}
+        if cuenta["youtube"]:
+            youtube_analytics(c["id"], cuenta["youtube"], avisos, n)
         if c.get("token_ig_caduca"):
             dias = (dt.date.fromisoformat(c["token_ig_caduca"]) - AHORA.date()).days
             if dias < 0:
@@ -201,6 +271,8 @@ def main():
         if c["youtube"]:
             r["yt_sus"] = c["youtube"]["resumen"]["suscriptores"]
             r["yt_vis"] = c["youtube"]["resumen"]["visitas_recientes"]
+            if c["youtube"]["resumen"].get("horas_largos_365") is not None:
+                r["yt_horas"] = c["youtube"]["resumen"]["horas_largos_365"]
         if c["tiktok"]:
             r["tt_seg"] = c["tiktok"]["resumen"]["seguidores"]
             r["tt_lik"] = c["tiktok"]["resumen"]["me_gusta"]
