@@ -1,6 +1,6 @@
 """Autoriza al panel a leer YouTube Analytics (solo lectura) de cada canal. Se ejecuta UNA vez, en tu ordenador.
 
-    python autorizar_youtube.py
+    python autorizar_youtube.py            (o: python autorizar_youtube.py RUTA_DEL_JSON)
 
 1. Lee el cliente OAuth (el archivo client_secret_*.json que descargas de Google Cloud) de la carpeta Descargas.
 2. Para cada canal abre el navegador: eliges el canal y aceptas el permiso de solo lectura.
@@ -25,10 +25,14 @@ PUERTO = 8899
 
 
 def cliente():
-    descargas = os.path.join(os.path.expanduser("~"), "Downloads")
-    archivos = sorted(glob.glob(os.path.join(descargas, "client_secret_*.json")), key=os.path.getmtime)
+    if len(sys.argv) > 1:   # ruta del archivo, si no está en Descargas
+        archivos = [sys.argv[1]]
+    else:
+        casa = os.path.expanduser("~")
+        archivos = sorted({f for d in ("Downloads", "Descargas", "Desktop", "Escritorio")
+                           for f in glob.glob(os.path.join(casa, d, "client_secret_*.json"))}, key=os.path.getmtime)
     if not archivos:
-        sys.exit("No encuentro ningún client_secret_*.json en Descargas.")
+        sys.exit("No encuentro ningún client_secret_*.json en Descargas. Pasa la ruta: python autorizar_youtube.py RUTA")
     datos = json.load(open(archivos[-1], encoding="utf-8"))
     datos = datos.get("installed") or datos.get("web")
     return archivos[-1], datos["client_id"], datos["client_secret"]
