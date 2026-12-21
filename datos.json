@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T08:58+00:00",
+ "generado": "2026-12-21T09:34+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 10,
+     "publicaciones": 11,
      "visitas_total": 688,
      "visitas_7d": 688,
-     "publicados_7d": 10,
+     "publicados_7d": 11,
      "compartidos_7d": 0,
-     "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-21T06:52:00+00:00"
+     "visionado_medio_s": 4.5,
+     "actualizado": "2026-12-21T09:21:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T09:21:32+00:00",
+      "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
+      "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-20T21:24:21+00:00",
@@ -232,9 +246,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 2,
-     "visitas_recientes": 2719,
+     "visitas_recientes": 2727,
      "videos_recientes": 4,
-     "visitas_7d": 2719,
+     "visitas_7d": 2727,
      "publicados_7d": 4,
      "largos": 1,
      "a28": {
@@ -274,7 +288,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 727,
+      "visitas": 735,
       "me_gusta": 2
      },
      {
@@ -302,44 +316,15 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 2,
-     "visitas_total": 264,
-     "visitas_7d": 264,
-     "publicados_7d": 2,
+     "publicaciones": 0,
+     "visitas_total": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-21T06:52:00+00:00"
+     "visionado_medio_s": null,
+     "actualizado": "2026-12-21T09:14:00+00:00"
     },
-    "publicaciones": [
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-20T18:27:48+00:00",
-      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhLi3__slgc/",
-      "tipo": "reel",
-      "visitas": 133,
-      "alcance": 114,
-      "me_gusta": 5,
-      "comentarios": 2,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 14.2
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-20T11:53:32+00:00",
-      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhK1yXsgPdK/",
-      "tipo": "reel",
-      "visitas": 131,
-      "alcance": 112,
-      "me_gusta": 0,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 8.3
-     }
-    ]
+    "publicaciones": []
    },
    "youtube": {
     "resumen": {
@@ -378,5 +363,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.5 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
