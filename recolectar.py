@@ -174,8 +174,15 @@ def informe(token, **params):
 
 def youtube_analytics(clave, yt, avisos, nombre):
     """Añade a yt['resumen'] horas vistas, retención y suscriptores ganados, y a cada vídeo su retención."""
-    oauth = json.loads(os.environ.get("YT_OAUTH") or "null")
-    if not oauth or clave not in oauth.get("tokens", {}):
+    crudo = (os.environ.get("YT_OAUTH") or "").lstrip("\ufeff").strip()
+    if not crudo:
+        return
+    try:
+        oauth = json.loads(crudo)
+    except json.JSONDecodeError:
+        avisos.append({"nivel": "serio", "cuenta": nombre, "texto": "YouTube Analytics: el secreto YT_OAUTH no es un JSON válido."})
+        return
+    if clave not in oauth.get("tokens", {}):
         return
     hoy = AHORA.date()
     desde = lambda dias: (hoy - dt.timedelta(days=dias)).isoformat()

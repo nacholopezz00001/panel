@@ -100,7 +100,7 @@ def main():
             print(f"    Ese no era «{nombre}» (has elegido {items[0]['snippet']['title'] if items else 'ninguno'}). "
                   "Otra vez.")
     secreto = json.dumps({"client_id": client_id, "client_secret": client_secret, "tokens": tokens})
-    subprocess.run("clip", input=secreto.encode("utf-16"), check=True)
+    subprocess.run("clip", input=secreto.encode("utf-16-le"), check=True)
     print("\nHecho. El secreto está copiado en el portapapeles (no se muestra ni se guarda).")
     print("Pégalo en GitHub: repo panel → Settings → Secrets and variables → Actions → secreto YT_OAUTH.")
 
