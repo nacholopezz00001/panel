@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T13:40+00:00",
+ "generado": "2026-12-21T15:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 11,
-     "visitas_total": 710,
-     "visitas_7d": 710,
+     "visitas_total": 714,
+     "visitas_7d": 714,
      "publicados_7d": 11,
      "compartidos_7d": 0,
      "visionado_medio_s": 4.7,
-     "actualizado": "2026-12-21T12:41:00+00:00"
+     "actualizado": "2026-12-21T13:49:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,8 +25,8 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 22,
-      "alcance": 24,
+      "visitas": 26,
+      "alcance": 26,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -187,15 +187,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 3,
-     "visitas_total": 2799,
-     "visitas_7d": 2799,
-     "publicados_7d": 3,
+     "publicaciones": 4,
+     "visitas_total": 2922,
+     "visitas_7d": 2922,
+     "publicados_7d": 4,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-21T11:56:00+00:00"
+     "visionado_medio_s": 11.1,
+     "actualizado": "2026-12-21T14:37:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T12:39:34+00:00",
+      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhNf2cZwLgt/",
+      "tipo": "reel",
+      "visitas": 123,
+      "alcance": 109,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 10.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-19T16:59:52+00:00",
@@ -245,10 +259,10 @@
      "usuario": "reto_en5",
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
-     "suscriptores": 2,
-     "visitas_recientes": 3091,
+     "suscriptores": 4,
+     "visitas_recientes": 3457,
      "videos_recientes": 5,
-     "visitas_7d": 3091,
+     "visitas_7d": 3457,
      "publicados_7d": 5,
      "largos": 1,
      "a28": {
@@ -270,8 +284,8 @@
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
-      "visitas": 352,
-      "me_gusta": 6
+      "visitas": 718,
+      "me_gusta": 13
      },
      {
       "plataforma": "youtube",
@@ -326,12 +340,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 1,
-     "visitas_total": 0,
-     "visitas_7d": 0,
+     "visitas_total": 1,
+     "visitas_7d": 1,
      "publicados_7d": 1,
      "compartidos_7d": 0,
-     "visionado_medio_s": 0.0,
-     "actualizado": "2026-12-21T12:00:00+00:00"
+     "visionado_medio_s": 1.0,
+     "actualizado": "2026-12-21T13:49:00+00:00"
     },
     "publicaciones": [
      {
@@ -340,13 +354,13 @@
       "titulo": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta C",
       "enlace": "https://www.instagram.com/reel/DhNbYReBJEC/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 1,
+      "alcance": 1,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 1.0
      }
     ]
    },
