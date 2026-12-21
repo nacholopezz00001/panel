@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T09:34+00:00",
+ "generado": "2026-12-21T10:30+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -193,7 +193,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-21T08:39:00+00:00"
+     "actualizado": "2026-12-21T10:10:00+00:00"
     },
     "publicaciones": [
      {
@@ -203,7 +203,7 @@
       "enlace": "https://www.instagram.com/reel/DhI0DeOM_CI/",
       "tipo": "reel",
       "visitas": 1232,
-      "alcance": 1038,
+      "alcance": 1039,
       "me_gusta": 30,
       "comentarios": 1,
       "compartidos": 0,
@@ -231,7 +231,7 @@
       "enlace": "https://www.instagram.com/reel/DhFe2Gvt3_y/",
       "tipo": "reel",
       "visitas": 1316,
-      "alcance": 1059,
+      "alcance": 1061,
       "me_gusta": 32,
       "comentarios": 0,
       "compartidos": 0,
@@ -246,9 +246,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 2,
-     "visitas_recientes": 2727,
+     "visitas_recientes": 2731,
      "videos_recientes": 4,
-     "visitas_7d": 2727,
+     "visitas_7d": 2731,
      "publicados_7d": 4,
      "largos": 1,
      "a28": {
@@ -288,7 +288,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 735,
+      "visitas": 737,
       "me_gusta": 2
      },
      {
@@ -297,7 +297,7 @@
       "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
       "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
       "tipo": "short",
-      "visitas": 814,
+      "visitas": 816,
       "me_gusta": 5,
       "visionado_medio_s": 13,
       "porcentaje_visto": 46.2,
@@ -322,7 +322,7 @@
      "publicados_7d": 0,
      "compartidos_7d": 0,
      "visionado_medio_s": null,
-     "actualizado": "2026-12-21T09:14:00+00:00"
+     "actualizado": "2026-12-21T10:12:00+00:00"
     },
     "publicaciones": []
    },
