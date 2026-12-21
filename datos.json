@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T18:13+00:00",
+ "generado": "2026-12-21T19:25+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 12,
-     "visitas_total": 847,
-     "visitas_7d": 847,
+     "visitas_total": 849,
+     "visitas_7d": 849,
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-21T17:18:00+00:00"
+     "actualizado": "2026-12-21T18:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -26,7 +26,7 @@
       "enlace": "https://www.instagram.com/reel/DhNt7PKIIF0/",
       "tipo": "reel",
       "visitas": 119,
-      "alcance": 106,
+      "alcance": 107,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
@@ -39,8 +39,8 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 40,
-      "alcance": 37,
+      "visitas": 42,
+      "alcance": 39,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -201,15 +201,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 4,
-     "visitas_total": 2923,
-     "visitas_7d": 2923,
-     "publicados_7d": 4,
+     "publicaciones": 5,
+     "visitas_total": 3050,
+     "visitas_7d": 3050,
+     "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-21T17:16:00+00:00"
+     "visionado_medio_s": 11.4,
+     "actualizado": "2026-12-21T19:24:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T17:54:42+00:00",
+      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhOD6YoBzbs/",
+      "tipo": "reel",
+      "visitas": 127,
+      "alcance": 103,
+      "me_gusta": 1,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 12.5
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-21T12:39:34+00:00",
@@ -274,10 +288,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 4,
-     "visitas_recientes": 3791,
-     "videos_recientes": 5,
-     "visitas_7d": 3791,
-     "publicados_7d": 5,
+     "visitas_recientes": 4089,
+     "videos_recientes": 6,
+     "visitas_7d": 4089,
+     "publicados_7d": 6,
      "largos": 1,
      "a28": {
       "visitas": 216,
@@ -294,6 +308,15 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:35+00:00",
+      "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
+      "tipo": "short",
+      "visitas": 276,
+      "me_gusta": 2
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-21T12:00:29+00:00",
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
@@ -307,7 +330,7 @@
       "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
       "tipo": "short",
-      "visitas": 557,
+      "visitas": 554,
       "me_gusta": 4
      },
      {
@@ -325,7 +348,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 766,
+      "visitas": 791,
       "me_gusta": 2
      },
      {
@@ -359,7 +382,7 @@
      "publicados_7d": 1,
      "compartidos_7d": 0,
      "visionado_medio_s": 3.3,
-     "actualizado": "2026-12-21T17:17:00+00:00"
+     "actualizado": "2026-12-21T19:24:00+00:00"
     },
     "publicaciones": [
      {
@@ -384,10 +407,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 0,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
+     "visitas_recientes": 164,
+     "videos_recientes": 1,
+     "visitas_7d": 164,
+     "publicados_7d": 1,
      "largos": 0,
      "a28": {
       "visitas": 0,
@@ -401,7 +424,17 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:16+00:00",
+      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
+      "tipo": "short",
+      "visitas": 164,
+      "me_gusta": 3
+     }
+    ]
    },
    "tiktok": {
     "resumen": {
