@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T11:24+00:00",
+ "generado": "2026-12-21T12:21+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -193,7 +193,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-21T10:10:00+00:00"
+     "actualizado": "2026-12-21T11:56:00+00:00"
     },
     "publicaciones": [
      {
@@ -246,10 +246,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 2,
-     "visitas_recientes": 2729,
-     "videos_recientes": 4,
-     "visitas_7d": 2729,
-     "publicados_7d": 4,
+     "visitas_recientes": 2748,
+     "videos_recientes": 5,
+     "visitas_7d": 2748,
+     "publicados_7d": 5,
      "largos": 1,
      "a28": {
       "visitas": 216,
@@ -264,6 +264,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T12:00:29+00:00",
+      "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
+      "tipo": "short",
+      "visitas": 19,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-20T19:00:06+00:00",
@@ -316,15 +325,30 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 0,
+     "publicaciones": 1,
      "visitas_total": 0,
      "visitas_7d": 0,
-     "publicados_7d": 0,
+     "publicados_7d": 1,
      "compartidos_7d": 0,
-     "visionado_medio_s": null,
-     "actualizado": "2026-12-21T10:12:00+00:00"
+     "visionado_medio_s": 0.0,
+     "actualizado": "2026-12-21T12:00:00+00:00"
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T12:00:31+00:00",
+      "titulo": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta C",
+      "enlace": "https://www.instagram.com/reel/DhNbYReBJEC/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     }
+    ]
    },
    "youtube": {
     "resumen": {
