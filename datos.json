@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:24+00:00",
+ "generado": "2026-12-21T16:23+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,23 +10,37 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 11,
-     "visitas_total": 714,
-     "visitas_7d": 714,
-     "publicados_7d": 11,
+     "publicaciones": 12,
+     "visitas_total": 836,
+     "visitas_7d": 836,
+     "publicados_7d": 12,
      "compartidos_7d": 0,
-     "visionado_medio_s": 4.7,
-     "actualizado": "2026-12-21T13:49:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-21T16:21:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T14:42:38+00:00",
+      "titulo": "Comparas tus días normales con los mejores momentos de los d",
+      "enlace": "https://www.instagram.com/reel/DhNt7PKIIF0/",
+      "tipo": "reel",
+      "visitas": 116,
+      "alcance": 104,
+      "me_gusta": 3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 6.8
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-21T09:21:32+00:00",
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 26,
-      "alcance": 26,
+      "visitas": 32,
+      "alcance": 30,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -188,12 +202,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 4,
-     "visitas_total": 2922,
-     "visitas_7d": 2922,
+     "visitas_total": 2923,
+     "visitas_7d": 2923,
      "publicados_7d": 4,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-21T14:37:00+00:00"
+     "actualizado": "2026-12-21T16:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -202,13 +216,13 @@
       "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhNf2cZwLgt/",
       "tipo": "reel",
-      "visitas": 123,
-      "alcance": 109,
+      "visitas": 124,
+      "alcance": 111,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.0
+      "visionado_medio_s": 10.2
      },
      {
       "plataforma": "instagram",
@@ -260,9 +274,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 4,
-     "visitas_recientes": 3457,
+     "visitas_recientes": 3553,
      "videos_recientes": 5,
-     "visitas_7d": 3457,
+     "visitas_7d": 3553,
      "publicados_7d": 5,
      "largos": 1,
      "a28": {
@@ -284,8 +298,8 @@
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
-      "visitas": 718,
-      "me_gusta": 13
+      "visitas": 794,
+      "me_gusta": 12
      },
      {
       "plataforma": "youtube",
@@ -293,7 +307,7 @@
       "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
       "tipo": "short",
-      "visitas": 556,
+      "visitas": 553,
       "me_gusta": 4
      },
      {
@@ -311,7 +325,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 745,
+      "visitas": 768,
       "me_gusta": 2
      },
      {
@@ -340,12 +354,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 1,
-     "visitas_total": 1,
-     "visitas_7d": 1,
+     "visitas_total": 3,
+     "visitas_7d": 3,
      "publicados_7d": 1,
      "compartidos_7d": 0,
-     "visionado_medio_s": 1.0,
-     "actualizado": "2026-12-21T13:49:00+00:00"
+     "visionado_medio_s": 3.3,
+     "actualizado": "2026-12-21T16:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -354,13 +368,13 @@
       "titulo": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta C",
       "enlace": "https://www.instagram.com/reel/DhNbYReBJEC/",
       "tipo": "reel",
-      "visitas": 1,
-      "alcance": 1,
+      "visitas": 3,
+      "alcance": 3,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.0
+      "visionado_medio_s": 3.3
      }
     ]
    },
@@ -401,11 +415,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.7 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
