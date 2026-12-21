@@ -1,0 +1,349 @@
+{
+ "generado": "2026-12-21T08:15+00:00",
+ "cuentas": [
+  {
+   "id": "menteenclaro",
+   "nombre": "Mente en Claro",
+   "tema": "Psicología",
+   "instagram": {
+    "resumen": {
+     "usuario": "menteenclaro4",
+     "enlace": "https://www.instagram.com/menteenclaro4/",
+     "seguidores": 0,
+     "publicaciones": 10,
+     "visitas_total": 688,
+     "visitas_7d": 688,
+     "publicados_7d": 10,
+     "compartidos_7d": 0,
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-21T06:52:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T21:24:21+00:00",
+      "titulo": "Parece que va al revés, pero pedir un pequeño favor puede ha",
+      "enlace": "https://www.instagram.com/p/DhL3I9tI_3n/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T14:26:32+00:00",
+      "titulo": "Cada «sí» que no quieres es un «no» a ti 🔋",
+      "enlace": "https://www.instagram.com/reel/DhLHRgwh80S/",
+      "tipo": "reel",
+      "visitas": 116,
+      "alcance": 107,
+      "me_gusta": 2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 6.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T08:34:11+00:00",
+      "titulo": "Parece que va al revés, pero pedir un pequeño favor puede ha",
+      "enlace": "https://www.instagram.com/reel/DhKe-M7SkEa/",
+      "tipo": "reel",
+      "visitas": 118,
+      "alcance": 98,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 6.3
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T20:01:32+00:00",
+      "titulo": "Si siempre lo dejas para mañana, no eres vago. Seguramente e",
+      "enlace": "https://www.instagram.com/p/DhJI4bTDMZ3/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T13:54:58+00:00",
+      "titulo": "Darle vueltas a algo parece útil… pero no es lo mismo que re",
+      "enlace": "https://www.instagram.com/reel/DhIe5AfBOtS/",
+      "tipo": "reel",
+      "visitas": 112,
+      "alcance": 107,
+      "me_gusta": 2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 4.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T08:10:31+00:00",
+      "titulo": "Si siempre lo dejas para mañana, no eres vago. Seguramente e",
+      "enlace": "https://www.instagram.com/reel/DhH3eKrhjtu/",
+      "tipo": "reel",
+      "visitas": 69,
+      "alcance": 62,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.4
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T20:54:40+00:00",
+      "titulo": "Tu cerebro no está hecho para acertar, está hecho para decid",
+      "enlace": "https://www.instagram.com/p/DhGqKCCDYxb/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T14:57:35+00:00",
+      "titulo": "No es pereza: es tu cerebro huyendo de una emoción incómoda ",
+      "enlace": "https://www.instagram.com/reel/DhGBQY0he9t/",
+      "tipo": "reel",
+      "visitas": 115,
+      "alcance": 109,
+      "me_gusta": 4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 4.9
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T08:37:15+00:00",
+      "titulo": "Ese precio tachado no está ahí por casualidad. Se llama efec",
+      "enlace": "https://www.instagram.com/reel/DhFVvB6B0J7/",
+      "tipo": "reel",
+      "visitas": 158,
+      "alcance": 135,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 5.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-17T04:07:56+00:00",
+      "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
+      "enlace": "https://www.instagram.com/p/DhCSKOPjUMT/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     }
+    ]
+   },
+   "youtube": null,
+   "tiktok": null
+  },
+  {
+   "id": "retoen5",
+   "nombre": "Reto en 5",
+   "tema": "Encuentra el emoji distinto",
+   "instagram": {
+    "resumen": {
+     "usuario": "parecementira5",
+     "enlace": "https://www.instagram.com/reto_en5/",
+     "seguidores": 0,
+     "publicaciones": 2,
+     "visitas_total": 264,
+     "visitas_7d": 264,
+     "publicados_7d": 2,
+     "compartidos_7d": 0,
+     "visionado_medio_s": 11.2,
+     "actualizado": "2026-12-21T06:49:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T18:27:48+00:00",
+      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhLi3__slgc/",
+      "tipo": "reel",
+      "visitas": 133,
+      "alcance": 114,
+      "me_gusta": 5,
+      "comentarios": 2,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 14.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T11:53:32+00:00",
+      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhK1yXsgPdK/",
+      "tipo": "reel",
+      "visitas": 131,
+      "alcance": 112,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 8.3
+     }
+    ]
+   },
+   "youtube": {
+    "resumen": {
+     "usuario": "reto_en5",
+     "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
+     "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
+     "suscriptores": 2,
+     "visitas_recientes": 2724,
+     "videos_recientes": 4,
+     "visitas_7d": 2724,
+     "publicados_7d": 4,
+     "largos": 1
+    },
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-20T19:00:06+00:00",
+      "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
+      "tipo": "short",
+      "visitas": 556,
+      "me_gusta": 4
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-20T12:00:19+00:00",
+      "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
+      "tipo": "short",
+      "visitas": 622,
+      "me_gusta": 5
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-19T16:00:16+00:00",
+      "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
+      "tipo": "vídeo",
+      "visitas": 730,
+      "me_gusta": 2
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-19T07:30:39+00:00",
+      "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
+      "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
+      "tipo": "short",
+      "visitas": 816,
+      "me_gusta": 5
+     }
+    ]
+   },
+   "tiktok": null
+  },
+  {
+   "id": "parecementira",
+   "nombre": "Parece Mentira",
+   "tema": "Historias reales increíbles",
+   "instagram": {
+    "resumen": {
+     "usuario": "parecementira5",
+     "enlace": "https://www.instagram.com/parecementira5/",
+     "seguidores": 0,
+     "publicaciones": 2,
+     "visitas_total": 264,
+     "visitas_7d": 264,
+     "publicados_7d": 2,
+     "compartidos_7d": 0,
+     "visionado_medio_s": 11.2,
+     "actualizado": "2026-12-21T06:52:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T18:27:48+00:00",
+      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhLi3__slgc/",
+      "tipo": "reel",
+      "visitas": 133,
+      "alcance": 114,
+      "me_gusta": 5,
+      "comentarios": 2,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 14.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T11:53:32+00:00",
+      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhK1yXsgPdK/",
+      "tipo": "reel",
+      "visitas": 131,
+      "alcance": 112,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 8.3
+     }
+    ]
+   },
+   "youtube": {
+    "resumen": {
+     "usuario": "parecementira5",
+     "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
+     "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
+     "suscriptores": 0,
+     "visitas_recientes": 0,
+     "videos_recientes": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
+     "largos": 0
+    },
+    "publicaciones": []
+   },
+   "tiktok": {
+    "resumen": {
+     "usuario": "parecementira5",
+     "enlace": "https://www.tiktok.com/@parecementira5",
+     "seguidores": 4,
+     "me_gusta": 13,
+     "videos": 2
+    },
+    "publicaciones": []
+   }
+  }
+ ],
+ "avisos": [
+  {
+   "nivel": "critico",
+   "cuenta": "Reto en 5",
+   "texto": "Instagram: las estadísticas son de @parecementira5, no de @reto_en5."
+  }
+ ]
+}

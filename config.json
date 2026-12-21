@@ -1,0 +1,31 @@
+{
+ "cuentas": [
+  {
+   "id": "menteenclaro",
+   "nombre": "Mente en Claro",
+   "tema": "Psicología",
+   "ig": {"repo": "nacholopezz00001/menteenclaro", "usuario": "menteenclaro4"},
+   "yt": null,
+   "tiktok": null,
+   "token_ig_caduca": null
+  },
+  {
+   "id": "retoen5",
+   "nombre": "Reto en 5",
+   "tema": "Encuentra el emoji distinto",
+   "ig": {"repo": "nacholopezz00001/retoen5", "usuario": "reto_en5"},
+   "yt": {"canal": "UCFdRMLE00DDzShHQR-4BqgQ", "usuario": "reto_en5"},
+   "tiktok": null,
+   "token_ig_caduca": "2027-02-14"
+  },
+  {
+   "id": "parecementira",
+   "nombre": "Parece Mentira",
+   "tema": "Historias reales increíbles",
+   "ig": {"repo": "nacholopezz00001/parecementira", "usuario": "parecementira5"},
+   "yt": {"canal": "UC8Dx4HDwrrPEuQH2V8xfYpQ", "usuario": "parecementira5"},
+   "tiktok": {"usuario": "parecementira5"},
+   "token_ig_caduca": null
+  }
+ ]
+}

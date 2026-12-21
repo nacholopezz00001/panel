@@ -1,0 +1,33 @@
+name: Actualizar el panel
+
+on:
+  schedule:
+    - cron: "35 * * * *"   # cada hora, después de que los repos de Instagram saquen sus estadísticas
+  workflow_dispatch:
+  push:
+    paths: ["recolectar.py", "config.json"]
+
+permissions:
+  contents: write
+
+concurrency: panel
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recoger datos
+        run: python recolectar.py
+
+      - name: Guardar
+        run: |
+          git config user.name "panel"
+          git config user.email "panel@users.noreply.github.com"
+          git add datos.json historico.json
+          git diff --cached --quiet || (git commit -m "Datos $(date -u +'%Y-%m-%d %H:%M')" && git pull --rebase && git push)

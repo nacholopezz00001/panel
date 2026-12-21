@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de cuentas</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='9' width='3' height='6' rx='1' fill='%23257de0'/><rect x='6.5' y='5' width='3' height='10' rx='1' fill='%23257de0'/><rect x='12' y='1' width='3' height='14' rx='1' fill='%23257de0'/></svg>">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff;
+  --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894;
+  --good: #0aac23; --good-text: #006c10; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d;
+  --wash: rgba(37,125,224,0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919;
+    --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888;
+    --good-text: #53c556;
+    --wash: rgba(51,140,237,0.14);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: inherit; }
+h1 { font-size: 24px; margin: 0; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+.sub { color: var(--ink-2); font-size: 13px; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+button, .chip { font: inherit; font-size: 13px; color: var(--ink); background: var(--surface); border: 1px solid var(--ring);
+  border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+button:hover, .chip:hover { background: var(--wash); }
+.chip[aria-pressed="true"] { border-color: var(--s1); background: var(--wash); font-weight: 600; }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; padding: 16px 18px; }
+section { margin-top: 20px; }
+
+/* avisos */
+.avisos { display: grid; gap: 8px; }
+.alerta { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: var(--surface);
+  border: 1px solid var(--ring); border-left-width: 5px; font-size: 14px; }
+.alerta .et { font-weight: 700; white-space: nowrap; }
+.alerta.critico { border-left-color: var(--critical); }
+.alerta.serio { border-left-color: var(--serious); }
+.alerta.aviso { border-left-color: var(--warning); }
+.alerta.ok { border-left-color: var(--good); }
+.ico { width: 18px; height: 18px; flex: none; margin-top: 1px; }
+
+/* cifras */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.tile .val { font-size: 32px; font-weight: 700; margin-top: 2px; }
+.tile .det { color: var(--ink-2); font-size: 13px; }
+.meter { height: 8px; border-radius: 4px; background: var(--grid); margin-top: 8px; overflow: hidden; }
+.meter > div { height: 100%; background: var(--s1); border-radius: 4px; }
+
+/* cuentas */
+.cuentas { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+.cuenta h3 { margin: 0; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+.punto { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.plat { border-top: 1px solid var(--grid); margin-top: 12px; padding-top: 10px; }
+.plat-cab { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; color: var(--ink-2); }
+.plat-cab b { color: var(--ink); font-size: 14px; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
+.cifra .n { font-size: 20px; font-weight: 650; }
+.cifra .l { font-size: 12px; color: var(--ink-2); }
+.vacio { color: var(--ink-2); font-size: 13px; font-style: italic; margin-top: 6px; }
+
+/* gráfica */
+.filtros { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.filtros .sep { width: 1px; height: 20px; background: var(--grid); margin: 0 6px; }
+.grafica { position: relative; }
+.grafica svg { width: 100%; height: 300px; display: block; overflow: visible; }
+.leyenda { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); margin-top: 8px; }
+.leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.tip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--ring); border-radius: 8px;
+  padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); display: none; min-width: 150px; z-index: 2; }
+.tip .f { color: var(--ink-2); margin-bottom: 4px; }
+.tip .r { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.tip .r span:first-child { display: inline-flex; gap: 6px; align-items: center; }
+.nota { color: var(--ink-2); font-size: 13px; margin: 6px 0 0; }
+
+/* tabla */
+.tabla-env { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+td.tit { white-space: normal; min-width: 220px; }
+th { color: var(--ink-2); font-weight: 600; cursor: pointer; user-select: none; }
+th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+th[aria-sort]::after { content: " ▾"; }
+th[aria-sort="ascending"]::after { content: " ▴"; }
+tbody tr:hover { background: var(--wash); }
+.etq { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--ring); color: var(--ink-2); }
+.cargando { color: var(--ink-2); padding: 40px 0; text-align: center; }
+@media (max-width: 560px) { .tile .val { font-size: 26px; } .cifra .n { font-size: 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Panel de cuentas</h1>
+      <div class="sub" id="actualizado">Cargando…</div>
+    </div>
+    <button id="recargar" type="button">Actualizar</button>
+  </header>
+
+  <div id="contenido"><div class="cargando">Cargando datos…</div></div>
+</main>
+
+<script>
+const COLORES = ["var(--s1)", "var(--s2)", "var(--s3)"];
+const NIVELES = {
+  critico: {et: "Crítico", ico: '<svg class="ico" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="var(--critical)"/><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>'},
+  serio:   {et: "Error",   ico: '<svg class="ico" viewBox="0 0 20 20"><path d="M10 1.5l9 16H1z" fill="var(--serious)"/><path d="M10 7v5" stroke="#0b0b0b" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14.6" r="1.2" fill="#0b0b0b"/></svg>'},
+  aviso:   {et: "Aviso",   ico: '<svg class="ico" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="var(--warning)"/><path d="M10 5.5v6" stroke="#0b0b0b" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14.4" r="1.2" fill="#0b0b0b"/></svg>'},
+  ok:      {et: "Todo bien", ico: '<svg class="ico" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="var(--good)"/><path d="M6 10.5l2.7 2.7L14 7.8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'},
+};
+const PLAT = {instagram: "Instagram", youtube: "YouTube", tiktok: "TikTok"};
+const fmt = n => n == null ? "—" : new Intl.NumberFormat("es-ES").format(n);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const fechaCorta = iso => new Intl.DateTimeFormat("es-ES", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid"}).format(new Date(iso));
+function hace(iso) {
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 1) return "ahora mismo";
+  if (min < 60) return `hace ${min} min`;
+  const h = Math.round(min / 60);
+  return h < 48 ? `hace ${h} h` : `hace ${Math.round(h / 24)} días`;
+}
+
+let DATOS, HIST, estado = {metrica: "seguidores", cuenta: "todas", plataforma: "todas", orden: "fecha", asc: false, tabla: false};
+
+async function cargar() {
+  const t = Date.now();
+  const [d, h] = await Promise.all([
+    fetch(`datos.json?t=${t}`).then(r => r.json()),
+    fetch(`historico.json?t=${t}`).then(r => r.ok ? r.json() : []).catch(() => []),
+  ]);
+  DATOS = d; HIST = h;
+  pintar();
+}
+
+function sumar(...xs) { const v = xs.filter(x => typeof x === "number"); return v.length ? v.reduce((a, b) => a + b, 0) : null; }
+function seguidoresCuenta(c) {
+  return sumar(c.instagram?.resumen.seguidores, c.youtube?.resumen.suscriptores, c.tiktok?.resumen.seguidores);
+}
+
+function pintar() {
+  document.getElementById("actualizado").textContent =
+    `Datos de ${fechaCorta(DATOS.generado)} (${hace(DATOS.generado)}) · se actualiza solo cada hora`;
+  const cs = DATOS.cuentas;
+  const segTot = sumar(...cs.map(seguidoresCuenta));
+  const vis7 = sumar(...cs.flatMap(c => [c.instagram?.resumen.visitas_7d, c.youtube?.resumen.visitas_7d]));
+  const pub7 = sumar(...cs.flatMap(c => [c.instagram?.resumen.publicados_7d, c.youtube?.resumen.publicados_7d]));
+  const subsYT = cs.filter(c => c.youtube).map(c => ({n: c.nombre, s: c.youtube.resumen.suscriptores ?? 0}));
+  const mejorYT = subsYT.sort((a, b) => b.s - a.s)[0];
+
+  const avisos = DATOS.avisos.length ? DATOS.avisos : [{nivel: "ok", cuenta: "Todas", texto: "No hay nada raro en las cuentas."}];
+  const orden = {critico: 0, serio: 1, aviso: 2, ok: 3};
+  avisos.sort((a, b) => orden[a.nivel] - orden[b.nivel]);
+
+  document.getElementById("contenido").innerHTML = `
+    <section class="avisos" aria-label="Avisos">
+      ${avisos.map(a => `<div class="alerta ${a.nivel}">${NIVELES[a.nivel].ico}
+        <div><span class="et">${NIVELES[a.nivel].et}</span> · <b>${esc(a.cuenta)}</b> — ${esc(a.texto)}</div></div>`).join("")}
+    </section>
+
+    <section class="tiles">
+      <div class="card tile"><div class="sub">Seguidores en total</div><div class="val">${fmt(segTot)}</div>
+        <div class="det">Instagram + YouTube + TikTok, las 3 cuentas</div></div>
+      <div class="card tile"><div class="sub">Visitas de lo publicado en 7 días</div><div class="val">${fmt(vis7)}</div>
+        <div class="det">${fmt(pub7)} publicaciones en Instagram y YouTube</div></div>
+      <div class="card tile"><div class="sub">Camino a cobrar en YouTube</div>
+        <div class="val">${fmt(mejorYT?.s)} <span class="sub">/ 1.000 suscriptores</span></div>
+        <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${mejorYT?.s ?? 0}"><div style="width:${Math.min(100, (mejorYT?.s ?? 0) / 10)}%"></div></div>
+        <div class="det">Mejor canal: ${esc(mejorYT?.n ?? "—")}. Además hacen falta 4.000 h de vídeo largo o 10 M de visitas en Shorts.</div></div>
+    </section>
+
+    <section class="cuentas">${cs.map((c, i) => tarjeta(c, i)).join("")}</section>
+
+    <section class="card">
+      <h2>Evolución</h2>
+      <div class="filtros" role="group" aria-label="Qué mostrar">
+        <button class="chip" data-metrica="seguidores" aria-pressed="${estado.metrica === "seguidores"}">Seguidores</button>
+        <button class="chip" data-metrica="visitas" aria-pressed="${estado.metrica === "visitas"}">Visitas</button>
+        <span class="sep"></span>
+        <button class="chip" id="ver-tabla" aria-pressed="${estado.tabla}">Ver como tabla</button>
+      </div>
+      <div class="grafica" id="grafica"></div>
+      <p class="nota" id="nota-grafica"></p>
+    </section>
+
+    <section class="card">
+      <h2>Publicaciones recientes</h2>
+      <div class="filtros" id="filtros-pub"></div>
+      <div class="tabla-env" id="tabla-pub"></div>
+      <p class="nota">Instagram: las últimas 50 de cada cuenta. YouTube: los últimos 15 vídeos públicos de cada canal (los programados no salen hasta que se publican). TikTok no da la lista de vídeos sin iniciar sesión.</p>
+    </section>`;
+
+  document.querySelectorAll("[data-metrica]").forEach(b => b.onclick = () => { estado.metrica = b.dataset.metrica; pintar(); });
+  document.getElementById("ver-tabla").onclick = () => { estado.tabla = !estado.tabla; pintar(); };
+  grafica();
+  publicaciones();
+}
+
+function bloque(nombre, r, cifras, extra = "") {
+  return `<div class="plat"><div class="plat-cab"><b>${nombre}</b>
+    <a href="${esc(r.enlace)}" target="_blank" rel="noopener">${r.usuario ? "@" + esc(r.usuario) : "abrir"}</a></div>
+    <div class="cifras">${cifras.map(([n, l]) => `<div class="cifra"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("")}</div>${extra}</div>`;
+}
+
+function tarjeta(c, i) {
+  let h = `<div class="card cuenta"><h3><span class="punto" style="background:${COLORES[i]}"></span>${esc(c.nombre)}</h3>
+    <div class="sub">${esc(c.tema)}</div>`;
+  const ig = c.instagram?.resumen;
+  if (ig) h += bloque("Instagram", ig, [
+    [fmt(ig.seguidores), "seguidores"],
+    [fmt(ig.visitas_7d), `visitas (${ig.publicados_7d} reels, 7 días)`],
+    [ig.visionado_medio_s == null ? "—" : `${String(ig.visionado_medio_s).replace(".", ",")} s`, "visionado medio"],
+  ], `<div class="sub" style="margin-top:4px">Datos de Instagram ${hace(ig.actualizado)} · ${fmt(ig.compartidos_7d)} compartidos en 7 días</div>`);
+  else h += `<div class="plat"><div class="plat-cab"><b>Instagram</b></div><div class="vacio">Sin datos.</div></div>`;
+  const yt = c.youtube?.resumen;
+  if (yt) h += bloque("YouTube", yt, [
+    [fmt(yt.suscriptores), "suscriptores"],
+    [fmt(yt.visitas_7d), `visitas (${yt.publicados_7d} vídeos, 7 días)`],
+    [fmt(yt.visitas_recientes), `visitas de los últimos ${yt.videos_recientes}`],
+  ], `<div class="sub" style="margin-top:4px"><a href="${esc(yt.studio)}" target="_blank" rel="noopener">Abrir YouTube Studio</a> para horas y retención</div>`);
+  else h += `<div class="plat"><div class="plat-cab"><b>YouTube</b></div><div class="vacio">Esta cuenta no tiene canal.</div></div>`;
+  const tt = c.tiktok?.resumen;
+  if (tt) h += bloque("TikTok", tt, [[fmt(tt.seguidores), "seguidores"], [fmt(tt.me_gusta), "me gusta"], [fmt(tt.videos), "vídeos"]]);
+  else h += `<div class="plat"><div class="plat-cab"><b>TikTok</b></div><div class="vacio">${c.id === "parecementira" ? "Sin datos esta hora." : "Esta cuenta no tiene TikTok."}</div></div>`;
+  return h + "</div>";
+}
+
+/* ---------- Gráfica de líneas: una serie por cuenta ---------- */
+function valorHist(m, id) {
+  const r = m.c[id]; if (!r) return null;
+  return estado.metrica === "seguidores" ? sumar(r.ig_seg, r.yt_sus, r.tt_seg) : sumar(r.ig_vis, r.yt_vis);
+}
+
+function grafica() {
+  const cont = document.getElementById("grafica");
+  const nota = document.getElementById("nota-grafica");
+  const cs = DATOS.cuentas;
+  const series = cs.map((c, i) => ({id: c.id, nombre: c.nombre, color: COLORES[i],
+    puntos: HIST.map(m => ({t: new Date(m.t), v: valorHist(m, c.id)})).filter(p => p.v != null)}));
+  nota.textContent = estado.metrica === "seguidores"
+    ? "Seguidores = Instagram + suscriptores de YouTube + TikTok, sumados por cuenta."
+    : "Visitas = suma de las visitas de las publicaciones que se pueden leer (las 50 últimas de Instagram y los 15 últimos vídeos de YouTube).";
+
+  if (estado.tabla) {
+    const filas = HIST.slice().reverse();
+    cont.innerHTML = `<div class="tabla-env" style="max-height:320px;overflow-y:auto"><table><thead><tr><th>Fecha</th>${cs.map(c => `<th class="num">${esc(c.nombre)}</th>`).join("")}</tr></thead>
+      <tbody>${filas.map(m => `<tr><td>${fechaCorta(m.t)}</td>${cs.map(c => `<td class="num">${fmt(valorHist(m, c.id))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    return;
+  }
+  if (HIST.length < 2) {
+    cont.innerHTML = `<div class="vacio" style="padding:40px 0;text-align:center">La gráfica aparece en cuanto haya 2 horas de datos (se guarda una muestra cada hora).</div>`;
+    return;
+  }
+
+  const W = cont.clientWidth || 800, H = 300, m = {l: 44, r: 120, t: 12, b: 28};
+  const todos = series.flatMap(s => s.puntos);
+  const t0 = Math.min(...todos.map(p => p.t)), t1 = Math.max(...todos.map(p => p.t));
+  const vmax = Math.max(1, ...todos.map(p => p.v));
+  // paso «redondo» (1, 2, 5, 10, 20, 50…) para unas 4 marcas enteras
+  const bruto = Math.max(1, vmax / 4), mag = Math.pow(10, Math.floor(Math.log10(bruto)));
+  const paso = [1, 2, 5, 10].map(f => f * mag).find(p => p >= bruto);
+  const tope = Math.ceil(vmax / paso) * paso;
+  const x = t => m.l + (t1 === t0 ? 0.5 : (t - t0) / (t1 - t0)) * (W - m.l - m.r);
+  const y = v => m.t + (1 - v / tope) * (H - m.t - m.b);
+  const ticks = Array.from({length: Math.round(tope / paso) + 1}, (_, i) => i * paso);
+  const diasX = [];
+  for (let d = new Date(t0); d <= t1; d = new Date(+d + 86400000)) diasX.push(new Date(d));
+  const cadaX = Math.max(1, Math.ceil(diasX.length / 7));
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución de ${estado.metrica} por cuenta">`;
+  ticks.forEach(v => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${v === 0 ? "var(--axis)" : "var(--grid)"}" stroke-width="1"/>
+    <text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--ink-2)" style="font-variant-numeric:tabular-nums">${fmt(v)}</text>`);
+  diasX.forEach((d, i) => { if (i % cadaX === 0) svg += `<text x="${x(d)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${new Intl.DateTimeFormat("es-ES", {day: "numeric", month: "short", timeZone: "Europe/Madrid"}).format(d)}</text>`; });
+  // etiquetas directas al final, separadas para que no se pisen
+  const finales = series.filter(s => s.puntos.length).map(s => ({s, y: y(s.puntos.at(-1).v)})).sort((a, b) => a.y - b.y);
+  for (let i = 1; i < finales.length; i++) if (finales[i].y - finales[i - 1].y < 16) finales[i].y = finales[i - 1].y + 16;
+  series.forEach(s => {
+    if (!s.puntos.length) return;
+    const d = s.puntos.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join("");
+    svg += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const u = s.puntos.at(-1);
+    svg += `<circle cx="${x(u.t)}" cy="${y(u.v)}" r="4" fill="${s.color}" stroke="var(--surface)" stroke-width="2"/>`;
+  });
+  finales.forEach(f => svg += `<text x="${W - m.r + 10}" y="${f.y + 4}" font-size="12" fill="var(--ink)">${esc(f.s.nombre)} · ${fmt(f.s.puntos.at(-1).v)}</text>`);
+  svg += `<line id="cruz" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)" stroke-width="1" visibility="hidden"/>
+    <g id="marcas"></g><rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent" id="zona"/></svg>`;
+  cont.innerHTML = svg + `<div class="tip" id="tip"></div>
+    <div class="leyenda">${series.map(s => `<span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span>`).join("")}</div>`;
+
+  // capa de hover: cruz + tooltip con el valor de cada cuenta en la hora más cercana
+  const zona = cont.querySelector("#zona"), cruz = cont.querySelector("#cruz"), marcas = cont.querySelector("#marcas"), tip = cont.querySelector("#tip");
+  const svgEl = cont.querySelector("svg");
+  const mover = ev => {
+    const caja = svgEl.getBoundingClientRect();
+    const px = (ev.clientX - caja.left) * (W / caja.width);
+    let mejor = HIST[0];
+    HIST.forEach(h => { if (Math.abs(x(new Date(h.t)) - px) < Math.abs(x(new Date(mejor.t)) - px)) mejor = h; });
+    const cx = x(new Date(mejor.t));
+    cruz.setAttribute("x1", cx); cruz.setAttribute("x2", cx); cruz.setAttribute("visibility", "visible");
+    marcas.innerHTML = series.map(s => { const v = valorHist(mejor, s.id); return v == null ? "" :
+      `<circle cx="${cx}" cy="${y(v)}" r="5" fill="${s.color}" stroke="var(--surface)" stroke-width="2"/>`; }).join("");
+    tip.innerHTML = `<div class="f">${fechaCorta(mejor.t)}</div>` + series.map(s =>
+      `<div class="r"><span><span class="punto" style="background:${s.color}"></span>${esc(s.nombre)}</span><b>${fmt(valorHist(mejor, s.id))}</b></div>`).join("");
+    tip.style.display = "block";
+    const izq = cx * caja.width / W;
+    tip.style.left = Math.min(izq + 12, caja.width - tip.offsetWidth - 4) + "px";
+    tip.style.top = "10px";
+  };
+  zona.addEventListener("pointermove", mover);
+  zona.addEventListener("pointerleave", () => { tip.style.display = "none"; cruz.setAttribute("visibility", "hidden"); marcas.innerHTML = ""; });
+}
+
+/* ---------- Tabla de publicaciones ---------- */
+const COLS = [
+  {k: "fecha", t: "Fecha"}, {k: "cuenta", t: "Cuenta"}, {k: "plataforma", t: "Red"}, {k: "titulo", t: "Publicación"},
+  {k: "visitas", t: "Visitas", num: 1}, {k: "me_gusta", t: "Me gusta", num: 1}, {k: "compartidos", t: "Compart.", num: 1},
+  {k: "visionado_medio_s", t: "Visionado medio", num: 1},
+];
+function publicaciones() {
+  const filas = DATOS.cuentas.flatMap(c => ["instagram", "youtube"].flatMap(p =>
+    (c[p]?.publicaciones || []).map(x => ({...x, cuenta: c.nombre, cuentaId: c.id}))));
+  const chips = (grupo, opciones) => opciones.map(([v, t]) =>
+    `<button class="chip" data-${grupo}="${v}" aria-pressed="${estado[grupo] === v}">${t}</button>`).join("");
+  document.getElementById("filtros-pub").innerHTML =
+    chips("cuenta", [["todas", "Todas las cuentas"], ...DATOS.cuentas.map(c => [c.id, c.nombre])]) +
+    `<span class="sep"></span>` + chips("plataforma", [["todas", "Todas las redes"], ["instagram", "Instagram"], ["youtube", "YouTube"]]);
+  document.querySelectorAll("[data-cuenta]").forEach(b => b.onclick = () => { estado.cuenta = b.dataset.cuenta; publicaciones(); });
+  document.querySelectorAll("[data-plataforma]").forEach(b => b.onclick = () => { estado.plataforma = b.dataset.plataforma; publicaciones(); });
+
+  let v = filas.filter(f => (estado.cuenta === "todas" || f.cuentaId === estado.cuenta) &&
+                            (estado.plataforma === "todas" || f.plataforma === estado.plataforma));
+  const k = estado.orden;
+  v.sort((a, b) => {
+    const A = a[k] ?? -Infinity, B = b[k] ?? -Infinity;
+    const r = typeof A === "string" && typeof B === "string" ? A.localeCompare(B) : A - B;
+    return estado.asc ? r : -r;
+  });
+  v = v.slice(0, 100);
+  const celda = (f, c) => {
+    if (c.k === "fecha") return fechaCorta(f.fecha);
+    if (c.k === "plataforma") return `<span class="etq">${PLAT[f.plataforma]}${f.tipo === "vídeo" ? " · largo" : ""}</span>`;
+    if (c.k === "titulo") return f.enlace ? `<a href="${esc(f.enlace)}" target="_blank" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo);
+    if (c.k === "visionado_medio_s") return f[c.k] == null ? "—" : `${String(f[c.k]).replace(".", ",")} s`;
+    if (c.num) return fmt(f[c.k]);
+    return esc(f[c.k]);
+  };
+  document.getElementById("tabla-pub").innerHTML = v.length ? `<table><thead><tr>${COLS.map(c =>
+      `<th class="${c.num ? "num" : ""}" data-col="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.asc ? "ascending" : "descending"}"` : ""}>${c.t}</th>`).join("")}</tr></thead>
+      <tbody>${v.map(f => `<tr>${COLS.map(c => `<td class="${c.num ? "num" : ""} ${c.k === "titulo" ? "tit" : ""}">${celda(f, c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`
+    : `<div class="vacio">No hay publicaciones con estos filtros.</div>`;
+  document.querySelectorAll("th[data-col]").forEach(th => th.onclick = () => {
+    if (estado.orden === th.dataset.col) estado.asc = !estado.asc; else { estado.orden = th.dataset.col; estado.asc = false; }
+    publicaciones();
+  });
+}
+
+document.getElementById("recargar").onclick = () => cargar();
+let ancho = window.innerWidth;
+window.addEventListener("resize", () => { if (DATOS && Math.abs(window.innerWidth - ancho) > 40) { ancho = window.innerWidth; grafica(); } });
+setInterval(cargar, 5 * 60 * 1000);
+cargar().catch(e => { document.getElementById("contenido").innerHTML = `<div class="cargando">No se pudieron cargar los datos: ${esc(e.message)}</div>`; });
+</script>
+</body>
+</html>
