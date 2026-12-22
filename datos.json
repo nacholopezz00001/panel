@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:28+00:00",
+ "generado": "2026-12-22T20:19+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -244,12 +244,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 7,
-     "visitas_total": 3307,
-     "visitas_7d": 3307,
+     "visitas_total": 3309,
+     "visitas_7d": 3309,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-22T19:02:00+00:00"
+     "actualizado": "2026-12-22T19:57:00+00:00"
     },
     "publicaciones": [
      {
@@ -272,8 +272,8 @@
       "titulo": "Reto #6 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhP7IGuRaJZ/",
       "tipo": "reel",
-      "visitas": 122,
-      "alcance": 109,
+      "visitas": 124,
+      "alcance": 110,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
@@ -358,17 +358,17 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5873,
+     "visitas_recientes": 6182,
      "videos_recientes": 8,
-     "visitas_7d": 5873,
+     "visitas_7d": 6182,
      "publicados_7d": 8,
      "largos": 1,
      "a28": {
-      "visitas": 1162,
-      "horas": 15.9,
-      "duracion_media_s": 59,
-      "porcentaje_visto": 20.2,
-      "sus_ganados": 1,
+      "visitas": 2731,
+      "horas": 34.5,
+      "duracion_media_s": 61,
+      "porcentaje_visto": 21.7,
+      "sus_ganados": 2,
       "sus_perdidos": 0
      },
      "horas_largos_365": 0.0,
@@ -382,8 +382,8 @@
       "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
       "tipo": "short",
-      "visitas": 167,
-      "me_gusta": 0
+      "visitas": 448,
+      "me_gusta": 1
      },
      {
       "plataforma": "youtube",
@@ -391,7 +391,7 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 713,
+      "visitas": 717,
       "me_gusta": 6
      },
      {
@@ -400,7 +400,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 688,
+      "visitas": 712,
       "me_gusta": 7
      },
      {
@@ -419,7 +419,10 @@
       "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
       "tipo": "short",
       "visitas": 643,
-      "me_gusta": 4
+      "me_gusta": 4,
+      "visionado_medio_s": 17,
+      "porcentaje_visto": 59.6,
+      "horas": 1.2
      },
      {
       "plataforma": "youtube",
@@ -428,7 +431,10 @@
       "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
       "tipo": "short",
       "visitas": 899,
-      "me_gusta": 8
+      "me_gusta": 8,
+      "visionado_medio_s": 21,
+      "porcentaje_visto": 73.4,
+      "horas": 1.8
      },
      {
       "plataforma": "youtube",
@@ -438,9 +444,9 @@
       "tipo": "vídeo",
       "visitas": 894,
       "me_gusta": 3,
-      "visionado_medio_s": 117,
-      "porcentaje_visto": 17.0,
-      "horas": 13.1
+      "visionado_medio_s": 127,
+      "porcentaje_visto": 18.5,
+      "horas": 28.6
      },
      {
       "plataforma": "youtube",
@@ -451,8 +457,8 @@
       "visitas": 821,
       "me_gusta": 5,
       "visionado_medio_s": 20,
-      "porcentaje_visto": 71.2,
-      "horas": 2.8
+      "porcentaje_visto": 71.0,
+      "horas": 2.9
      }
     ]
    },
@@ -512,9 +518,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 1002,
+     "visitas_recientes": 1135,
      "videos_recientes": 2,
-     "visitas_7d": 1002,
+     "visitas_7d": 1135,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -536,8 +542,8 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 7,
-      "me_gusta": 0
+      "visitas": 140,
+      "me_gusta": 1
      },
      {
       "plataforma": "youtube",
