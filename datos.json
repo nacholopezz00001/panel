@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T23:13+00:00",
+ "generado": "2026-12-22T00:08+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 13,
-     "visitas_total": 899,
-     "visitas_7d": 899,
+     "visitas_total": 908,
+     "visitas_7d": 908,
      "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-21T22:16:00+00:00"
+     "actualizado": "2026-12-21T23:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
       "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
       "tipo": "reel",
-      "visitas": 45,
-      "alcance": 41,
+      "visitas": 49,
+      "alcance": 45,
       "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.0
+      "visionado_medio_s": 4.8
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Comparas tus días normales con los mejores momentos de los d",
       "enlace": "https://www.instagram.com/reel/DhNt7PKIIF0/",
       "tipo": "reel",
-      "visitas": 119,
-      "alcance": 107,
+      "visitas": 120,
+      "alcance": 108,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 6.7
+      "visionado_medio_s": 6.6
      },
      {
       "plataforma": "instagram",
@@ -53,8 +53,8 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 47,
-      "alcance": 44,
+      "visitas": 51,
+      "alcance": 49,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
@@ -221,7 +221,7 @@
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-21T22:15:00+00:00"
+     "actualizado": "2026-12-21T23:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -399,7 +399,7 @@
      "publicados_7d": 1,
      "compartidos_7d": 0,
      "visionado_medio_s": 3.3,
-     "actualizado": "2026-12-21T22:15:00+00:00"
+     "actualizado": "2026-12-21T23:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -424,9 +424,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 607,
+     "visitas_recientes": 727,
      "videos_recientes": 1,
-     "visitas_7d": 607,
+     "visitas_7d": 727,
      "publicados_7d": 1,
      "largos": 0,
      "a28": {
@@ -448,7 +448,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 607,
+      "visitas": 727,
       "me_gusta": 7
      }
     ]
