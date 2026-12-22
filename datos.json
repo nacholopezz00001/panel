@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:24+00:00",
+ "generado": "2026-12-22T16:26+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -16,7 +16,7 @@
      "publicados_7d": 15,
      "compartidos_7d": 0,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-22T15:23:00+00:00"
+     "actualizado": "2026-12-22T16:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -249,7 +249,7 @@
      "publicados_7d": 6,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.0,
-     "actualizado": "2026-12-22T15:21:00+00:00"
+     "actualizado": "2026-12-22T16:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -344,9 +344,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5420,
+     "visitas_recientes": 5584,
      "videos_recientes": 7,
-     "visitas_7d": 5420,
+     "visitas_7d": 5584,
      "publicados_7d": 7,
      "largos": 1,
      "a28": {
@@ -368,7 +368,7 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 559,
+      "visitas": 711,
       "me_gusta": 6
      },
      {
@@ -377,8 +377,8 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 654,
-      "me_gusta": 4
+      "visitas": 661,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
@@ -386,7 +386,7 @@
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
-      "visitas": 1046,
+      "visitas": 1048,
       "me_gusta": 11
      },
      {
@@ -404,7 +404,7 @@
       "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
       "tipo": "short",
-      "visitas": 896,
+      "visitas": 898,
       "me_gusta": 8
      },
      {
@@ -413,7 +413,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 893,
+      "visitas": 894,
       "me_gusta": 3,
       "visionado_medio_s": 117,
       "porcentaje_visto": 17.0,
@@ -450,7 +450,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-22T15:22:00+00:00"
+     "actualizado": "2026-12-22T16:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -489,9 +489,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 1001,
+     "visitas_recientes": 995,
      "videos_recientes": 1,
-     "visitas_7d": 1001,
+     "visitas_7d": 995,
      "publicados_7d": 1,
      "largos": 0,
      "a28": {
@@ -513,7 +513,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1001,
+      "visitas": 995,
       "me_gusta": 7
      }
     ]
