@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:23+00:00",
+ "generado": "2026-12-22T18:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -358,13 +358,13 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5591,
+     "visitas_recientes": 5678,
      "videos_recientes": 7,
-     "visitas_7d": 5591,
+     "visitas_7d": 5678,
      "publicados_7d": 7,
      "largos": 1,
      "a28": {
-      "visitas": 1163,
+      "visitas": 1162,
       "horas": 15.9,
       "duracion_media_s": 59,
       "porcentaje_visto": 20.2,
@@ -409,7 +409,7 @@
       "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
       "tipo": "short",
-      "visitas": 556,
+      "visitas": 643,
       "me_gusta": 4
      },
      {
