@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T21:15+00:00",
+ "generado": "2026-12-22T22:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 16,
-     "visitas_total": 1111,
-     "visitas_7d": 1111,
+     "visitas_total": 1180,
+     "visitas_7d": 1180,
      "publicados_7d": 16,
      "compartidos_7d": 0,
-     "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-22T20:32:00+00:00"
+     "visionado_medio_s": 5.5,
+     "actualizado": "2026-12-22T21:50:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Controlarlo todo calma la ansiedad… solo un rato. Después, l",
       "enlace": "https://www.instagram.com/reel/DhQ29W-RFcN/",
       "tipo": "reel",
-      "visitas": 9,
-      "alcance": 0,
+      "visitas": 78,
+      "alcance": 60,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 5.4
      },
      {
       "plataforma": "instagram",
@@ -372,9 +372,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6265,
+     "visitas_recientes": 6390,
      "videos_recientes": 8,
-     "visitas_7d": 6265,
+     "visitas_7d": 6390,
      "publicados_7d": 8,
      "largos": 1,
      "a28": {
@@ -396,7 +396,7 @@
       "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
       "tipo": "short",
-      "visitas": 507,
+      "visitas": 606,
       "me_gusta": 1
      },
      {
@@ -414,8 +414,8 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 736,
-      "me_gusta": 7
+      "visitas": 762,
+      "me_gusta": 6
      },
      {
       "plataforma": "youtube",
@@ -493,7 +493,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-22T20:32:00+00:00"
+     "actualizado": "2026-12-22T21:50:00+00:00"
     },
     "publicaciones": [
      {
@@ -531,10 +531,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 3,
-     "visitas_recientes": 1309,
+     "suscriptores": 4,
+     "visitas_recientes": 1516,
      "videos_recientes": 2,
-     "visitas_7d": 1309,
+     "visitas_7d": 1516,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -556,8 +556,8 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 314,
-      "me_gusta": 5
+      "visitas": 521,
+      "me_gusta": 8
      },
      {
       "plataforma": "youtube",
@@ -582,11 +582,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
