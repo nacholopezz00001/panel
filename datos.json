@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T10:24+00:00",
+ "generado": "2026-12-22T11:18+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 14,
-     "visitas_total": 1083,
-     "visitas_7d": 1083,
+     "visitas_total": 1095,
+     "visitas_7d": 1095,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-22T09:38:00+00:00"
+     "actualizado": "2026-12-22T11:17:00+00:00"
     },
     "publicaciones": [
      {
@@ -26,12 +26,12 @@
       "enlace": "https://www.instagram.com/reel/DhPpc-rBvqs/",
       "tipo": "reel",
       "visitas": 116,
-      "alcance": 110,
+      "alcance": 116,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 2,
-      "visionado_medio_s": 5.8
+      "visionado_medio_s": 5.6
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
       "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
       "tipo": "reel",
-      "visitas": 94,
-      "alcance": 85,
-      "me_gusta": 2,
+      "visitas": 106,
+      "alcance": 99,
+      "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 4.9
+      "visionado_medio_s": 5.0
      },
      {
       "plataforma": "instagram",
@@ -229,15 +229,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 5,
+     "publicaciones": 6,
      "visitas_total": 3051,
      "visitas_7d": 3051,
-     "publicados_7d": 5,
+     "publicados_7d": 6,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-22T09:36:00+00:00"
+     "visionado_medio_s": 9.5,
+     "actualizado": "2026-12-22T11:16:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T11:16:41+00:00",
+      "titulo": "Reto #6 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhP7IGuRaJZ/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-21T17:54:42+00:00",
