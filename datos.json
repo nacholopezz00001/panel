@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:17+00:00",
+ "generado": "2026-12-22T19:28+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 15,
-     "visitas_total": 1098,
-     "visitas_7d": 1098,
+     "visitas_total": 1100,
+     "visitas_7d": 1100,
      "publicados_7d": 15,
      "compartidos_7d": 0,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-22T17:21:00+00:00"
+     "visionado_medio_s": 5.4,
+     "actualizado": "2026-12-22T19:05:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
       "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
       "tipo": "reel",
-      "visitas": 1,
-      "alcance": 0,
+      "visitas": 3,
+      "alcance": 2,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.3
+      "visionado_medio_s": 8.7
      },
      {
       "plataforma": "instagram",
@@ -244,12 +244,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 7,
-     "visitas_total": 3173,
-     "visitas_7d": 3173,
+     "visitas_total": 3307,
+     "visitas_7d": 3307,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.5,
-     "actualizado": "2026-12-22T17:21:00+00:00"
+     "visionado_medio_s": 10.8,
+     "actualizado": "2026-12-22T19:02:00+00:00"
     },
     "publicaciones": [
      {
@@ -258,13 +258,13 @@
       "titulo": "Reto #7 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhQk5zPg_GA/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
+      "visitas": 134,
+      "alcance": 111,
+      "me_gusta": 5,
       "comentarios": 1,
       "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 0.0
+      "guardados": 1,
+      "visionado_medio_s": 9.3
      },
      {
       "plataforma": "instagram",
@@ -358,10 +358,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5678,
-     "videos_recientes": 7,
-     "visitas_7d": 5678,
-     "publicados_7d": 7,
+     "visitas_recientes": 5873,
+     "videos_recientes": 8,
+     "visitas_7d": 5873,
+     "publicados_7d": 8,
      "largos": 1,
      "a28": {
       "visitas": 1162,
@@ -378,6 +378,15 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:40+00:00",
+      "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
+      "tipo": "short",
+      "visitas": 167,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-22T12:00:11+00:00",
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
@@ -391,8 +400,8 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 661,
-      "me_gusta": 5
+      "visitas": 688,
+      "me_gusta": 7
      },
      {
       "plataforma": "youtube",
@@ -418,7 +427,7 @@
       "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
       "tipo": "short",
-      "visitas": 898,
+      "visitas": 899,
       "me_gusta": 8
      },
      {
@@ -464,7 +473,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-22T17:21:00+00:00"
+     "actualizado": "2026-12-22T19:05:00+00:00"
     },
     "publicaciones": [
      {
@@ -503,10 +512,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 995,
-     "videos_recientes": 1,
-     "visitas_7d": 995,
-     "publicados_7d": 1,
+     "visitas_recientes": 1002,
+     "videos_recientes": 2,
+     "visitas_7d": 1002,
+     "publicados_7d": 2,
      "largos": 0,
      "a28": {
       "visitas": 0,
@@ -521,6 +530,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:23+00:00",
+      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
+      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
+      "tipo": "short",
+      "visitas": 7,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-21T19:00:16+00:00",
@@ -544,11 +562,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
