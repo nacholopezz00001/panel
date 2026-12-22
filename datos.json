@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T07:46+00:00",
+ "generado": "2026-12-22T09:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 13,
-     "visitas_total": 948,
-     "visitas_7d": 948,
-     "publicados_7d": 13,
+     "publicaciones": 14,
+     "visitas_total": 958,
+     "visitas_7d": 958,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 5.1,
-     "actualizado": "2026-12-22T07:45:00+00:00"
+     "visionado_medio_s": 4.6,
+     "actualizado": "2026-12-22T08:42:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T08:42:00+00:00",
+      "titulo": "Lo que no se dice no desaparece: se acumula 🌧️",
+      "enlace": "https://www.instagram.com/reel/DhPpc-rBvqs/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-21T19:44:19+00:00",
       "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
       "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
       "tipo": "reel",
-      "visitas": 76,
-      "alcance": 70,
+      "visitas": 85,
+      "alcance": 76,
       "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 4.9
+      "visionado_medio_s": 5.1
      },
      {
       "plataforma": "instagram",
@@ -53,13 +67,13 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 64,
-      "alcance": 59,
+      "visitas": 65,
+      "alcance": 61,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.0
+      "visionado_medio_s": 2.9
      },
      {
       "plataforma": "instagram",
@@ -221,7 +235,7 @@
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-22T07:44:00+00:00"
+     "actualizado": "2026-12-22T08:40:00+00:00"
     },
     "publicaciones": [
      {
@@ -302,11 +316,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 4,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
-     "largos": 0,
+     "visitas_recientes": 4795,
+     "videos_recientes": 6,
+     "visitas_7d": 4795,
+     "publicados_7d": 6,
+     "largos": 1,
      "a28": {
       "visitas": 1163,
       "horas": 15.9,
@@ -319,7 +333,68 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:35+00:00",
+      "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
+      "tipo": "short",
+      "visitas": 652,
+      "me_gusta": 4
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T12:00:29+00:00",
+      "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
+      "tipo": "short",
+      "visitas": 1045,
+      "me_gusta": 11
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-20T19:00:06+00:00",
+      "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
+      "tipo": "short",
+      "visitas": 554,
+      "me_gusta": 4
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-20T12:00:19+00:00",
+      "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
+      "tipo": "short",
+      "visitas": 836,
+      "me_gusta": 8
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-19T16:00:16+00:00",
+      "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
+      "tipo": "vídeo",
+      "visitas": 892,
+      "me_gusta": 2,
+      "visionado_medio_s": 117,
+      "porcentaje_visto": 17.0,
+      "horas": 13.1
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-19T07:30:39+00:00",
+      "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
+      "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
+      "tipo": "short",
+      "visitas": 816,
+      "me_gusta": 5,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 71.2,
+      "horas": 2.8
+     }
+    ]
    },
    "tiktok": null
   },
@@ -338,7 +413,7 @@
      "publicados_7d": 1,
      "compartidos_7d": 0,
      "visionado_medio_s": 4.2,
-     "actualizado": "2026-12-22T07:45:00+00:00"
+     "actualizado": "2026-12-22T08:41:00+00:00"
     },
     "publicaciones": [
      {
@@ -363,10 +438,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
+     "visitas_recientes": 1001,
+     "videos_recientes": 1,
+     "visitas_7d": 1001,
+     "publicados_7d": 1,
      "largos": 0,
      "a28": {
       "visitas": 0,
@@ -380,7 +455,17 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:16+00:00",
+      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
+      "tipo": "short",
+      "visitas": 1001,
+      "me_gusta": 7
+     }
+    ]
    },
    "tiktok": {
     "resumen": {
@@ -396,14 +481,9 @@
  ],
  "avisos": [
   {
-   "nivel": "serio",
-   "cuenta": "Reto en 5",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Parece Mentira",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
