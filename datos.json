@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T12:17+00:00",
+ "generado": "2026-12-22T13:39+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -16,7 +16,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-22T11:17:00+00:00"
+     "actualizado": "2026-12-22T12:36:00+00:00"
     },
     "publicaciones": [
      {
@@ -230,12 +230,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 6,
-     "visitas_total": 3051,
-     "visitas_7d": 3051,
+     "visitas_total": 3173,
+     "visitas_7d": 3173,
      "publicados_7d": 6,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.5,
-     "actualizado": "2026-12-22T11:16:00+00:00"
+     "visionado_medio_s": 11.0,
+     "actualizado": "2026-12-22T13:37:00+00:00"
     },
     "publicaciones": [
      {
@@ -244,13 +244,13 @@
       "titulo": "Reto #6 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhP7IGuRaJZ/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
+      "visitas": 122,
+      "alcance": 109,
+      "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 9.6
      },
      {
       "plataforma": "instagram",
@@ -264,7 +264,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 12.3
+      "visionado_medio_s": 12.2
      },
      {
       "plataforma": "instagram",
@@ -278,7 +278,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.2
+      "visionado_medio_s": 10.1
      },
      {
       "plataforma": "instagram",
@@ -329,10 +329,10 @@
      "usuario": "reto_en5",
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
-     "suscriptores": 5,
-     "visitas_recientes": 4950,
+     "suscriptores": 7,
+     "visitas_recientes": 5411,
      "videos_recientes": 7,
-     "visitas_7d": 4950,
+     "visitas_7d": 5411,
      "publicados_7d": 7,
      "largos": 1,
      "a28": {
@@ -354,8 +354,8 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 95,
-      "me_gusta": 1
+      "visitas": 554,
+      "me_gusta": 6
      },
      {
       "plataforma": "youtube",
@@ -372,7 +372,7 @@
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
-      "visitas": 1045,
+      "visitas": 1046,
       "me_gusta": 11
      },
      {
@@ -411,7 +411,7 @@
       "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
       "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
       "tipo": "short",
-      "visitas": 816,
+      "visitas": 817,
       "me_gusta": 5,
       "visionado_medio_s": 20,
       "porcentaje_visto": 71.2,
@@ -431,12 +431,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 2,
-     "visitas_total": 8,
-     "visitas_7d": 8,
+     "visitas_total": 129,
+     "visitas_7d": 129,
      "publicados_7d": 2,
      "compartidos_7d": 0,
-     "visionado_medio_s": 2.1,
-     "actualizado": "2026-12-22T11:24:00+00:00"
+     "visionado_medio_s": 10.4,
+     "actualizado": "2026-12-22T13:39:00+00:00"
     },
     "publicaciones": [
      {
@@ -445,13 +445,13 @@
       "titulo": "Roy Sullivan, guardabosques del Parque Nacional Shenandoah (",
       "enlace": "https://www.instagram.com/reel/DhP8Ag3t_vy/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
+      "visitas": 121,
+      "alcance": 107,
+      "me_gusta": 1,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 10.0
      },
      {
       "plataforma": "instagram",
@@ -465,7 +465,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.2
+      "visionado_medio_s": 10.9
      }
     ]
    },
