@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T13:39+00:00",
+ "generado": "2026-12-22T15:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 14,
+     "publicaciones": 15,
      "visitas_total": 1095,
      "visitas_7d": 1095,
-     "publicados_7d": 14,
+     "publicados_7d": 15,
      "compartidos_7d": 0,
-     "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-22T12:36:00+00:00"
+     "visionado_medio_s": 4.8,
+     "actualizado": "2026-12-22T15:23:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T13:48:05+00:00",
+      "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
+      "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 2.3
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T08:42:00+00:00",
@@ -235,7 +249,7 @@
      "publicados_7d": 6,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.0,
-     "actualizado": "2026-12-22T13:37:00+00:00"
+     "actualizado": "2026-12-22T15:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -330,9 +344,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5411,
+     "visitas_recientes": 5420,
      "videos_recientes": 7,
-     "visitas_7d": 5411,
+     "visitas_7d": 5420,
      "publicados_7d": 7,
      "largos": 1,
      "a28": {
@@ -354,7 +368,7 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 554,
+      "visitas": 559,
       "me_gusta": 6
      },
      {
@@ -363,7 +377,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 652,
+      "visitas": 654,
       "me_gusta": 4
      },
      {
@@ -381,7 +395,7 @@
       "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
       "tipo": "short",
-      "visitas": 554,
+      "visitas": 556,
       "me_gusta": 4
      },
      {
@@ -399,7 +413,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 892,
+      "visitas": 893,
       "me_gusta": 3,
       "visionado_medio_s": 117,
       "porcentaje_visto": 17.0,
@@ -411,7 +425,7 @@
       "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
       "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
       "tipo": "short",
-      "visitas": 817,
+      "visitas": 816,
       "me_gusta": 5,
       "visionado_medio_s": 20,
       "porcentaje_visto": 71.2,
@@ -435,8 +449,8 @@
      "visitas_7d": 129,
      "publicados_7d": 2,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.4,
-     "actualizado": "2026-12-22T13:39:00+00:00"
+     "visionado_medio_s": 9.7,
+     "actualizado": "2026-12-22T15:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -465,7 +479,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.9
+      "visionado_medio_s": 9.4
      }
     ]
    },
@@ -516,5 +530,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
