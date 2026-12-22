@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T03:25+00:00",
+ "generado": "2026-12-22T04:27+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 13,
-     "visitas_total": 918,
-     "visitas_7d": 918,
+     "visitas_total": 921,
+     "visitas_7d": 921,
      "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-22T02:13:00+00:00"
+     "actualizado": "2026-12-22T03:44:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,8 +25,8 @@
       "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
       "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
       "tipo": "reel",
-      "visitas": 57,
-      "alcance": 52,
+      "visitas": 59,
+      "alcance": 54,
       "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
@@ -53,7 +53,7 @@
       "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
       "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
       "tipo": "reel",
-      "visitas": 53,
+      "visitas": 54,
       "alcance": 51,
       "me_gusta": 1,
       "comentarios": 0,
@@ -221,7 +221,7 @@
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-22T02:11:00+00:00"
+     "actualizado": "2026-12-22T03:41:00+00:00"
     },
     "publicaciones": [
      {
@@ -302,9 +302,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 4,
-     "visitas_recientes": 4543,
+     "visitas_recientes": 4622,
      "videos_recientes": 6,
-     "visitas_7d": 4543,
+     "visitas_7d": 4622,
      "publicados_7d": 6,
      "largos": 1,
      "a28": {
@@ -353,8 +353,8 @@
       "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
       "tipo": "short",
-      "visitas": 624,
-      "me_gusta": 10
+      "visitas": 679,
+      "me_gusta": 8
      },
      {
       "plataforma": "youtube",
@@ -362,7 +362,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 861,
+      "visitas": 885,
       "me_gusta": 2,
       "visionado_medio_s": 117,
       "porcentaje_visto": 17.0,
@@ -394,12 +394,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 1,
-     "visitas_total": 3,
-     "visitas_7d": 3,
+     "visitas_total": 8,
+     "visitas_7d": 8,
      "publicados_7d": 1,
      "compartidos_7d": 0,
-     "visionado_medio_s": 3.3,
-     "actualizado": "2026-12-22T02:13:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-22T03:43:00+00:00"
     },
     "publicaciones": [
      {
@@ -408,13 +408,13 @@
       "titulo": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta C",
       "enlace": "https://www.instagram.com/reel/DhNbYReBJEC/",
       "tipo": "reel",
-      "visitas": 3,
-      "alcance": 3,
+      "visitas": 8,
+      "alcance": 4,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.3
+      "visionado_medio_s": 5.0
      }
     ]
    },
@@ -424,9 +424,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 2,
-     "visitas_recientes": 936,
+     "visitas_recientes": 1001,
      "videos_recientes": 1,
-     "visitas_7d": 936,
+     "visitas_7d": 1001,
      "publicados_7d": 1,
      "largos": 0,
      "a28": {
@@ -448,7 +448,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 936,
+      "visitas": 1001,
       "me_gusta": 7
      }
     ]
