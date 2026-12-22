@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:19+00:00",
+ "generado": "2026-12-22T21:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 15,
-     "visitas_total": 1100,
-     "visitas_7d": 1100,
-     "publicados_7d": 15,
+     "publicaciones": 16,
+     "visitas_total": 1111,
+     "visitas_7d": 1111,
+     "publicados_7d": 16,
      "compartidos_7d": 0,
-     "visionado_medio_s": 5.4,
-     "actualizado": "2026-12-22T19:05:00+00:00"
+     "visionado_medio_s": 4.9,
+     "actualizado": "2026-12-22T20:32:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T19:59:33+00:00",
+      "titulo": "Controlarlo todo calma la ansiedad… solo un rato. Después, l",
+      "enlace": "https://www.instagram.com/reel/DhQ29W-RFcN/",
+      "tipo": "reel",
+      "visitas": 9,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T13:48:05+00:00",
       "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
       "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
       "tipo": "reel",
-      "visitas": 3,
-      "alcance": 2,
+      "visitas": 5,
+      "alcance": 3,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.7
+      "visionado_medio_s": 8.3
      },
      {
       "plataforma": "instagram",
@@ -249,7 +263,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-22T19:57:00+00:00"
+     "actualizado": "2026-12-22T21:14:00+00:00"
     },
     "publicaciones": [
      {
@@ -259,7 +273,7 @@
       "enlace": "https://www.instagram.com/reel/DhQk5zPg_GA/",
       "tipo": "reel",
       "visitas": 134,
-      "alcance": 111,
+      "alcance": 112,
       "me_gusta": 5,
       "comentarios": 1,
       "compartidos": 0,
@@ -358,9 +372,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6182,
+     "visitas_recientes": 6265,
      "videos_recientes": 8,
-     "visitas_7d": 6182,
+     "visitas_7d": 6265,
      "publicados_7d": 8,
      "largos": 1,
      "a28": {
@@ -382,7 +396,7 @@
       "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
       "tipo": "short",
-      "visitas": 448,
+      "visitas": 507,
       "me_gusta": 1
      },
      {
@@ -400,7 +414,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 712,
+      "visitas": 736,
       "me_gusta": 7
      },
      {
@@ -479,7 +493,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-22T19:05:00+00:00"
+     "actualizado": "2026-12-22T20:32:00+00:00"
     },
     "publicaciones": [
      {
@@ -517,10 +531,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 2,
-     "visitas_recientes": 1135,
+     "suscriptores": 3,
+     "visitas_recientes": 1309,
      "videos_recientes": 2,
-     "visitas_7d": 1135,
+     "visitas_7d": 1309,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -542,8 +556,8 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 140,
-      "me_gusta": 1
+      "visitas": 314,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
@@ -568,5 +582,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
