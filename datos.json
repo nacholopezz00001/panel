@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T16:26+00:00",
+ "generado": "2026-12-22T17:23+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 15,
-     "visitas_total": 1095,
-     "visitas_7d": 1095,
+     "visitas_total": 1098,
+     "visitas_7d": 1098,
      "publicados_7d": 15,
      "compartidos_7d": 0,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-22T16:25:00+00:00"
+     "actualizado": "2026-12-22T17:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,7 +25,7 @@
       "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
       "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
       "tipo": "reel",
-      "visitas": 0,
+      "visitas": 1,
       "alcance": 0,
       "me_gusta": 0,
       "comentarios": 0,
@@ -53,7 +53,7 @@
       "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
       "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
       "tipo": "reel",
-      "visitas": 106,
+      "visitas": 107,
       "alcance": 99,
       "me_gusta": 3,
       "comentarios": 0,
@@ -123,7 +123,7 @@
       "titulo": "Parece que va al revés, pero pedir un pequeño favor puede ha",
       "enlace": "https://www.instagram.com/reel/DhKe-M7SkEa/",
       "tipo": "reel",
-      "visitas": 118,
+      "visitas": 119,
       "alcance": 98,
       "me_gusta": 0,
       "comentarios": 0,
@@ -243,15 +243,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 6,
+     "publicaciones": 7,
      "visitas_total": 3173,
      "visitas_7d": 3173,
-     "publicados_7d": 6,
+     "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.0,
-     "actualizado": "2026-12-22T16:25:00+00:00"
+     "visionado_medio_s": 9.5,
+     "actualizado": "2026-12-22T17:21:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T17:21:27+00:00",
+      "titulo": "Reto #7 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhQk5zPg_GA/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T11:16:41+00:00",
@@ -344,9 +358,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5584,
+     "visitas_recientes": 5591,
      "videos_recientes": 7,
-     "visitas_7d": 5584,
+     "visitas_7d": 5591,
      "publicados_7d": 7,
      "largos": 1,
      "a28": {
@@ -368,7 +382,7 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 711,
+      "visitas": 713,
       "me_gusta": 6
      },
      {
@@ -425,7 +439,7 @@
       "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
       "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
       "tipo": "short",
-      "visitas": 816,
+      "visitas": 821,
       "me_gusta": 5,
       "visionado_medio_s": 20,
       "porcentaje_visto": 71.2,
@@ -450,7 +464,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-22T16:25:00+00:00"
+     "actualizado": "2026-12-22T17:21:00+00:00"
     },
     "publicaciones": [
      {
