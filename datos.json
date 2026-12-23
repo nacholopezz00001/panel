@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:14+00:00",
+ "generado": "2026-12-23T21:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 22,
-     "visitas_total": 1370,
-     "visitas_7d": 1370,
+     "visitas_total": 1371,
+     "visitas_7d": 1371,
      "publicados_7d": 18,
      "compartidos_7d": 2,
      "visionado_medio_s": 5.4,
-     "actualizado": "2026-12-23T19:11:00+00:00"
+     "actualizado": "2026-12-23T20:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -39,13 +39,13 @@
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 23,
-      "alcance": 20,
+      "visitas": 24,
+      "alcance": 21,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.4
+      "visionado_medio_s": 5.2
      },
      {
       "plataforma": "instagram",
@@ -286,12 +286,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 9,
-     "visitas_total": 3555,
-     "visitas_7d": 3555,
+     "visitas_total": 3575,
+     "visitas_7d": 3575,
      "publicados_7d": 9,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.0,
-     "actualizado": "2026-12-23T19:03:00+00:00"
+     "visionado_medio_s": 11.1,
+     "actualizado": "2026-12-23T20:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -300,13 +300,13 @@
       "titulo": "Reto #9 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
       "tipo": "reel",
-      "visitas": 104,
-      "alcance": 46,
+      "visitas": 124,
+      "alcance": 112,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.6
+      "visionado_medio_s": 10.6
      },
      {
       "plataforma": "instagram",
@@ -428,9 +428,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7656,
+     "visitas_recientes": 7760,
      "videos_recientes": 11,
-     "visitas_7d": 7656,
+     "visitas_7d": 7760,
      "publicados_7d": 11,
      "largos": 2,
      "a28": {
@@ -452,8 +452,8 @@
       "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
-      "visitas": 402,
-      "me_gusta": 2
+      "visitas": 490,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
@@ -462,10 +462,7 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -473,7 +470,7 @@
       "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
       "tipo": "short",
-      "visitas": 565,
+      "visitas": 571,
       "me_gusta": 6
      },
      {
@@ -482,7 +479,7 @@
       "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
       "tipo": "short",
-      "visitas": 631,
+      "visitas": 632,
       "me_gusta": 1
      },
      {
@@ -491,7 +488,7 @@
       "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
-      "visitas": 729,
+      "visitas": 730,
       "me_gusta": 6
      },
      {
@@ -500,7 +497,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 1006,
+      "visitas": 1013,
       "me_gusta": 8,
       "visionado_medio_s": 28,
       "porcentaje_visto": 99.9,
@@ -548,7 +545,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 905,
+      "visitas": 906,
       "me_gusta": 3,
       "visionado_medio_s": 130,
       "porcentaje_visto": 18.9,
@@ -585,7 +582,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 7.2,
-     "actualizado": "2026-12-23T19:10:00+00:00"
+     "actualizado": "2026-12-23T20:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -638,9 +635,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2520,
+     "visitas_recientes": 2705,
      "videos_recientes": 3,
-     "visitas_7d": 2520,
+     "visitas_7d": 2705,
      "publicados_7d": 3,
      "largos": 0,
      "a28": {
@@ -662,8 +659,8 @@
       "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
-      "visitas": 320,
-      "me_gusta": 2
+      "visitas": 502,
+      "me_gusta": 3
      },
      {
       "plataforma": "youtube",
@@ -680,7 +677,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1133,
+      "visitas": 1136,
       "me_gusta": 9,
       "visionado_medio_s": 22,
       "porcentaje_visto": 61.6,
