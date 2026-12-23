@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T09:25+00:00",
+ "generado": "2026-12-23T10:25+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 16,
+     "publicaciones": 21,
      "visitas_total": 1340,
      "visitas_7d": 1340,
-     "publicados_7d": 16,
+     "publicados_7d": 17,
      "compartidos_7d": 2,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-23T08:41:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-23T09:38:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T09:38:21+00:00",
+      "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
+      "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T19:59:33+00:00",
@@ -263,7 +277,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-23T08:40:00+00:00"
+     "actualizado": "2026-12-23T09:36:00+00:00"
     },
     "publicaciones": [
      {
@@ -372,9 +386,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6595,
+     "visitas_recientes": 6596,
      "videos_recientes": 8,
-     "visitas_7d": 6595,
+     "visitas_7d": 6596,
      "publicados_7d": 8,
      "largos": 1,
      "a28": {
@@ -414,7 +428,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 921,
+      "visitas": 924,
       "me_gusta": 7
      },
      {
@@ -423,7 +437,7 @@
       "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
-      "visitas": 1054,
+      "visitas": 1052,
       "me_gusta": 11
      },
      {
@@ -493,7 +507,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-23T08:41:00+00:00"
+     "actualizado": "2026-12-23T09:37:00+00:00"
     },
     "publicaciones": [
      {
@@ -532,9 +546,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2084,
+     "visitas_recientes": 2080,
      "videos_recientes": 2,
-     "visitas_7d": 2084,
+     "visitas_7d": 2080,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -556,7 +570,7 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 1069,
+      "visitas": 1068,
       "me_gusta": 9
      },
      {
@@ -565,7 +579,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1015,
+      "visitas": 1012,
       "me_gusta": 8
      }
     ]
