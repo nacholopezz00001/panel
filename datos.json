@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T11:19+00:00",
+ "generado": "2026-12-23T12:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -271,15 +271,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 7,
+     "publicaciones": 8,
      "visitas_total": 3312,
      "visitas_7d": 3312,
-     "publicados_7d": 7,
+     "publicados_7d": 8,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-23T09:36:00+00:00"
+     "visionado_medio_s": 9.4,
+     "actualizado": "2026-12-23T11:37:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T11:37:33+00:00",
+      "titulo": "Reto #8 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhSiVrtNqjq/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T17:21:27+00:00",
@@ -386,10 +400,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6597,
-     "videos_recientes": 8,
-     "visitas_7d": 6597,
-     "publicados_7d": 8,
+     "visitas_recientes": 6832,
+     "videos_recientes": 9,
+     "visitas_7d": 6832,
+     "publicados_7d": 9,
      "largos": 1,
      "a28": {
       "visitas": 2731,
@@ -404,6 +418,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T12:00:32+00:00",
+      "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
+      "tipo": "short",
+      "visitas": 234,
+      "me_gusta": 3
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-22T19:00:40+00:00",
@@ -470,7 +493,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 896,
+      "visitas": 897,
       "me_gusta": 3,
       "visionado_medio_s": 127,
       "porcentaje_visto": 18.5,
@@ -546,9 +569,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2080,
+     "visitas_recientes": 2152,
      "videos_recientes": 2,
-     "visitas_7d": 2080,
+     "visitas_7d": 2152,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -570,7 +593,7 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 1068,
+      "visitas": 1069,
       "me_gusta": 9
      },
      {
@@ -579,8 +602,8 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1012,
-      "me_gusta": 8
+      "visitas": 1083,
+      "me_gusta": 9
      }
     ]
    },
