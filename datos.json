@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:38+00:00",
+ "generado": "2026-12-23T15:25+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 21,
-     "visitas_total": 1351,
-     "visitas_7d": 1351,
-     "publicados_7d": 17,
+     "publicaciones": 22,
+     "visitas_total": 1355,
+     "visitas_7d": 1355,
+     "publicados_7d": 18,
      "compartidos_7d": 2,
-     "visionado_medio_s": 5.5,
-     "actualizado": "2026-12-23T13:38:00+00:00"
+     "visionado_medio_s": 5.1,
+     "actualizado": "2026-12-23T15:25:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T15:24:47+00:00",
+      "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
+      "enlace": "https://www.instagram.com/reel/DhS8WPFRXhs/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-23T09:38:21+00:00",
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 11,
-      "alcance": 9,
-      "me_gusta": 0,
+      "visitas": 15,
+      "alcance": 12,
+      "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.8
+      "visionado_medio_s": 6.4
      },
      {
       "plataforma": "instagram",
@@ -277,7 +291,7 @@
      "publicados_7d": 8,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-23T13:37:00+00:00"
+     "actualizado": "2026-12-23T15:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -400,9 +414,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7086,
+     "visitas_recientes": 7155,
      "videos_recientes": 9,
-     "visitas_7d": 7086,
+     "visitas_7d": 7155,
      "publicados_7d": 9,
      "largos": 1,
      "a28": {
@@ -424,7 +438,7 @@
       "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
       "tipo": "short",
-      "visitas": 482,
+      "visitas": 547,
       "me_gusta": 6
      },
      {
@@ -451,7 +465,7 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 925,
+      "visitas": 926,
       "me_gusta": 7
      },
      {
@@ -493,7 +507,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 898,
+      "visitas": 901,
       "me_gusta": 3,
       "visionado_medio_s": 127,
       "porcentaje_visto": 18.5,
@@ -524,15 +538,29 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 2,
-     "visitas_total": 130,
-     "visitas_7d": 130,
-     "publicados_7d": 2,
+     "publicaciones": 3,
+     "visitas_total": 131,
+     "visitas_7d": 131,
+     "publicados_7d": 3,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-23T12:33:00+00:00"
+     "visionado_medio_s": 6.4,
+     "actualizado": "2026-12-23T15:24:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T13:38:49+00:00",
+      "titulo": "Violet Jessop, camarera y enfermera, estuvo a bordo de los 3",
+      "enlace": "https://www.instagram.com/reel/DhSwOSGOVVQ/",
+      "tipo": "reel",
+      "visitas": 1,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-22T11:24:23+00:00",
@@ -569,9 +597,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2177,
+     "visitas_recientes": 2181,
      "videos_recientes": 2,
-     "visitas_7d": 2177,
+     "visitas_7d": 2181,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -602,7 +630,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1108,
+      "visitas": 1112,
       "me_gusta": 9
      }
     ]
