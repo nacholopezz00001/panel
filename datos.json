@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T15:25+00:00",
+ "generado": "2026-12-23T16:26+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 22,
-     "visitas_total": 1355,
-     "visitas_7d": 1355,
+     "visitas_total": 1358,
+     "visitas_7d": 1358,
      "publicados_7d": 18,
      "compartidos_7d": 2,
-     "visionado_medio_s": 5.1,
-     "actualizado": "2026-12-23T15:25:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-23T16:24:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
       "enlace": "https://www.instagram.com/reel/DhS8WPFRXhs/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 1,
+      "alcance": 1,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 2.4
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 15,
-      "alcance": 12,
+      "visitas": 17,
+      "alcance": 15,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 6.4
+      "visionado_medio_s": 5.3
      },
      {
       "plataforma": "instagram",
@@ -291,7 +291,7 @@
      "publicados_7d": 8,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-23T15:23:00+00:00"
+     "actualizado": "2026-12-23T16:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -414,11 +414,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7155,
-     "videos_recientes": 9,
-     "visitas_7d": 7155,
-     "publicados_7d": 9,
-     "largos": 1,
+     "visitas_recientes": 7156,
+     "videos_recientes": 10,
+     "visitas_7d": 7156,
+     "publicados_7d": 10,
+     "largos": 2,
      "a28": {
       "visitas": 2731,
       "horas": 34.5,
@@ -432,6 +432,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T16:00:09+00:00",
+      "titulo": "Encuentra el Diferente 🎅 Especial Nochebuena | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
+      "tipo": "vídeo",
+      "visitas": 1,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-23T12:00:32+00:00",
@@ -539,12 +548,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 3,
-     "visitas_total": 131,
-     "visitas_7d": 131,
+     "visitas_total": 133,
+     "visitas_7d": 133,
      "publicados_7d": 3,
      "compartidos_7d": 0,
-     "visionado_medio_s": 6.4,
-     "actualizado": "2026-12-23T15:24:00+00:00"
+     "visionado_medio_s": 7.1,
+     "actualizado": "2026-12-23T16:24:00+00:00"
     },
     "publicaciones": [
      {
@@ -553,13 +562,13 @@
       "titulo": "Violet Jessop, camarera y enfermera, estuvo a bordo de los 3",
       "enlace": "https://www.instagram.com/reel/DhSwOSGOVVQ/",
       "tipo": "reel",
-      "visitas": 1,
-      "alcance": 0,
+      "visitas": 3,
+      "alcance": 3,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 2.1
      },
      {
       "plataforma": "instagram",
@@ -597,9 +606,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2181,
+     "visitas_recientes": 2178,
      "videos_recientes": 2,
-     "visitas_7d": 2181,
+     "visitas_7d": 2178,
      "publicados_7d": 2,
      "largos": 0,
      "a28": {
@@ -621,7 +630,7 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 1069,
+      "visitas": 1066,
       "me_gusta": 9
      },
      {
