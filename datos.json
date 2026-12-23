@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T19:27+00:00",
+ "generado": "2026-12-23T20:14+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -428,17 +428,17 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7406,
+     "visitas_recientes": 7656,
      "videos_recientes": 11,
-     "visitas_7d": 7406,
+     "visitas_7d": 7656,
      "publicados_7d": 11,
      "largos": 2,
      "a28": {
-      "visitas": 2730,
-      "horas": 34.5,
-      "duracion_media_s": 61,
-      "porcentaje_visto": 21.7,
-      "sus_ganados": 2,
+      "visitas": 4859,
+      "horas": 48.4,
+      "duracion_media_s": 50,
+      "porcentaje_visto": 24.6,
+      "sus_ganados": 4,
       "sus_perdidos": 0
      },
      "horas_largos_365": 0.0,
@@ -452,8 +452,8 @@
       "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
-      "visitas": 207,
-      "me_gusta": 1
+      "visitas": 402,
+      "me_gusta": 2
      },
      {
       "plataforma": "youtube",
@@ -462,7 +462,10 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -497,8 +500,11 @@
       "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
       "tipo": "short",
-      "visitas": 951,
-      "me_gusta": 8
+      "visitas": 1006,
+      "me_gusta": 8,
+      "visionado_medio_s": 28,
+      "porcentaje_visto": 99.9,
+      "horas": 2.6
      },
      {
       "plataforma": "youtube",
@@ -507,7 +513,10 @@
       "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
       "tipo": "short",
       "visitas": 1054,
-      "me_gusta": 11
+      "me_gusta": 11,
+      "visionado_medio_s": 21,
+      "porcentaje_visto": 74.3,
+      "horas": 4.0
      },
      {
       "plataforma": "youtube",
@@ -529,9 +538,9 @@
       "tipo": "short",
       "visitas": 899,
       "me_gusta": 8,
-      "visionado_medio_s": 21,
-      "porcentaje_visto": 73.4,
-      "horas": 1.8
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 70.0,
+      "horas": 2.8
      },
      {
       "plataforma": "youtube",
@@ -541,9 +550,9 @@
       "tipo": "vídeo",
       "visitas": 905,
       "me_gusta": 3,
-      "visionado_medio_s": 127,
-      "porcentaje_visto": 18.5,
-      "horas": 28.6
+      "visionado_medio_s": 130,
+      "porcentaje_visto": 18.9,
+      "horas": 34.8
      },
      {
       "plataforma": "youtube",
@@ -629,18 +638,18 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 2232,
+     "visitas_recientes": 2520,
      "videos_recientes": 3,
-     "visitas_7d": 2232,
+     "visitas_7d": 2520,
      "publicados_7d": 3,
      "largos": 0,
      "a28": {
-      "visitas": 0,
-      "horas": 0.0,
-      "duracion_media_s": 0,
-      "porcentaje_visto": null,
-      "sus_ganados": 0,
-      "sus_perdidos": 0
+      "visitas": 1000,
+      "horas": 2.8,
+      "duracion_media_s": 22,
+      "porcentaje_visto": 61.6,
+      "sus_ganados": 4,
+      "sus_perdidos": 2
      },
      "horas_largos_365": 0.0,
      "visitas_shorts_90": 0,
@@ -653,8 +662,8 @@
       "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
-      "visitas": 53,
-      "me_gusta": 1
+      "visitas": 320,
+      "me_gusta": 2
      },
      {
       "plataforma": "youtube",
@@ -671,8 +680,11 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1112,
-      "me_gusta": 9
+      "visitas": 1133,
+      "me_gusta": 9,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 61.6,
+      "horas": 2.8
      }
     ]
    },
