@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T03:22+00:00",
+ "generado": "2026-12-23T04:28+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 16,
-     "visitas_total": 1220,
-     "visitas_7d": 1220,
+     "visitas_total": 1226,
+     "visitas_7d": 1226,
      "publicados_7d": 16,
      "compartidos_7d": 2,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-23T01:43:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-23T04:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -39,13 +39,13 @@
       "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
       "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
       "tipo": "reel",
-      "visitas": 7,
-      "alcance": 5,
+      "visitas": 13,
+      "alcance": 9,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 6.6
+      "visionado_medio_s": 6.3
      },
      {
       "plataforma": "instagram",
@@ -263,7 +263,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-23T03:21:00+00:00"
+     "actualizado": "2026-12-23T04:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -278,7 +278,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 9.3
+      "visionado_medio_s": 9.2
      },
      {
       "plataforma": "instagram",
@@ -372,11 +372,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6494,
-     "videos_recientes": 8,
-     "visitas_7d": 6494,
-     "publicados_7d": 8,
-     "largos": 1,
+     "visitas_recientes": 0,
+     "videos_recientes": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
+     "largos": 0,
      "a28": {
       "visitas": 2731,
       "horas": 34.5,
@@ -389,92 +389,7 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": [
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T19:00:40+00:00",
-      "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
-      "tipo": "short",
-      "visitas": 633,
-      "me_gusta": 1
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T12:00:11+00:00",
-      "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
-      "tipo": "short",
-      "visitas": 725,
-      "me_gusta": 6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T19:00:35+00:00",
-      "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
-      "tipo": "short",
-      "visitas": 829,
-      "me_gusta": 7
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T12:00:29+00:00",
-      "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
-      "tipo": "short",
-      "visitas": 1049,
-      "me_gusta": 11
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T19:00:06+00:00",
-      "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
-      "tipo": "short",
-      "visitas": 643,
-      "me_gusta": 4,
-      "visionado_medio_s": 17,
-      "porcentaje_visto": 59.6,
-      "horas": 1.2
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T12:00:19+00:00",
-      "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
-      "tipo": "short",
-      "visitas": 899,
-      "me_gusta": 8,
-      "visionado_medio_s": 21,
-      "porcentaje_visto": 73.4,
-      "horas": 1.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T16:00:16+00:00",
-      "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
-      "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
-      "tipo": "vídeo",
-      "visitas": 895,
-      "me_gusta": 3,
-      "visionado_medio_s": 127,
-      "porcentaje_visto": 18.5,
-      "horas": 28.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T07:30:39+00:00",
-      "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
-      "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
-      "tipo": "short",
-      "visitas": 821,
-      "me_gusta": 5,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 71.0,
-      "horas": 2.9
-     }
-    ]
+    "publicaciones": []
    },
    "tiktok": null
   },
@@ -493,7 +408,7 @@
      "publicados_7d": 2,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.7,
-     "actualizado": "2026-12-23T01:43:00+00:00"
+     "actualizado": "2026-12-23T04:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -532,10 +447,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 2037,
-     "videos_recientes": 2,
-     "visitas_7d": 2037,
-     "publicados_7d": 2,
+     "visitas_recientes": 0,
+     "videos_recientes": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
      "largos": 0,
      "a28": {
       "visitas": 0,
@@ -549,26 +464,7 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": [
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T19:00:23+00:00",
-      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
-      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
-      "tipo": "short",
-      "visitas": 1041,
-      "me_gusta": 10
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T19:00:16+00:00",
-      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
-      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
-      "tipo": "short",
-      "visitas": 996,
-      "me_gusta": 7
-     }
-    ]
+    "publicaciones": []
    },
    "tiktok": {
     "resumen": {
@@ -582,5 +478,16 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "serio",
+   "cuenta": "Reto en 5",
+   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
+  },
+  {
+   "nivel": "serio",
+   "cuenta": "Parece Mentira",
+   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
+  }
+ ]
 }
