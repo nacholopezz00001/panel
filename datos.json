@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T10:23+00:00",
+ "generado": "2026-12-24T11:23+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 24,
-     "visitas_total": 1405,
-     "visitas_7d": 1405,
+     "visitas_total": 1474,
+     "visitas_7d": 1474,
      "publicados_7d": 19,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.3,
-     "actualizado": "2026-12-24T09:40:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-24T11:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "¿Dirías que una línea es más larga de lo que es solo porque ",
       "enlace": "https://www.instagram.com/reel/DhU5s2TBoWt/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 65,
+      "alcance": 52,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 6.4
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Estudiar con el móvil al lado y contestando mensajes no es m",
       "enlace": "https://www.instagram.com/reel/DhTlLI5TQn9/",
       "tipo": "reel",
-      "visitas": 9,
-      "alcance": 9,
+      "visitas": 10,
+      "alcance": 10,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.9
+      "visionado_medio_s": 2.4
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
       "enlace": "https://www.instagram.com/reel/DhS8WPFRXhs/",
       "tipo": "reel",
-      "visitas": 11,
-      "alcance": 10,
+      "visitas": 14,
+      "alcance": 13,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.4
+      "visionado_medio_s": 4.0
      },
      {
       "plataforma": "instagram",
@@ -319,7 +319,7 @@
      "publicados_7d": 9,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-24T09:37:00+00:00"
+     "actualizado": "2026-12-24T11:20:00+00:00"
     },
     "publicaciones": [
      {
@@ -456,9 +456,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7957,
+     "visitas_recientes": 7960,
      "videos_recientes": 11,
-     "visitas_7d": 7957,
+     "visitas_7d": 7960,
      "publicados_7d": 11,
      "largos": 2,
      "a28": {
@@ -480,7 +480,7 @@
       "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
-      "visitas": 645,
+      "visitas": 648,
       "me_gusta": 3
      },
      {
@@ -490,7 +490,10 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -610,7 +613,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.0,
-     "actualizado": "2026-12-24T09:38:00+00:00"
+     "actualizado": "2026-12-24T11:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -725,11 +728,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.3 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
