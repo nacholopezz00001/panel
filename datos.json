@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T04:29+00:00",
+ "generado": "2026-12-24T05:27+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 23,
-     "visitas_total": 1391,
-     "visitas_7d": 1391,
+     "visitas_total": 1395,
+     "visitas_7d": 1395,
      "publicados_7d": 18,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-24T04:28:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-24T05:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Estudiar con el móvil al lado y contestando mensajes no es m",
       "enlace": "https://www.instagram.com/reel/DhTlLI5TQn9/",
       "tipo": "reel",
-      "visitas": 8,
-      "alcance": 8,
+      "visitas": 9,
+      "alcance": 9,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.4
+      "visionado_medio_s": 1.9
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 34,
-      "alcance": 28,
+      "visitas": 37,
+      "alcance": 30,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 4.7
+      "visionado_medio_s": 5.6
      },
      {
       "plataforma": "instagram",
@@ -300,12 +300,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 9,
-     "visitas_total": 3575,
-     "visitas_7d": 3575,
+     "visitas_total": 3577,
+     "visitas_7d": 3577,
      "publicados_7d": 9,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-24T04:27:00+00:00"
+     "actualizado": "2026-12-24T05:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -314,7 +314,7 @@
       "titulo": "Reto #9 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
       "tipo": "reel",
-      "visitas": 124,
+      "visitas": 126,
       "alcance": 112,
       "me_gusta": 2,
       "comentarios": 1,
@@ -478,7 +478,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.0,
-     "actualizado": "2026-12-24T04:28:00+00:00"
+     "actualizado": "2026-12-24T05:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -563,11 +563,6 @@
   }
  ],
  "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  },
   {
    "nivel": "serio",
    "cuenta": "Reto en 5",
