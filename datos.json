@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T19:24+00:00",
+ "generado": "2026-12-24T20:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -498,17 +498,17 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8547,
+     "visitas_recientes": 8544,
      "videos_recientes": 13,
-     "visitas_7d": 8547,
+     "visitas_7d": 8544,
      "publicados_7d": 13,
      "largos": 2,
      "a28": {
-      "visitas": 4855,
-      "horas": 48.4,
-      "duracion_media_s": 50,
-      "porcentaje_visto": 24.6,
-      "sus_ganados": 4,
+      "visitas": 6599,
+      "horas": 55.1,
+      "duracion_media_s": 43,
+      "porcentaje_visto": 27.0,
+      "sus_ganados": 7,
       "sus_perdidos": 0
      },
      "horas_largos_365": 0.0,
@@ -550,10 +550,7 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -561,7 +558,7 @@
       "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
       "tipo": "short",
-      "visitas": 611,
+      "visitas": 609,
       "me_gusta": 6
      },
      {
@@ -571,7 +568,10 @@
       "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
       "tipo": "short",
       "visitas": 633,
-      "me_gusta": 1
+      "me_gusta": 1,
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 87.0,
+      "horas": 2.9
      },
      {
       "plataforma": "youtube",
@@ -580,7 +580,10 @@
       "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
       "tipo": "short",
       "visitas": 731,
-      "me_gusta": 6
+      "me_gusta": 6,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 70.8,
+      "horas": 2.4
      },
      {
       "plataforma": "youtube",
@@ -590,9 +593,9 @@
       "tipo": "short",
       "visitas": 1014,
       "me_gusta": 8,
-      "visionado_medio_s": 28,
-      "porcentaje_visto": 99.9,
-      "horas": 2.6
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 87.3,
+      "horas": 3.5
      },
      {
       "plataforma": "youtube",
@@ -614,9 +617,9 @@
       "tipo": "short",
       "visitas": 643,
       "me_gusta": 4,
-      "visionado_medio_s": 17,
-      "porcentaje_visto": 59.6,
-      "horas": 1.2
+      "visionado_medio_s": 18,
+      "porcentaje_visto": 62.4,
+      "horas": 1.6
      },
      {
       "plataforma": "youtube",
@@ -636,9 +639,9 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 910,
+      "visitas": 909,
       "me_gusta": 3,
-      "visionado_medio_s": 130,
+      "visionado_medio_s": 129,
       "porcentaje_visto": 18.9,
       "horas": 34.8
      },
@@ -651,8 +654,8 @@
       "visitas": 821,
       "me_gusta": 5,
       "visionado_medio_s": 20,
-      "porcentaje_visto": 71.0,
-      "horas": 2.9
+      "porcentaje_visto": 71.2,
+      "horas": 3.0
      }
     ]
    },
@@ -740,18 +743,18 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 3676,
+     "visitas_recientes": 3822,
      "videos_recientes": 4,
-     "visitas_7d": 3676,
+     "visitas_7d": 3822,
      "publicados_7d": 4,
      "largos": 0,
      "a28": {
-      "visitas": 1000,
-      "horas": 2.8,
-      "duracion_media_s": 22,
-      "porcentaje_visto": 61.6,
-      "sus_ganados": 4,
-      "sus_perdidos": 2
+      "visitas": 2097,
+      "horas": 6.1,
+      "duracion_media_s": 20,
+      "porcentaje_visto": 52.4,
+      "sus_ganados": 6,
+      "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
      "visitas_shorts_90": 0,
@@ -764,8 +767,8 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 228,
-      "me_gusta": 2
+      "visitas": 372,
+      "me_gusta": 3
      },
      {
       "plataforma": "youtube",
@@ -773,7 +776,7 @@
       "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
-      "visitas": 987,
+      "visitas": 989,
       "me_gusta": 4
      },
      {
@@ -783,7 +786,10 @@
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
       "visitas": 1329,
-      "me_gusta": 11
+      "me_gusta": 11,
+      "visionado_medio_s": 19,
+      "porcentaje_visto": 46.5,
+      "horas": 3.1
      },
      {
       "plataforma": "youtube",
@@ -794,22 +800,19 @@
       "visitas": 1132,
       "me_gusta": 9,
       "visionado_medio_s": 22,
-      "porcentaje_visto": 61.6,
-      "horas": 2.8
+      "porcentaje_visto": 61.5,
+      "horas": 2.9
      }
     ]
    },
-   "tiktok": {
-    "resumen": {
-     "usuario": "parecementira966",
-     "enlace": "https://www.tiktok.com/@parecementira966",
-     "seguidores": 0,
-     "me_gusta": 0,
-     "videos": 1
-    },
-    "publicaciones": []
-   }
+   "tiktok": null
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Parece Mentira",
+   "texto": "TikTok: el perfil no trae datos (TikTok puede bloquear servidores)"
+  }
+ ]
 }
