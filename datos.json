@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T18:12+00:00",
+ "generado": "2026-12-24T19:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 25,
-     "visitas_total": 1560,
-     "visitas_7d": 1560,
+     "visitas_total": 1574,
+     "visitas_7d": 1574,
      "publicados_7d": 20,
      "compartidos_7d": 2,
      "visionado_medio_s": 5.4,
-     "actualizado": "2026-12-24T17:17:00+00:00"
+     "actualizado": "2026-12-24T19:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,8 +25,8 @@
       "titulo": "No necesitas ser gracioso ni brillante para caer bien. Neces",
       "enlace": "https://www.instagram.com/reel/DhVjvkNhL6A/",
       "tipo": "reel",
-      "visitas": 29,
-      "alcance": 22,
+      "visitas": 41,
+      "alcance": 36,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -53,13 +53,13 @@
       "titulo": "Estudiar con el móvil al lado y contestando mensajes no es m",
       "enlace": "https://www.instagram.com/reel/DhTlLI5TQn9/",
       "tipo": "reel",
-      "visitas": 18,
-      "alcance": 15,
+      "visitas": 20,
+      "alcance": 17,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.2
+      "visionado_medio_s": 4.9
      },
      {
       "plataforma": "instagram",
@@ -327,15 +327,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 10,
+     "publicaciones": 11,
      "visitas_total": 3706,
      "visitas_7d": 3706,
-     "publicados_7d": 10,
+     "publicados_7d": 11,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.9,
-     "actualizado": "2026-12-24T17:17:00+00:00"
+     "visionado_medio_s": 9.5,
+     "actualizado": "2026-12-24T19:23:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T19:22:47+00:00",
+      "titulo": "Reto #11 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhV8X6TIABn/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-24T12:16:40+00:00",
@@ -484,13 +498,13 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8541,
-     "videos_recientes": 12,
-     "visitas_7d": 8541,
-     "publicados_7d": 12,
+     "visitas_recientes": 8547,
+     "videos_recientes": 13,
+     "visitas_7d": 8547,
+     "publicados_7d": 13,
      "largos": 2,
      "a28": {
-      "visitas": 4859,
+      "visitas": 4855,
       "horas": 48.4,
       "duracion_media_s": 50,
       "porcentaje_visto": 24.6,
@@ -504,11 +518,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Reto #12 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/W2jb1QqPQEo",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-24T12:00:05+00:00",
       "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
       "tipo": "short",
-      "visitas": 583,
+      "visitas": 586,
       "me_gusta": 0
      },
      {
@@ -527,7 +550,10 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -535,7 +561,7 @@
       "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
       "tipo": "short",
-      "visitas": 609,
+      "visitas": 611,
       "me_gusta": 6
      },
      {
@@ -610,7 +636,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 909,
+      "visitas": 910,
       "me_gusta": 3,
       "visionado_medio_s": 130,
       "porcentaje_visto": 18.9,
@@ -642,12 +668,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 4,
-     "visitas_total": 168,
-     "visitas_7d": 168,
+     "visitas_total": 172,
+     "visitas_7d": 172,
      "publicados_7d": 4,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.5,
-     "actualizado": "2026-12-24T17:17:00+00:00"
+     "visionado_medio_s": 8.3,
+     "actualizado": "2026-12-24T19:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -656,13 +682,13 @@
       "titulo": "Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui",
       "enlace": "https://www.instagram.com/reel/DhVNuCvoCRs/",
       "tipo": "reel",
-      "visitas": 30,
-      "alcance": 26,
+      "visitas": 34,
+      "alcance": 29,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.0
+      "visionado_medio_s": 9.2
      },
      {
       "plataforma": "instagram",
@@ -714,10 +740,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 3448,
-     "videos_recientes": 3,
-     "visitas_7d": 3448,
-     "publicados_7d": 3,
+     "visitas_recientes": 3676,
+     "videos_recientes": 4,
+     "visitas_7d": 3676,
+     "publicados_7d": 4,
      "largos": 0,
      "a28": {
       "visitas": 1000,
@@ -734,11 +760,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
+      "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
+      "tipo": "short",
+      "visitas": 228,
+      "me_gusta": 2
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-23T19:00:37+00:00",
       "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
-      "visitas": 984,
+      "visitas": 987,
       "me_gusta": 4
      },
      {
@@ -747,7 +782,7 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 1327,
+      "visitas": 1329,
       "me_gusta": 11
      },
      {
@@ -756,7 +791,7 @@
       "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
       "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
       "tipo": "short",
-      "visitas": 1137,
+      "visitas": 1132,
       "me_gusta": 9,
       "visionado_medio_s": 22,
       "porcentaje_visto": 61.6,
