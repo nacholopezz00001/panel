@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T11:23+00:00",
+ "generado": "2026-12-24T12:18+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -313,15 +313,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 9,
+     "publicaciones": 10,
      "visitas_total": 3577,
      "visitas_7d": 3577,
-     "publicados_7d": 9,
+     "publicados_7d": 10,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-24T11:20:00+00:00"
+     "visionado_medio_s": 10.0,
+     "actualizado": "2026-12-24T12:16:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T12:16:40+00:00",
+      "titulo": "Reto #10 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhVLnEUvq-a/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-23T18:16:07+00:00",
@@ -329,7 +343,7 @@
       "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
       "tipo": "reel",
       "visitas": 126,
-      "alcance": 113,
+      "alcance": 114,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
@@ -456,10 +470,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7960,
-     "videos_recientes": 11,
-     "visitas_7d": 7960,
-     "publicados_7d": 11,
+     "visitas_recientes": 8164,
+     "videos_recientes": 12,
+     "visitas_7d": 8164,
+     "publicados_7d": 12,
      "largos": 2,
      "a28": {
       "visitas": 4859,
@@ -476,11 +490,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-24T12:00:05+00:00",
+      "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
+      "tipo": "short",
+      "visitas": 207,
+      "me_gusta": 3
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-23T19:00:32+00:00",
       "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
-      "visitas": 648,
+      "visitas": 645,
       "me_gusta": 3
      },
      {
@@ -490,10 +513,7 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 1,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
