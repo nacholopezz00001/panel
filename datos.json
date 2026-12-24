@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T06:25+00:00",
+ "generado": "2026-12-24T07:46+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 23,
-     "visitas_total": 1399,
-     "visitas_7d": 1399,
+     "visitas_total": 1401,
+     "visitas_7d": 1401,
      "publicados_7d": 18,
      "compartidos_7d": 2,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-24T06:23:00+00:00"
+     "visionado_medio_s": 4.9,
+     "actualizado": "2026-12-24T07:44:00+00:00"
     },
     "publicaciones": [
      {
@@ -53,13 +53,13 @@
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 41,
-      "alcance": 33,
+      "visitas": 43,
+      "alcance": 36,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.5
+      "visionado_medio_s": 5.2
      },
      {
       "plataforma": "instagram",
@@ -305,7 +305,7 @@
      "publicados_7d": 9,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-24T06:22:00+00:00"
+     "actualizado": "2026-12-24T07:44:00+00:00"
     },
     "publicaciones": [
      {
@@ -478,7 +478,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.0,
-     "actualizado": "2026-12-24T06:23:00+00:00"
+     "actualizado": "2026-12-24T07:44:00+00:00"
     },
     "publicaciones": [
      {
@@ -563,6 +563,11 @@
   }
  ],
  "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
+  },
   {
    "nivel": "serio",
    "cuenta": "Reto en 5",
