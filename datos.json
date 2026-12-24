@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T03:26+00:00",
+ "generado": "2026-12-24T04:29+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 23,
-     "visitas_total": 1385,
-     "visitas_7d": 1385,
-     "publicados_7d": 19,
+     "visitas_total": 1391,
+     "visitas_7d": 1391,
+     "publicados_7d": 18,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-24T02:38:00+00:00"
+     "visionado_medio_s": 4.8,
+     "actualizado": "2026-12-24T04:28:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Estudiar con el móvil al lado y contestando mensajes no es m",
       "enlace": "https://www.instagram.com/reel/DhTlLI5TQn9/",
       "tipo": "reel",
-      "visitas": 7,
-      "alcance": 7,
+      "visitas": 8,
+      "alcance": 8,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.5
+      "visionado_medio_s": 1.4
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
       "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
       "tipo": "reel",
-      "visitas": 29,
-      "alcance": 26,
+      "visitas": 34,
+      "alcance": 28,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.0
+      "visionado_medio_s": 4.7
      },
      {
       "plataforma": "instagram",
@@ -305,7 +305,7 @@
      "publicados_7d": 9,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.1,
-     "actualizado": "2026-12-24T03:25:00+00:00"
+     "actualizado": "2026-12-24T04:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -478,7 +478,7 @@
      "publicados_7d": 3,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.0,
-     "actualizado": "2026-12-24T02:38:00+00:00"
+     "actualizado": "2026-12-24T04:28:00+00:00"
     },
     "publicaciones": [
      {
@@ -566,7 +566,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
   },
   {
    "nivel": "serio",
