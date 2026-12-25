@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T12:14+00:00",
+ "generado": "2026-12-25T13:30+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 27,
-     "visitas_total": 1816,
-     "visitas_7d": 1658,
+     "visitas_total": 1824,
+     "visitas_7d": 1666,
      "publicados_7d": 21,
      "compartidos_7d": 2,
      "visionado_medio_s": 5.1,
-     "actualizado": "2026-12-25T11:28:00+00:00"
+     "actualizado": "2026-12-25T13:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 50,
-      "alcance": 43,
+      "visitas": 58,
+      "alcance": 51,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 2.8
+      "guardados": 1,
+      "visionado_medio_s": 3.0
      },
      {
       "plataforma": "instagram",
@@ -355,15 +355,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
-     "publicaciones": 11,
-     "visitas_total": 3849,
-     "visitas_7d": 2533,
-     "publicados_7d": 10,
+     "publicaciones": 12,
+     "visitas_total": 3947,
+     "visitas_7d": 2631,
+     "publicados_7d": 11,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.7,
-     "actualizado": "2026-12-25T11:50:00+00:00"
+     "visionado_medio_s": 10.8,
+     "actualizado": "2026-12-25T13:29:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T12:41:17+00:00",
+      "titulo": "Reto #12 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhXzOU7Tk23/",
+      "tipo": "reel",
+      "visitas": 98,
+      "alcance": 69,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 10.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-24T19:22:47+00:00",
@@ -526,9 +540,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8548,
+     "visitas_recientes": 8549,
      "videos_recientes": 14,
-     "visitas_7d": 8548,
+     "visitas_7d": 8549,
      "publicados_7d": 14,
      "largos": 2,
      "a28": {
@@ -577,7 +591,7 @@
       "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
-      "visitas": 644,
+      "visitas": 645,
       "me_gusta": 3
      },
      {
@@ -707,28 +721,42 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 4,
-     "visitas_total": 176,
-     "visitas_7d": 176,
-     "publicados_7d": 4,
+     "publicaciones": 5,
+     "visitas_total": 177,
+     "visitas_7d": 177,
+     "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 7.9,
-     "actualizado": "2026-12-25T11:28:00+00:00"
+     "visionado_medio_s": 6.3,
+     "actualizado": "2026-12-25T13:03:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T12:12:18+00:00",
+      "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
+      "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-24T12:35:14+00:00",
       "titulo": "Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui",
       "enlace": "https://www.instagram.com/reel/DhVNuCvoCRs/",
       "tipo": "reel",
-      "visitas": 38,
-      "alcance": 34,
+      "visitas": 39,
+      "alcance": 35,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.8
+      "visionado_medio_s": 7.6
      },
      {
       "plataforma": "instagram",
@@ -780,9 +808,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 4900,
+     "visitas_recientes": 4901,
      "videos_recientes": 4,
-     "visitas_7d": 4900,
+     "visitas_7d": 4901,
      "publicados_7d": 4,
      "largos": 0,
      "a28": {
@@ -804,7 +832,7 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1199,
+      "visitas": 1200,
       "me_gusta": 11
      },
      {
