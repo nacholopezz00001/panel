@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T17:16+00:00",
+ "generado": "2026-12-25T18:10+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 28,
-     "visitas_total": 1862,
-     "visitas_7d": 1589,
+     "visitas_total": 1869,
+     "visitas_7d": 1596,
      "publicados_7d": 21,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-25T16:54:00+00:00"
+     "visionado_medio_s": 4.8,
+     "actualizado": "2026-12-25T18:08:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
       "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
       "tipo": "reel",
-      "visitas": 32,
-      "alcance": 26,
+      "visitas": 39,
+      "alcance": 33,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.3
+      "visionado_medio_s": 2.9
      },
      {
       "plataforma": "instagram",
@@ -364,190 +364,7 @@
    "id": "retoen5",
    "nombre": "Reto en 5",
    "tema": "Encuentra el emoji distinto",
-   "instagram": {
-    "resumen": {
-     "usuario": "reto_en5",
-     "enlace": "https://www.instagram.com/reto_en5/",
-     "seguidores": 1,
-     "publicaciones": 12,
-     "visitas_total": 3972,
-     "visitas_7d": 2656,
-     "publicados_7d": 11,
-     "compartidos_7d": 0,
-     "visionado_medio_s": 10.9,
-     "actualizado": "2026-12-25T16:29:00+00:00"
-    },
-    "publicaciones": [
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-25T12:41:17+00:00",
-      "titulo": "Reto #12 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhXzOU7Tk23/",
-      "tipo": "reel",
-      "visitas": 123,
-      "alcance": 110,
-      "me_gusta": 0,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 11.6
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-24T19:22:47+00:00",
-      "titulo": "Reto #11 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhV8X6TIABn/",
-      "tipo": "reel",
-      "visitas": 141,
-      "alcance": 120,
-      "me_gusta": 8,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 1,
-      "visionado_medio_s": 11.8
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-24T12:16:40+00:00",
-      "titulo": "Reto #10 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhVLnEUvq-a/",
-      "tipo": "reel",
-      "visitas": 129,
-      "alcance": 111,
-      "me_gusta": 2,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 9.4
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-23T18:16:07+00:00",
-      "titulo": "Reto #9 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
-      "tipo": "reel",
-      "visitas": 128,
-      "alcance": 115,
-      "me_gusta": 2,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 10.3
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-23T11:37:33+00:00",
-      "titulo": "Reto #8 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhSiVrtNqjq/",
-      "tipo": "reel",
-      "visitas": 139,
-      "alcance": 108,
-      "me_gusta": 4,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 14.0
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-22T17:21:27+00:00",
-      "titulo": "Reto #7 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhQk5zPg_GA/",
-      "tipo": "reel",
-      "visitas": 137,
-      "alcance": 114,
-      "me_gusta": 5,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 1,
-      "visionado_medio_s": 9.1
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-22T11:16:41+00:00",
-      "titulo": "Reto #6 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhP7IGuRaJZ/",
-      "tipo": "reel",
-      "visitas": 124,
-      "alcance": 110,
-      "me_gusta": 2,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 9.6
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-21T17:54:42+00:00",
-      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhOD6YoBzbs/",
-      "tipo": "reel",
-      "visitas": 128,
-      "alcance": 104,
-      "me_gusta": 1,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 12.2
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-21T12:39:34+00:00",
-      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhNf2cZwLgt/",
-      "tipo": "reel",
-      "visitas": 124,
-      "alcance": 111,
-      "me_gusta": 0,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 10.1
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-19T16:59:52+00:00",
-      "titulo": "Reto #3 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhI0DeOM_CI/",
-      "tipo": "reel",
-      "visitas": 1232,
-      "alcance": 1039,
-      "me_gusta": 30,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 2,
-      "visionado_medio_s": 11.2
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-19T11:55:31+00:00",
-      "titulo": "Reto #2 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhIROBCBgix/",
-      "tipo": "reel",
-      "visitas": 251,
-      "alcance": 221,
-      "me_gusta": 2,
-      "comentarios": 1,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 9.1
-     },
-     {
-      "plataforma": "instagram",
-      "fecha": "2026-12-18T09:56:52+00:00",
-      "titulo": "Reto #1 👀 ¿Cuántos encontraste en 5 segundos?",
-      "enlace": "https://www.instagram.com/reel/DhFe2Gvt3_y/",
-      "tipo": "reel",
-      "visitas": 1316,
-      "alcance": 1061,
-      "me_gusta": 32,
-      "comentarios": 0,
-      "compartidos": 0,
-      "guardados": 0,
-      "visionado_medio_s": 14.1
-     }
-    ]
-   },
+   "instagram": null,
    "youtube": {
     "resumen": {
      "usuario": "reto_en5",
@@ -560,7 +377,7 @@
      "publicados_7d": 14,
      "largos": 2,
      "a28": {
-      "visitas": 6599,
+      "visitas": 6597,
       "horas": 55.1,
       "duracion_media_s": 43,
       "porcentaje_visto": 27.0,
@@ -739,12 +556,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 182,
-     "visitas_7d": 182,
+     "visitas_total": 184,
+     "visitas_7d": 184,
      "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 7.6,
-     "actualizado": "2026-12-25T16:54:00+00:00"
+     "visionado_medio_s": 8.4,
+     "actualizado": "2026-12-25T18:08:00+00:00"
     },
     "publicaciones": [
      {
@@ -753,13 +570,13 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 5,
-      "alcance": 4,
+      "visitas": 7,
+      "alcance": 7,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 6.7
+      "visionado_medio_s": 10.6
      },
      {
       "plataforma": "instagram",
@@ -831,7 +648,7 @@
      "publicados_7d": 4,
      "largos": 0,
      "a28": {
-      "visitas": 2097,
+      "visitas": 2093,
       "horas": 6.1,
       "duracion_media_s": 20,
       "porcentaje_visto": 52.4,
@@ -903,7 +720,12 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
+  },
+  {
+   "nivel": "serio",
+   "cuenta": "Reto en 5",
+   "texto": "Instagram: no se pudo leer https://raw.githubusercontent.com/nacholopezz00001/retoen5/main/estadisticas.json (HTTP Error 503: Backend.max_conn reached)"
   }
  ]
 }
