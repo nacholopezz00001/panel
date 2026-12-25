@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T09:21+00:00",
+ "generado": "2026-12-25T10:23+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 27,
-     "visitas_total": 1732,
-     "visitas_7d": 1574,
+     "visitas_total": 1788,
+     "visitas_7d": 1630,
      "publicados_7d": 21,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.6,
-     "actualizado": "2026-12-25T08:28:00+00:00"
+     "visionado_medio_s": 5.1,
+     "actualizado": "2026-12-25T10:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 27,
+      "alcance": 21,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 3.0
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "«Estoy mal» no ayuda. «Estoy frustrado porque…» sí. Tu cereb",
       "enlace": "https://www.instagram.com/reel/DhWHOGYhoTh/",
       "tipo": "reel",
-      "visitas": 99,
-      "alcance": 81,
+      "visitas": 111,
+      "alcance": 94,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 3.6
+      "visionado_medio_s": 5.2
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "No necesitas ser gracioso ni brillante para caer bien. Neces",
       "enlace": "https://www.instagram.com/reel/DhVjvkNhL6A/",
       "tipo": "reel",
-      "visitas": 96,
-      "alcance": 82,
+      "visitas": 113,
+      "alcance": 101,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.7
+      "visionado_medio_s": 5.1
      },
      {
       "plataforma": "instagram",
@@ -357,11 +357,11 @@
      "seguidores": 1,
      "publicaciones": 11,
      "visitas_total": 3848,
-     "visitas_7d": 3848,
-     "publicados_7d": 11,
+     "visitas_7d": 2532,
+     "publicados_7d": 10,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.7,
-     "actualizado": "2026-12-25T08:39:00+00:00"
+     "actualizado": "2026-12-25T10:20:00+00:00"
     },
     "publicaciones": [
      {
@@ -706,8 +706,8 @@
      "visitas_7d": 176,
      "publicados_7d": 4,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.0,
-     "actualizado": "2026-12-25T08:27:00+00:00"
+     "visionado_medio_s": 7.9,
+     "actualizado": "2026-12-25T10:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -722,7 +722,7 @@
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.0
+      "visionado_medio_s": 7.8
      },
      {
       "plataforma": "instagram",
@@ -848,11 +848,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
