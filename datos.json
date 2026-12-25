@@ -1,11 +1,376 @@
 {
- "generado": "2026-12-25T19:22+00:00",
+ "generado": "2026-12-25T20:13+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
    "nombre": "Mente en Claro",
    "tema": "Psicología",
-   "instagram": null,
+   "instagram": {
+    "resumen": {
+     "usuario": "menteenclaro4",
+     "enlace": "https://www.instagram.com/menteenclaro4/",
+     "seguidores": 0,
+     "publicaciones": 29,
+     "visitas_total": 1880,
+     "visitas_7d": 1607,
+     "publicados_7d": 22,
+     "compartidos_7d": 2,
+     "visionado_medio_s": 4.2,
+     "actualizado": "2026-12-25T19:36:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T19:36:25+00:00",
+      "titulo": "Uno de los experimentos más inquietantes de la historia de l",
+      "enlace": "https://www.instagram.com/reel/DhYiuxTuVTm/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T14:00:38+00:00",
+      "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
+      "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
+      "tipo": "reel",
+      "visitas": 49,
+      "alcance": 42,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.3
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T08:28:22+00:00",
+      "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
+      "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
+      "tipo": "reel",
+      "visitas": 65,
+      "alcance": 58,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 3.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T20:57:33+00:00",
+      "titulo": "«Estoy mal» no ayuda. «Estoy frustrado porque…» sí. Tu cereb",
+      "enlace": "https://www.instagram.com/reel/DhWHOGYhoTh/",
+      "tipo": "reel",
+      "visitas": 116,
+      "alcance": 97,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 5.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T15:47:34+00:00",
+      "titulo": "No necesitas ser gracioso ni brillante para caer bien. Neces",
+      "enlace": "https://www.instagram.com/reel/DhVjvkNhL6A/",
+      "tipo": "reel",
+      "visitas": 113,
+      "alcance": 101,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 5.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T09:40:07+00:00",
+      "titulo": "¿Dirías que una línea es más larga de lo que es solo porque ",
+      "enlace": "https://www.instagram.com/reel/DhU5s2TBoWt/",
+      "tipo": "reel",
+      "visitas": 113,
+      "alcance": 104,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 6.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T21:21:34+00:00",
+      "titulo": "Estudiar con el móvil al lado y contestando mensajes no es m",
+      "enlace": "https://www.instagram.com/reel/DhTlLI5TQn9/",
+      "tipo": "reel",
+      "visitas": 22,
+      "alcance": 19,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 4.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T15:24:47+00:00",
+      "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
+      "enlace": "https://www.instagram.com/reel/DhS8WPFRXhs/",
+      "tipo": "reel",
+      "visitas": 15,
+      "alcance": 15,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T09:38:21+00:00",
+      "titulo": "La diferencia entre quien cumple sus propósitos y quien no m",
+      "enlace": "https://www.instagram.com/reel/DhSUs4Gvt0p/",
+      "tipo": "reel",
+      "visitas": 45,
+      "alcance": 38,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 5.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T19:59:33+00:00",
+      "titulo": "Controlarlo todo calma la ansiedad… solo un rato. Después, l",
+      "enlace": "https://www.instagram.com/reel/DhQ29W-RFcN/",
+      "tipo": "reel",
+      "visitas": 118,
+      "alcance": 107,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 2,
+      "guardados": 0,
+      "visionado_medio_s": 5.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T13:48:05+00:00",
+      "titulo": "¿Por qué recuerdas un viaje entero por lo que pasó el último",
+      "enlace": "https://www.instagram.com/reel/DhQMcwiOS-_/",
+      "tipo": "reel",
+      "visitas": 126,
+      "alcance": 107,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 7.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T08:42:00+00:00",
+      "titulo": "Lo que no se dice no desaparece: se acumula 🌧️",
+      "enlace": "https://www.instagram.com/reel/DhPpc-rBvqs/",
+      "tipo": "reel",
+      "visitas": 117,
+      "alcance": 117,
+      "me_gusta": 3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 2,
+      "visionado_medio_s": 5.6
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T19:44:19+00:00",
+      "titulo": "Ese error del que te acuerdas cada noche probablemente nadie",
+      "enlace": "https://www.instagram.com/reel/DhOQdT0Bp6g/",
+      "tipo": "reel",
+      "visitas": 107,
+      "alcance": 99,
+      "me_gusta": 3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 5.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T14:42:38+00:00",
+      "titulo": "Comparas tus días normales con los mejores momentos de los d",
+      "enlace": "https://www.instagram.com/reel/DhNt7PKIIF0/",
+      "tipo": "reel",
+      "visitas": 120,
+      "alcance": 108,
+      "me_gusta": 3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 6.6
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T09:21:32+00:00",
+      "titulo": "Llevas años estudiando de la forma que menos funciona. No es",
+      "enlace": "https://www.instagram.com/reel/DhNJL2DhjWL/",
+      "tipo": "reel",
+      "visitas": 65,
+      "alcance": 61,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 2.9
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T21:24:21+00:00",
+      "titulo": "Parece que va al revés, pero pedir un pequeño favor puede ha",
+      "enlace": "https://www.instagram.com/p/DhL3I9tI_3n/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T14:26:32+00:00",
+      "titulo": "Cada «sí» que no quieres es un «no» a ti 🔋",
+      "enlace": "https://www.instagram.com/reel/DhLHRgwh80S/",
+      "tipo": "reel",
+      "visitas": 116,
+      "alcance": 107,
+      "me_gusta": 2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 6.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-20T08:34:11+00:00",
+      "titulo": "Parece que va al revés, pero pedir un pequeño favor puede ha",
+      "enlace": "https://www.instagram.com/reel/DhKe-M7SkEa/",
+      "tipo": "reel",
+      "visitas": 119,
+      "alcance": 98,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 6.3
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T20:01:32+00:00",
+      "titulo": "Si siempre lo dejas para mañana, no eres vago. Seguramente e",
+      "enlace": "https://www.instagram.com/p/DhJI4bTDMZ3/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T13:54:58+00:00",
+      "titulo": "Darle vueltas a algo parece útil… pero no es lo mismo que re",
+      "enlace": "https://www.instagram.com/reel/DhIe5AfBOtS/",
+      "tipo": "reel",
+      "visitas": 112,
+      "alcance": 107,
+      "me_gusta": 2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 4.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T08:10:31+00:00",
+      "titulo": "Si siempre lo dejas para mañana, no eres vago. Seguramente e",
+      "enlace": "https://www.instagram.com/reel/DhH3eKrhjtu/",
+      "tipo": "reel",
+      "visitas": 69,
+      "alcance": 62,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.4
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T20:54:40+00:00",
+      "titulo": "Tu cerebro no está hecho para acertar, está hecho para decid",
+      "enlace": "https://www.instagram.com/p/DhGqKCCDYxb/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T14:57:35+00:00",
+      "titulo": "No es pereza: es tu cerebro huyendo de una emoción incómoda ",
+      "enlace": "https://www.instagram.com/reel/DhGBQY0he9t/",
+      "tipo": "reel",
+      "visitas": 115,
+      "alcance": 109,
+      "me_gusta": 4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 4.9
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T08:37:15+00:00",
+      "titulo": "Ese precio tachado no está ahí por casualidad. Se llama efec",
+      "enlace": "https://www.instagram.com/reel/DhFVvB6B0J7/",
+      "tipo": "reel",
+      "visitas": 158,
+      "alcance": 135,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 5.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-17T04:07:56+00:00",
+      "titulo": "¿Alguna vez una canción te pareció horrible y a la tercera e",
+      "enlace": "https://www.instagram.com/p/DhCSKOPjUMT/",
+      "tipo": "carousel_album",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": null
+     }
+    ]
+   },
    "youtube": null,
    "tiktok": null
   },
@@ -13,23 +378,220 @@
    "id": "retoen5",
    "nombre": "Reto en 5",
    "tema": "Encuentra el emoji distinto",
-   "instagram": null,
+   "instagram": {
+    "resumen": {
+     "usuario": "reto_en5",
+     "enlace": "https://www.instagram.com/reto_en5/",
+     "seguidores": 1,
+     "publicaciones": 13,
+     "visitas_total": 3974,
+     "visitas_7d": 2658,
+     "publicados_7d": 12,
+     "compartidos_7d": 0,
+     "visionado_medio_s": 9.8,
+     "actualizado": "2026-12-25T19:21:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T19:21:03+00:00",
+      "titulo": "Reto #13 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhYg-SIBz43/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T12:41:17+00:00",
+      "titulo": "Reto #12 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhXzOU7Tk23/",
+      "tipo": "reel",
+      "visitas": 124,
+      "alcance": 111,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 11.5
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T19:22:47+00:00",
+      "titulo": "Reto #11 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhV8X6TIABn/",
+      "tipo": "reel",
+      "visitas": 142,
+      "alcance": 120,
+      "me_gusta": 8,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 11.8
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T12:16:40+00:00",
+      "titulo": "Reto #10 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhVLnEUvq-a/",
+      "tipo": "reel",
+      "visitas": 129,
+      "alcance": 111,
+      "me_gusta": 2,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 9.4
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T18:16:07+00:00",
+      "titulo": "Reto #9 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
+      "tipo": "reel",
+      "visitas": 128,
+      "alcance": 115,
+      "me_gusta": 2,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 10.3
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T11:37:33+00:00",
+      "titulo": "Reto #8 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhSiVrtNqjq/",
+      "tipo": "reel",
+      "visitas": 139,
+      "alcance": 108,
+      "me_gusta": 4,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 14.0
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T17:21:27+00:00",
+      "titulo": "Reto #7 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhQk5zPg_GA/",
+      "tipo": "reel",
+      "visitas": 137,
+      "alcance": 114,
+      "me_gusta": 5,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 1,
+      "visionado_medio_s": 9.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T11:16:41+00:00",
+      "titulo": "Reto #6 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhP7IGuRaJZ/",
+      "tipo": "reel",
+      "visitas": 124,
+      "alcance": 110,
+      "me_gusta": 2,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 9.6
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T17:54:42+00:00",
+      "titulo": "Reto #5 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhOD6YoBzbs/",
+      "tipo": "reel",
+      "visitas": 128,
+      "alcance": 104,
+      "me_gusta": 1,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 12.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T12:39:34+00:00",
+      "titulo": "Reto #4 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhNf2cZwLgt/",
+      "tipo": "reel",
+      "visitas": 124,
+      "alcance": 111,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 10.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T16:59:52+00:00",
+      "titulo": "Reto #3 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhI0DeOM_CI/",
+      "tipo": "reel",
+      "visitas": 1232,
+      "alcance": 1039,
+      "me_gusta": 30,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 2,
+      "visionado_medio_s": 11.2
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-19T11:55:31+00:00",
+      "titulo": "Reto #2 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhIROBCBgix/",
+      "tipo": "reel",
+      "visitas": 251,
+      "alcance": 221,
+      "me_gusta": 2,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 9.1
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-18T09:56:52+00:00",
+      "titulo": "Reto #1 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhFe2Gvt3_y/",
+      "tipo": "reel",
+      "visitas": 1316,
+      "alcance": 1061,
+      "me_gusta": 32,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 14.1
+     }
+    ]
+   },
    "youtube": {
     "resumen": {
      "usuario": "reto_en5",
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8551,
+     "visitas_recientes": 8542,
      "videos_recientes": 15,
-     "visitas_7d": 8551,
+     "visitas_7d": 8542,
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
-      "visitas": 6597,
-      "horas": 55.1,
-      "duracion_media_s": 43,
-      "porcentaje_visto": 27.0,
+      "visitas": 7961,
+      "horas": 59.6,
+      "duracion_media_s": 40,
+      "porcentaje_visto": 28.2,
       "sus_ganados": 7,
       "sus_perdidos": 0
      },
@@ -71,7 +633,7 @@
       "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
       "tipo": "short",
-      "visitas": 586,
+      "visitas": 577,
       "me_gusta": 0
      },
      {
@@ -81,7 +643,10 @@
       "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
       "tipo": "short",
       "visitas": 645,
-      "me_gusta": 3
+      "me_gusta": 3,
+      "visionado_medio_s": 16,
+      "porcentaje_visto": 58.4,
+      "horas": 1.6
      },
      {
       "plataforma": "youtube",
@@ -91,8 +656,8 @@
       "tipo": "vídeo",
       "visitas": 2,
       "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
+      "visionado_medio_s": 152,
+      "porcentaje_visto": 22.2,
       "horas": 0.0
      },
      {
@@ -102,7 +667,10 @@
       "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
       "tipo": "short",
       "visitas": 611,
-      "me_gusta": 6
+      "me_gusta": 6,
+      "visionado_medio_s": 18,
+      "porcentaje_visto": 64.1,
+      "horas": 1.7
      },
      {
       "plataforma": "youtube",
@@ -125,8 +693,8 @@
       "visitas": 731,
       "me_gusta": 6,
       "visionado_medio_s": 20,
-      "porcentaje_visto": 70.8,
-      "horas": 2.4
+      "porcentaje_visto": 70.7,
+      "horas": 2.5
      },
      {
       "plataforma": "youtube",
@@ -136,9 +704,9 @@
       "tipo": "short",
       "visitas": 1015,
       "me_gusta": 8,
-      "visionado_medio_s": 25,
-      "porcentaje_visto": 87.3,
-      "horas": 3.5
+      "visionado_medio_s": 24,
+      "porcentaje_visto": 84.3,
+      "horas": 3.8
      },
      {
       "plataforma": "youtube",
@@ -184,9 +752,9 @@
       "tipo": "vídeo",
       "visitas": 913,
       "me_gusta": 3,
-      "visionado_medio_s": 129,
-      "porcentaje_visto": 18.9,
-      "horas": 34.8
+      "visionado_medio_s": 132,
+      "porcentaje_visto": 19.2,
+      "horas": 35.7
      },
      {
       "plataforma": "youtube",
@@ -208,23 +776,108 @@
    "id": "parecementira",
    "nombre": "Parece Mentira",
    "tema": "Historias reales increíbles",
-   "instagram": null,
+   "instagram": {
+    "resumen": {
+     "usuario": "parecementira5",
+     "enlace": "https://www.instagram.com/parecementira5/",
+     "seguidores": 0,
+     "publicaciones": 5,
+     "visitas_total": 189,
+     "visitas_7d": 189,
+     "publicados_7d": 5,
+     "compartidos_7d": 0,
+     "visionado_medio_s": 8.1,
+     "actualizado": "2026-12-25T19:36:00+00:00"
+    },
+    "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-25T12:12:18+00:00",
+      "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
+      "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
+      "tipo": "reel",
+      "visitas": 12,
+      "alcance": 9,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 8.9
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-24T12:35:14+00:00",
+      "titulo": "Mike, «el pollo sin cabeza» 🐔 En septiembre de 1945, en Frui",
+      "enlace": "https://www.instagram.com/reel/DhVNuCvoCRs/",
+      "tipo": "reel",
+      "visitas": 39,
+      "alcance": 35,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 7.6
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-23T13:38:49+00:00",
+      "titulo": "Violet Jessop, camarera y enfermera, estuvo a bordo de los 3",
+      "enlace": "https://www.instagram.com/reel/DhSwOSGOVVQ/",
+      "tipo": "reel",
+      "visitas": 8,
+      "alcance": 7,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 4.6
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-22T11:24:23+00:00",
+      "titulo": "Roy Sullivan, guardabosques del Parque Nacional Shenandoah (",
+      "enlace": "https://www.instagram.com/reel/DhP8Ag3t_vy/",
+      "tipo": "reel",
+      "visitas": 122,
+      "alcance": 108,
+      "me_gusta": 1,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 9.9
+     },
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-21T12:00:31+00:00",
+      "titulo": "Michel Lotito, «Monsieur Mangetout», se comió una avioneta C",
+      "enlace": "https://www.instagram.com/reel/DhNbYReBJEC/",
+      "tipo": "reel",
+      "visitas": 8,
+      "alcance": 5,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 9.4
+     }
+    ]
+   },
    "youtube": {
     "resumen": {
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 4903,
+     "visitas_recientes": 4912,
      "videos_recientes": 5,
-     "visitas_7d": 4903,
+     "visitas_7d": 4912,
      "publicados_7d": 5,
      "largos": 0,
      "a28": {
-      "visitas": 2093,
-      "horas": 6.1,
-      "duracion_media_s": 20,
-      "porcentaje_visto": 52.4,
+      "visitas": 3454,
+      "horas": 11.1,
+      "duracion_media_s": 22,
+      "porcentaje_visto": 55.1,
       "sus_ganados": 6,
       "sus_perdidos": 3
      },
@@ -239,8 +892,8 @@
       "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
       "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
       "tipo": "short",
-      "visitas": 12,
-      "me_gusta": 0
+      "visitas": 21,
+      "me_gusta": 1
      },
      {
       "plataforma": "youtube",
@@ -258,7 +911,10 @@
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
       "visitas": 1239,
-      "me_gusta": 6
+      "me_gusta": 6,
+      "visionado_medio_s": 26,
+      "porcentaje_visto": 62.1,
+      "horas": 3.6
      },
      {
       "plataforma": "youtube",
@@ -270,7 +926,7 @@
       "me_gusta": 11,
       "visionado_medio_s": 19,
       "porcentaje_visto": 46.5,
-      "horas": 3.1
+      "horas": 4.0
      },
      {
       "plataforma": "youtube",
@@ -281,8 +937,8 @@
       "visitas": 1133,
       "me_gusta": 9,
       "visionado_medio_s": 22,
-      "porcentaje_visto": 61.5,
-      "horas": 2.9
+      "porcentaje_visto": 61.6,
+      "horas": 3.4
      }
     ]
    },
@@ -300,19 +956,9 @@
  ],
  "avisos": [
   {
-   "nivel": "serio",
+   "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: no se pudo leer https://raw.githubusercontent.com/nacholopezz00001/menteenclaro/main/estadisticas.json (HTTP Error 503: Backend.max_conn reached)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Reto en 5",
-   "texto": "Instagram: no se pudo leer https://raw.githubusercontent.com/nacholopezz00001/retoen5/main/estadisticas.json (HTTP Error 503: Backend.max_conn reached)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Parece Mentira",
-   "texto": "Instagram: no se pudo leer https://raw.githubusercontent.com/nacholopezz00001/parecementira/main/estadisticas.json (HTTP Error 503: Backend.max_conn reached)"
+   "texto": "Instagram: visionado medio de 4.2 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
