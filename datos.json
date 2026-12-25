@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T14:23+00:00",
+ "generado": "2026-12-25T15:20+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -12,8 +12,8 @@
      "seguidores": 0,
      "publicaciones": 28,
      "visitas_total": 1826,
-     "visitas_7d": 1668,
-     "publicados_7d": 22,
+     "visitas_7d": 1553,
+     "publicados_7d": 21,
      "compartidos_7d": 2,
      "visionado_medio_s": 4.5,
      "actualizado": "2026-12-25T14:01:00+00:00"
@@ -370,12 +370,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 12,
-     "visitas_total": 3947,
-     "visitas_7d": 2631,
+     "visitas_total": 3972,
+     "visitas_7d": 2656,
      "publicados_7d": 11,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-25T13:29:00+00:00"
+     "visionado_medio_s": 10.9,
+     "actualizado": "2026-12-25T15:17:00+00:00"
     },
     "publicaciones": [
      {
@@ -384,13 +384,13 @@
       "titulo": "Reto #12 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhXzOU7Tk23/",
       "tipo": "reel",
-      "visitas": 98,
-      "alcance": 69,
+      "visitas": 123,
+      "alcance": 110,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.0
+      "visionado_medio_s": 11.6
      },
      {
       "plataforma": "instagram",
@@ -825,9 +825,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 4902,
+     "visitas_recientes": 4888,
      "videos_recientes": 4,
-     "visitas_7d": 4902,
+     "visitas_7d": 4888,
      "publicados_7d": 4,
      "largos": 0,
      "a28": {
@@ -849,7 +849,7 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1200,
+      "visitas": 1186,
       "me_gusta": 11
      },
      {
