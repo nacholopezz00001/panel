@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T11:17+00:00",
+ "generado": "2026-12-25T12:14+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 27,
-     "visitas_total": 1788,
-     "visitas_7d": 1630,
+     "visitas_total": 1816,
+     "visitas_7d": 1658,
      "publicados_7d": 21,
      "compartidos_7d": 2,
      "visionado_medio_s": 5.1,
-     "actualizado": "2026-12-25T10:03:00+00:00"
+     "actualizado": "2026-12-25T11:28:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 27,
-      "alcance": 21,
+      "visitas": 50,
+      "alcance": 43,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.0
+      "visionado_medio_s": 2.8
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "«Estoy mal» no ayuda. «Estoy frustrado porque…» sí. Tu cereb",
       "enlace": "https://www.instagram.com/reel/DhWHOGYhoTh/",
       "tipo": "reel",
-      "visitas": 111,
-      "alcance": 94,
+      "visitas": 116,
+      "alcance": 97,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
@@ -356,12 +356,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 1,
      "publicaciones": 11,
-     "visitas_total": 3848,
-     "visitas_7d": 2532,
+     "visitas_total": 3849,
+     "visitas_7d": 2533,
      "publicados_7d": 10,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.7,
-     "actualizado": "2026-12-25T10:20:00+00:00"
+     "actualizado": "2026-12-25T11:50:00+00:00"
     },
     "publicaciones": [
      {
@@ -398,13 +398,13 @@
       "titulo": "Reto #9 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhTP8aevE-S/",
       "tipo": "reel",
-      "visitas": 127,
+      "visitas": 128,
       "alcance": 115,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.4
+      "visionado_medio_s": 10.3
      },
      {
       "plataforma": "instagram",
@@ -527,9 +527,9 @@
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
      "visitas_recientes": 8548,
-     "videos_recientes": 13,
+     "videos_recientes": 14,
      "visitas_7d": 8548,
-     "publicados_7d": 13,
+     "publicados_7d": 14,
      "largos": 2,
      "a28": {
       "visitas": 6599,
@@ -544,6 +544,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T12:00:03+00:00",
+      "titulo": "Reto #13 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/tf2IoP-7LLc",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-24T19:00:39+00:00",
@@ -578,10 +587,7 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 2,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -707,7 +713,7 @@
      "publicados_7d": 4,
      "compartidos_7d": 0,
      "visionado_medio_s": 7.9,
-     "actualizado": "2026-12-25T10:03:00+00:00"
+     "actualizado": "2026-12-25T11:28:00+00:00"
     },
     "publicaciones": [
      {
