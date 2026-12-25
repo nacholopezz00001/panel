@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T16:17+00:00",
+ "generado": "2026-12-25T17:16+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 28,
-     "visitas_total": 1845,
-     "visitas_7d": 1572,
+     "visitas_total": 1862,
+     "visitas_7d": 1589,
      "publicados_7d": 21,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.7,
-     "actualizado": "2026-12-25T15:30:00+00:00"
+     "visionado_medio_s": 4.9,
+     "actualizado": "2026-12-25T16:54:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
       "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
       "tipo": "reel",
-      "visitas": 16,
-      "alcance": 6,
+      "visitas": 32,
+      "alcance": 26,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.0
+      "visionado_medio_s": 3.3
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 63,
-      "alcance": 55,
+      "visitas": 64,
+      "alcance": 57,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -375,7 +375,7 @@
      "publicados_7d": 11,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.9,
-     "actualizado": "2026-12-25T15:17:00+00:00"
+     "actualizado": "2026-12-25T16:29:00+00:00"
     },
     "publicaciones": [
      {
@@ -554,9 +554,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8550,
+     "visitas_recientes": 8542,
      "videos_recientes": 14,
-     "visitas_7d": 8550,
+     "visitas_7d": 8542,
      "publicados_7d": 14,
      "largos": 2,
      "a28": {
@@ -596,7 +596,7 @@
       "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
       "tipo": "short",
-      "visitas": 586,
+      "visitas": 577,
       "me_gusta": 0
      },
      {
@@ -615,7 +615,10 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 2,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -704,7 +707,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 912,
+      "visitas": 913,
       "me_gusta": 3,
       "visionado_medio_s": 129,
       "porcentaje_visto": 18.9,
@@ -736,12 +739,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 181,
-     "visitas_7d": 181,
+     "visitas_total": 182,
+     "visitas_7d": 182,
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 7.6,
-     "actualizado": "2026-12-25T15:30:00+00:00"
+     "actualizado": "2026-12-25T16:54:00+00:00"
     },
     "publicaciones": [
      {
@@ -750,7 +753,7 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 4,
+      "visitas": 5,
       "alcance": 4,
       "me_gusta": 0,
       "comentarios": 1,
@@ -822,9 +825,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 4888,
+     "visitas_recientes": 4891,
      "videos_recientes": 4,
-     "visitas_7d": 4888,
+     "visitas_7d": 4891,
      "publicados_7d": 4,
      "largos": 0,
      "a28": {
@@ -846,7 +849,7 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1186,
+      "visitas": 1189,
       "me_gusta": 11
      },
      {
@@ -900,7 +903,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.7 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
