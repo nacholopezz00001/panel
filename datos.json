@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:20+00:00",
+ "generado": "2026-12-25T16:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 28,
-     "visitas_total": 1826,
-     "visitas_7d": 1553,
+     "visitas_total": 1845,
+     "visitas_7d": 1572,
      "publicados_7d": 21,
      "compartidos_7d": 2,
-     "visionado_medio_s": 4.5,
-     "actualizado": "2026-12-25T14:01:00+00:00"
+     "visionado_medio_s": 4.7,
+     "actualizado": "2026-12-25T15:30:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
       "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 16,
+      "alcance": 6,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 2.0
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 60,
-      "alcance": 52,
+      "visitas": 63,
+      "alcance": 55,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 3.0
+      "visionado_medio_s": 3.2
      },
      {
       "plataforma": "instagram",
@@ -554,9 +554,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8549,
+     "visitas_recientes": 8550,
      "videos_recientes": 14,
-     "visitas_7d": 8549,
+     "visitas_7d": 8550,
      "publicados_7d": 14,
      "largos": 2,
      "a28": {
@@ -615,10 +615,7 @@
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
       "visitas": 2,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -707,7 +704,7 @@
       "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
       "tipo": "vídeo",
-      "visitas": 911,
+      "visitas": 912,
       "me_gusta": 3,
       "visionado_medio_s": 129,
       "porcentaje_visto": 18.9,
@@ -739,12 +736,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 178,
-     "visitas_7d": 178,
+     "visitas_total": 181,
+     "visitas_7d": 181,
      "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.2,
-     "actualizado": "2026-12-25T14:00:00+00:00"
+     "visionado_medio_s": 7.6,
+     "actualizado": "2026-12-25T15:30:00+00:00"
     },
     "publicaciones": [
      {
@@ -753,13 +750,13 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 1,
-      "alcance": 1,
+      "visitas": 4,
+      "alcance": 4,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.4
+      "visionado_medio_s": 6.7
      },
      {
       "plataforma": "instagram",
@@ -903,7 +900,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.5 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.7 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
