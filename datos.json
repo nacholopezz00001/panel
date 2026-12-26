@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T06:13+00:00",
+ "generado": "2026-12-26T07:36+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 29,
-     "visitas_total": 2032,
-     "visitas_7d": 1759,
+     "visitas_total": 2034,
+     "visitas_7d": 1761,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-26T05:17:00+00:00"
+     "actualizado": "2026-12-26T06:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -39,13 +39,13 @@
       "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
       "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
       "tipo": "reel",
-      "visitas": 66,
-      "alcance": 56,
+      "visitas": 67,
+      "alcance": 57,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 1,
       "guardados": 0,
-      "visionado_medio_s": 3.0
+      "visionado_medio_s": 2.9
      },
      {
       "plataforma": "instagram",
@@ -53,7 +53,7 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 68,
+      "visitas": 69,
       "alcance": 60,
       "me_gusta": 0,
       "comentarios": 0,
@@ -389,7 +389,7 @@
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-26T05:16:00+00:00"
+     "actualizado": "2026-12-26T07:34:00+00:00"
     },
     "publicaciones": [
      {
@@ -613,12 +613,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 215,
-     "visitas_7d": 215,
+     "visitas_total": 217,
+     "visitas_7d": 217,
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.5,
-     "actualizado": "2026-12-26T05:17:00+00:00"
+     "actualizado": "2026-12-26T07:35:00+00:00"
     },
     "publicaciones": [
      {
@@ -627,13 +627,13 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 38,
-      "alcance": 33,
+      "visitas": 40,
+      "alcance": 35,
       "me_gusta": 1,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 11.1
+      "visionado_medio_s": 10.8
      },
      {
       "plataforma": "instagram",
@@ -699,10 +699,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5521,
-     "videos_recientes": 5,
-     "visitas_7d": 5521,
-     "publicados_7d": 5,
+     "visitas_recientes": 0,
+     "videos_recientes": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
      "largos": 0,
      "a28": {
       "visitas": 3454,
@@ -716,62 +716,7 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": [
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-25T19:00:27+00:00",
-      "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
-      "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
-      "tipo": "short",
-      "visitas": 344,
-      "me_gusta": 2
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-24T19:00:39+00:00",
-      "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
-      "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
-      "tipo": "short",
-      "visitas": 1474,
-      "me_gusta": 14
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T19:00:37+00:00",
-      "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
-      "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
-      "tipo": "short",
-      "visitas": 1239,
-      "me_gusta": 6,
-      "visionado_medio_s": 26,
-      "porcentaje_visto": 62.1,
-      "horas": 3.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T19:00:23+00:00",
-      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
-      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
-      "tipo": "short",
-      "visitas": 1331,
-      "me_gusta": 11,
-      "visionado_medio_s": 19,
-      "porcentaje_visto": 46.5,
-      "horas": 4.0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T19:00:16+00:00",
-      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
-      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
-      "tipo": "short",
-      "visitas": 1133,
-      "me_gusta": 9,
-      "visionado_medio_s": 22,
-      "porcentaje_visto": 61.7,
-      "horas": 3.4
-     }
-    ]
+    "publicaciones": []
    },
    "tiktok": {
     "resumen": {
@@ -794,6 +739,11 @@
   {
    "nivel": "serio",
    "cuenta": "Reto en 5",
+   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
+  },
+  {
+   "nivel": "serio",
+   "cuenta": "Parece Mentira",
    "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
   }
  ]
