@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T11:07+00:00",
+ "generado": "2026-12-26T12:07+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -16,7 +16,7 @@
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-26T10:09:00+00:00"
+     "actualizado": "2026-12-26T11:18:00+00:00"
     },
     "publicaciones": [
      {
@@ -399,11 +399,11 @@
      "seguidores": 1,
      "publicaciones": 13,
      "visitas_total": 4096,
-     "visitas_7d": 2780,
-     "publicados_7d": 12,
+     "visitas_7d": 2529,
+     "publicados_7d": 11,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-26T10:08:00+00:00"
+     "actualizado": "2026-12-26T11:16:00+00:00"
     },
     "publicaciones": [
      {
@@ -596,10 +596,10 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8545,
+     "visitas_recientes": 7724,
      "videos_recientes": 15,
      "visitas_7d": 7724,
-     "publicados_7d": 14,
+     "publicados_7d": 15,
      "largos": 2,
      "a28": {
       "visitas": 7961,
@@ -614,6 +614,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T12:00:35+00:00",
+      "titulo": "Reto #15 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/kh9JPPq3FgU",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-25T19:00:31+00:00",
@@ -769,18 +778,6 @@
       "visionado_medio_s": 132,
       "porcentaje_visto": 19.2,
       "horas": 35.7
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T07:30:39+00:00",
-      "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
-      "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
-      "tipo": "short",
-      "visitas": 821,
-      "me_gusta": 5,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 71.2,
-      "horas": 3.0
      }
     ]
    },
@@ -796,12 +793,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 219,
-     "visitas_7d": 219,
+     "visitas_total": 220,
+     "visitas_7d": 220,
      "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.4,
-     "actualizado": "2026-12-26T10:09:00+00:00"
+     "visionado_medio_s": 8.3,
+     "actualizado": "2026-12-26T11:18:00+00:00"
     },
     "publicaciones": [
      {
@@ -810,13 +807,13 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 42,
-      "alcance": 37,
+      "visitas": 43,
+      "alcance": 38,
       "me_gusta": 1,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.3
+      "visionado_medio_s": 10.1
      },
      {
       "plataforma": "instagram",
