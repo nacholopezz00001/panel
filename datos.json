@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T01:38+00:00",
+ "generado": "2026-12-26T03:18+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 29,
-     "visitas_total": 2028,
-     "visitas_7d": 1755,
+     "visitas_total": 2030,
+     "visitas_7d": 1757,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-26T01:15:00+00:00"
+     "actualizado": "2026-12-26T02:57:00+00:00"
     },
     "publicaciones": [
      {
@@ -39,8 +39,8 @@
       "titulo": "Si a los 21 días aún te cuesta, no estás haciendo nada mal. ",
       "enlace": "https://www.instagram.com/reel/DhX8TWIT_Dk/",
       "tipo": "reel",
-      "visitas": 62,
-      "alcance": 52,
+      "visitas": 64,
+      "alcance": 55,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 1,
@@ -389,7 +389,7 @@
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-26T01:13:00+00:00"
+     "actualizado": "2026-12-26T02:56:00+00:00"
     },
     "publicaciones": [
      {
@@ -782,12 +782,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 5,
-     "visitas_total": 206,
-     "visitas_7d": 206,
+     "visitas_total": 207,
+     "visitas_7d": 207,
      "publicados_7d": 5,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.7,
-     "actualizado": "2026-12-26T01:15:00+00:00"
+     "visionado_medio_s": 8.9,
+     "actualizado": "2026-12-26T02:56:00+00:00"
     },
     "publicaciones": [
      {
@@ -796,13 +796,13 @@
       "titulo": "Tsutomu Yamaguchi, ingeniero de Mitsubishi, estaba de viaje ",
       "enlace": "https://www.instagram.com/reel/DhXv4DSxCIM/",
       "tipo": "reel",
-      "visitas": 29,
-      "alcance": 24,
+      "visitas": 30,
+      "alcance": 25,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 11.8
+      "visionado_medio_s": 12.8
      },
      {
       "plataforma": "instagram",
@@ -868,9 +868,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5145,
+     "visitas_recientes": 5428,
      "videos_recientes": 5,
-     "visitas_7d": 5145,
+     "visitas_7d": 5428,
      "publicados_7d": 5,
      "largos": 0,
      "a28": {
@@ -901,8 +901,8 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1190,
-      "me_gusta": 16
+      "visitas": 1472,
+      "me_gusta": 15
      },
      {
       "plataforma": "youtube",
@@ -922,7 +922,7 @@
       "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
       "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
       "tipo": "short",
-      "visitas": 1330,
+      "visitas": 1331,
       "me_gusta": 11,
       "visionado_medio_s": 19,
       "porcentaje_visto": 46.5,
@@ -937,7 +937,7 @@
       "visitas": 1133,
       "me_gusta": 9,
       "visionado_medio_s": 22,
-      "porcentaje_visto": 61.6,
+      "porcentaje_visto": 61.7,
       "horas": 3.4
      }
     ]
