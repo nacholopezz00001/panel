@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T19:16+00:00",
+ "generado": "2026-12-26T20:04+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 31,
-     "visitas_total": 2216,
-     "visitas_7d": 1762,
-     "publicados_7d": 21,
+     "visitas_total": 2217,
+     "visitas_7d": 1763,
+     "publicados_7d": 20,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-26T18:21:00+00:00"
+     "actualizado": "2026-12-26T19:46:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,7 +25,7 @@
       "titulo": "Si después de dormir mal todo te molesta, no estás exagerand",
       "enlace": "https://www.instagram.com/reel/DhamaZzB8ji/",
       "tipo": "reel",
-      "visitas": 54,
+      "visitas": 55,
       "alcance": 46,
       "me_gusta": 0,
       "comentarios": 0,
@@ -417,7 +417,7 @@
      "publicados_7d": 11,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.6,
-     "actualizado": "2026-12-26T18:18:00+00:00"
+     "actualizado": "2026-12-26T19:29:00+00:00"
     },
     "publicaciones": [
      {
@@ -630,15 +630,15 @@
      "publicados_7d": 15,
      "largos": 1,
      "a28": {
-      "visitas": 7955,
-      "horas": 59.6,
-      "duracion_media_s": 40,
-      "porcentaje_visto": 28.2,
-      "sus_ganados": 7,
-      "sus_perdidos": 0
+      "visitas": 8549,
+      "horas": 61.4,
+      "duracion_media_s": 38,
+      "porcentaje_visto": 28.7,
+      "sus_ganados": 8,
+      "sus_perdidos": 1
      },
      "horas_largos_365": 35.8,
-     "visitas_shorts_90": 7052,
+     "visitas_shorts_90": 7642,
      "analytics": true
     },
     "publicaciones": [
@@ -694,7 +694,10 @@
       "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
       "tipo": "short",
       "visitas": 577,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 69.7,
+      "horas": 1.7
      },
      {
       "plataforma": "youtube",
@@ -716,8 +719,8 @@
       "tipo": "vídeo",
       "visitas": 3,
       "me_gusta": 0,
-      "visionado_medio_s": 152,
-      "porcentaje_visto": 22.2,
+      "visionado_medio_s": 78,
+      "porcentaje_visto": 11.4,
       "horas": 0.0
      },
      {
@@ -729,8 +732,8 @@
       "visitas": 611,
       "me_gusta": 6,
       "visionado_medio_s": 18,
-      "porcentaje_visto": 64.1,
-      "horas": 1.7
+      "porcentaje_visto": 64.2,
+      "horas": 1.8
      },
      {
       "plataforma": "youtube",
@@ -918,21 +921,21 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5535,
+     "visitas_recientes": 5599,
      "videos_recientes": 6,
-     "visitas_7d": 5535,
+     "visitas_7d": 5599,
      "publicados_7d": 6,
      "largos": 0,
      "a28": {
-      "visitas": 3450,
-      "horas": 11.0,
+      "visitas": 4904,
+      "horas": 15.5,
       "duracion_media_s": 22,
-      "porcentaje_visto": 55.1,
+      "porcentaje_visto": 56.9,
       "sus_ganados": 6,
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 3454,
+     "visitas_shorts_90": 4908,
      "analytics": true
     },
     "publicaciones": [
@@ -942,7 +945,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 17,
+      "visitas": 81,
       "me_gusta": 1
      },
      {
@@ -961,7 +964,10 @@
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
       "visitas": 1469,
-      "me_gusta": 14
+      "me_gusta": 14,
+      "visionado_medio_s": 21,
+      "porcentaje_visto": 62.3,
+      "horas": 3.6
      },
      {
       "plataforma": "youtube",
@@ -971,9 +977,9 @@
       "tipo": "short",
       "visitas": 1239,
       "me_gusta": 6,
-      "visionado_medio_s": 26,
-      "porcentaje_visto": 62.1,
-      "horas": 3.6
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 61.7,
+      "horas": 4.5
      },
      {
       "plataforma": "youtube",
@@ -984,8 +990,8 @@
       "visitas": 1331,
       "me_gusta": 11,
       "visionado_medio_s": 19,
-      "porcentaje_visto": 46.5,
-      "horas": 4.0
+      "porcentaje_visto": 46.7,
+      "horas": 4.1
      },
      {
       "plataforma": "youtube",
