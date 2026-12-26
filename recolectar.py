@@ -172,6 +172,11 @@ def informe(token, **params):
     return [dict(zip(cols, fila)) for fila in d.get("rows", [])]
 
 
+def tipo_contenido(fila):
+    """La API puede devolver «videoOnDemand» o «VIDEO_ON_DEMAND»: se comparan sin mayúsculas ni guiones."""
+    return fila["creatorContentType"].replace("_", "").lower()
+
+
 def youtube_analytics(clave, yt, avisos, nombre):
     """Añade a yt['resumen'] horas vistas, retención y suscriptores ganados, y a cada vídeo su retención."""
     crudo = (os.environ.get("YT_OAUTH") or "").lstrip("\ufeff").strip()
@@ -201,11 +206,11 @@ def youtube_analytics(clave, yt, avisos, nombre):
         try:
             por_tipo = informe(token, startDate=desde(365), endDate=hoy.isoformat(), dimensions="creatorContentType",
                                metrics="views,estimatedMinutesWatched")
-            largo = sum(f["estimatedMinutesWatched"] for f in por_tipo if f["creatorContentType"] == "VIDEO_ON_DEMAND")
+            largo = sum(f["estimatedMinutesWatched"] for f in por_tipo if tipo_contenido(f) == "videoondemand")
             r["horas_largos_365"] = round(largo / 60, 1)
             shorts90 = informe(token, startDate=desde(90), endDate=hoy.isoformat(), dimensions="creatorContentType",
                                metrics="views")
-            r["visitas_shorts_90"] = sum(f["views"] for f in shorts90 if f["creatorContentType"] == "SHORTS")
+            r["visitas_shorts_90"] = sum(f["views"] for f in shorts90 if tipo_contenido(f) == "shorts")
         except RuntimeError as e:
             avisos.append({"nivel": "aviso", "cuenta": nombre, "texto": f"YouTube Analytics (por tipo): {e}"})
         videos = informe(token, startDate="2020-01-01", endDate=hoy.isoformat(), dimensions="video",
