@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T09:14+00:00",
+ "generado": "2026-12-26T10:10+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 30,
-     "visitas_total": 2140,
-     "visitas_7d": 1798,
+     "visitas_total": 2159,
+     "visitas_7d": 1817,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-26T08:55:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-26T10:09:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Esto puede servirte algún día en una emergencia real 🚨",
       "enlace": "https://www.instagram.com/reel/DhZ1uRWiucL/",
       "tipo": "reel",
-      "visitas": 106,
-      "alcance": 81,
+      "visitas": 125,
+      "alcance": 105,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.6
+      "visionado_medio_s": 7.1
      },
      {
       "plataforma": "instagram",
@@ -403,7 +403,7 @@
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2026-12-26T08:54:00+00:00"
+     "actualizado": "2026-12-26T10:08:00+00:00"
     },
     "publicaciones": [
      {
@@ -801,7 +801,7 @@
      "publicados_7d": 5,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.4,
-     "actualizado": "2026-12-26T08:55:00+00:00"
+     "actualizado": "2026-12-26T10:09:00+00:00"
     },
     "publicaciones": [
      {
@@ -968,11 +968,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
