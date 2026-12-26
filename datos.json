@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T18:03+00:00",
+ "generado": "2026-12-26T19:16+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 31,
-     "visitas_total": 2215,
-     "visitas_7d": 1761,
+     "visitas_total": 2216,
+     "visitas_7d": 1762,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-26T17:08:00+00:00"
+     "actualizado": "2026-12-26T18:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -26,7 +26,7 @@
       "enlace": "https://www.instagram.com/reel/DhamaZzB8ji/",
       "tipo": "reel",
       "visitas": 54,
-      "alcance": 45,
+      "alcance": 46,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -81,13 +81,13 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 69,
-      "alcance": 60,
+      "visitas": 70,
+      "alcance": 61,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 3.4
+      "visionado_medio_s": 3.6
      },
      {
       "plataforma": "instagram",
@@ -417,7 +417,7 @@
      "publicados_7d": 11,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.6,
-     "actualizado": "2026-12-26T17:17:00+00:00"
+     "actualizado": "2026-12-26T18:18:00+00:00"
     },
     "publicaciones": [
      {
@@ -624,13 +624,13 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 7726,
+     "visitas_recientes": 6809,
      "videos_recientes": 15,
-     "visitas_7d": 6808,
-     "publicados_7d": 14,
-     "largos": 2,
+     "visitas_7d": 6809,
+     "publicados_7d": 15,
+     "largos": 1,
      "a28": {
-      "visitas": 7961,
+      "visitas": 7955,
       "horas": 59.6,
       "duracion_media_s": 40,
       "porcentaje_visto": 28.2,
@@ -642,6 +642,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:30+00:00",
+      "titulo": "Reto #16 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/QQt5ZtpC17E",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-26T12:00:35+00:00",
@@ -705,7 +714,7 @@
       "titulo": "Encuentra el Diferente 🎅 Especial Nochebuena | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
       "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
       "tipo": "vídeo",
-      "visitas": 2,
+      "visitas": 3,
       "me_gusta": 0,
       "visionado_medio_s": 152,
       "porcentaje_visto": 22.2,
@@ -794,18 +803,6 @@
       "visionado_medio_s": 20,
       "porcentaje_visto": 70.0,
       "horas": 2.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T16:00:16+00:00",
-      "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
-      "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
-      "tipo": "vídeo",
-      "visitas": 918,
-      "me_gusta": 3,
-      "visionado_medio_s": 132,
-      "porcentaje_visto": 19.2,
-      "horas": 35.7
      }
     ]
    },
@@ -826,7 +823,7 @@
      "publicados_7d": 6,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.2,
-     "actualizado": "2026-12-26T17:43:00+00:00"
+     "actualizado": "2026-12-26T19:15:00+00:00"
     },
     "publicaciones": [
      {
@@ -836,7 +833,7 @@
       "enlace": "https://www.instagram.com/reel/DhaYTEtiMu8/",
       "tipo": "reel",
       "visitas": 12,
-      "alcance": 8,
+      "alcance": 10,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
@@ -921,14 +918,14 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5518,
-     "videos_recientes": 5,
-     "visitas_7d": 5518,
-     "publicados_7d": 5,
+     "visitas_recientes": 5535,
+     "videos_recientes": 6,
+     "visitas_7d": 5535,
+     "publicados_7d": 6,
      "largos": 0,
      "a28": {
-      "visitas": 3454,
-      "horas": 11.1,
+      "visitas": 3450,
+      "horas": 11.0,
       "duracion_media_s": 22,
       "porcentaje_visto": 55.1,
       "sus_ganados": 6,
@@ -939,6 +936,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:01+00:00",
+      "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
+      "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
+      "tipo": "short",
+      "visitas": 17,
+      "me_gusta": 1
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-25T19:00:27+00:00",
