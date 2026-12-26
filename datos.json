@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T05:18+00:00",
+ "generado": "2026-12-26T06:13+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -582,11 +582,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 8545,
-     "videos_recientes": 15,
-     "visitas_7d": 8545,
-     "publicados_7d": 15,
-     "largos": 2,
+     "visitas_recientes": 0,
+     "videos_recientes": 0,
+     "visitas_7d": 0,
+     "publicados_7d": 0,
+     "largos": 0,
      "a28": {
       "visitas": 7961,
       "horas": 59.6,
@@ -599,176 +599,7 @@
      "visitas_shorts_90": 0,
      "analytics": true
     },
-    "publicaciones": [
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-25T19:00:31+00:00",
-      "titulo": "Reto #14 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/tUhRUlaD31g",
-      "tipo": "short",
-      "visitas": 0,
-      "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-25T12:00:03+00:00",
-      "titulo": "Reto #13 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/tf2IoP-7LLc",
-      "tipo": "short",
-      "visitas": 0,
-      "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-24T19:00:39+00:00",
-      "titulo": "Reto #12 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/W2jb1QqPQEo",
-      "tipo": "short",
-      "visitas": 0,
-      "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-24T12:00:05+00:00",
-      "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
-      "tipo": "short",
-      "visitas": 577,
-      "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T19:00:32+00:00",
-      "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
-      "tipo": "short",
-      "visitas": 645,
-      "me_gusta": 3,
-      "visionado_medio_s": 16,
-      "porcentaje_visto": 58.4,
-      "horas": 1.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T16:00:09+00:00",
-      "titulo": "Encuentra el Diferente 🎅 Especial Nochebuena | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
-      "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
-      "tipo": "vídeo",
-      "visitas": 2,
-      "me_gusta": 0,
-      "visionado_medio_s": 152,
-      "porcentaje_visto": 22.2,
-      "horas": 0.0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T12:00:32+00:00",
-      "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
-      "tipo": "short",
-      "visitas": 611,
-      "me_gusta": 6,
-      "visionado_medio_s": 18,
-      "porcentaje_visto": 64.1,
-      "horas": 1.7
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T19:00:40+00:00",
-      "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
-      "tipo": "short",
-      "visitas": 633,
-      "me_gusta": 1,
-      "visionado_medio_s": 25,
-      "porcentaje_visto": 87.0,
-      "horas": 2.9
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T12:00:11+00:00",
-      "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
-      "tipo": "short",
-      "visitas": 731,
-      "me_gusta": 6,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 70.7,
-      "horas": 2.5
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T19:00:35+00:00",
-      "titulo": "Reto #6 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/4s-BZkSAzcI",
-      "tipo": "short",
-      "visitas": 1015,
-      "me_gusta": 8,
-      "visionado_medio_s": 24,
-      "porcentaje_visto": 84.3,
-      "horas": 3.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T12:00:29+00:00",
-      "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
-      "tipo": "short",
-      "visitas": 1055,
-      "me_gusta": 11,
-      "visionado_medio_s": 21,
-      "porcentaje_visto": 74.3,
-      "horas": 4.0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T19:00:06+00:00",
-      "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
-      "tipo": "short",
-      "visitas": 643,
-      "me_gusta": 4,
-      "visionado_medio_s": 18,
-      "porcentaje_visto": 62.5,
-      "horas": 1.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T12:00:19+00:00",
-      "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
-      "tipo": "short",
-      "visitas": 896,
-      "me_gusta": 8,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 70.0,
-      "horas": 2.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T16:00:16+00:00",
-      "titulo": "Encuentra el Diferente 🎄 Edición Navidad | Fácil, Medio, Difícil, Experto | Quiz de Emojis",
-      "enlace": "https://www.youtube.com/watch?v=3o4BL-8cGOg",
-      "tipo": "vídeo",
-      "visitas": 916,
-      "me_gusta": 3,
-      "visionado_medio_s": 132,
-      "porcentaje_visto": 19.2,
-      "horas": 35.7
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-19T07:30:39+00:00",
-      "titulo": "¿Eres más rápido que tus amigos? 👀 Encuentra el distinto en 5 segundos",
-      "enlace": "https://www.youtube.com/shorts/iMvaIn51y0Y",
-      "tipo": "short",
-      "visitas": 821,
-      "me_gusta": 5,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 71.2,
-      "horas": 3.0
-     }
-    ]
+    "publicaciones": []
    },
    "tiktok": null
   },
@@ -868,9 +699,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5519,
+     "visitas_recientes": 5521,
      "videos_recientes": 5,
-     "visitas_7d": 5519,
+     "visitas_7d": 5521,
      "publicados_7d": 5,
      "largos": 0,
      "a28": {
@@ -901,8 +732,8 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1472,
-      "me_gusta": 15
+      "visitas": 1474,
+      "me_gusta": 14
      },
      {
       "plataforma": "youtube",
@@ -959,6 +790,11 @@
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
    "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
+  },
+  {
+   "nivel": "serio",
+   "cuenta": "Reto en 5",
+   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
   }
  ]
 }
