@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T11:14+00:00",
+ "generado": "2026-12-27T12:09+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 33,
-     "visitas_total": 2351,
-     "visitas_7d": 1778,
+     "visitas_total": 2371,
+     "visitas_7d": 1798,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.6,
-     "actualizado": "2026-12-27T10:12:00+00:00"
+     "visionado_medio_s": 4.9,
+     "actualizado": "2026-12-27T11:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 16,
-      "alcance": 3,
+      "visitas": 36,
+      "alcance": 24,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.6
+      "visionado_medio_s": 4.6
      },
      {
       "plataforma": "instagram",
@@ -445,7 +445,7 @@
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.6,
-     "actualizado": "2026-12-27T10:11:00+00:00"
+     "actualizado": "2026-12-27T11:26:00+00:00"
     },
     "publicaciones": [
      {
@@ -666,9 +666,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 6809,
+     "visitas_recientes": 5913,
      "videos_recientes": 15,
-     "visitas_7d": 6809,
+     "visitas_7d": 5913,
      "publicados_7d": 15,
      "largos": 1,
      "a28": {
@@ -684,6 +684,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T12:00:15+00:00",
+      "titulo": "Reto #17 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RpWGkbZbbqo",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-26T19:00:30+00:00",
@@ -836,18 +845,6 @@
       "visionado_medio_s": 18,
       "porcentaje_visto": 62.5,
       "horas": 1.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T12:00:19+00:00",
-      "titulo": "Reto #3 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RV1Bd6tpK68",
-      "tipo": "short",
-      "visitas": 896,
-      "me_gusta": 8,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 70.0,
-      "horas": 2.8
      }
     ]
    },
@@ -862,15 +859,29 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 6,
+     "publicaciones": 7,
      "visitas_total": 239,
      "visitas_7d": 239,
-     "publicados_7d": 6,
+     "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.2,
-     "actualizado": "2026-12-27T10:11:00+00:00"
+     "visionado_medio_s": 7.1,
+     "actualizado": "2026-12-27T11:42:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-27T11:42:24+00:00",
+      "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
+      "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-26T12:43:46+00:00",
@@ -1065,7 +1076,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
