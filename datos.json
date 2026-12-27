@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T20:06+00:00",
+ "generado": "2026-12-27T21:09+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -16,7 +16,7 @@
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-27T19:48:00+00:00"
+     "actualizado": "2026-12-27T20:51:00+00:00"
     },
     "publicaciones": [
      {
@@ -459,7 +459,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-27T19:02:00+00:00"
+     "actualizado": "2026-12-27T20:17:00+00:00"
     },
     "publicaciones": [
      {
@@ -469,12 +469,12 @@
       "enlace": "https://www.instagram.com/reel/DhdgJfOgllK/",
       "tipo": "reel",
       "visitas": 121,
-      "alcance": 98,
+      "alcance": 111,
       "me_gusta": 1,
       "comentarios": 2,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.5
+      "visionado_medio_s": 10.4
      },
      {
       "plataforma": "instagram",
@@ -899,12 +899,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 279,
-     "visitas_7d": 279,
+     "visitas_total": 280,
+     "visitas_7d": 280,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.7,
-     "actualizado": "2026-12-27T19:47:00+00:00"
+     "visionado_medio_s": 8.6,
+     "actualizado": "2026-12-27T20:52:00+00:00"
     },
     "publicaciones": [
      {
@@ -913,13 +913,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 38,
-      "alcance": 30,
+      "visitas": 39,
+      "alcance": 31,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.0
+      "visionado_medio_s": 9.9
      },
      {
       "plataforma": "instagram",
@@ -1012,10 +1012,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 3,
-     "visitas_recientes": 5765,
+     "suscriptores": 4,
+     "visitas_recientes": 6434,
      "videos_recientes": 7,
-     "visitas_7d": 5765,
+     "visitas_7d": 6434,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1037,8 +1037,8 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 80,
-      "me_gusta": 1
+      "visitas": 742,
+      "me_gusta": 9
      },
      {
       "plataforma": "youtube",
@@ -1046,7 +1046,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 132,
+      "visitas": 139,
       "me_gusta": 2
      },
      {
