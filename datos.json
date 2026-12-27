@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T17:09+00:00",
+ "generado": "2026-12-27T18:05+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -453,15 +453,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 16,
+     "publicaciones": 17,
      "visitas_total": 4489,
      "visitas_7d": 1690,
-     "publicados_7d": 13,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.4,
-     "actualizado": "2026-12-27T16:21:00+00:00"
+     "visionado_medio_s": 9.5,
+     "actualizado": "2026-12-27T17:50:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-27T17:49:59+00:00",
+      "titulo": "Reto #17 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhdgJfOgllK/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-27T12:15:36+00:00",
