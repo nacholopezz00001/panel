@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T12:09+00:00",
+ "generado": "2026-12-27T13:26+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 33,
-     "visitas_total": 2371,
-     "visitas_7d": 1798,
+     "visitas_total": 2383,
+     "visitas_7d": 1810,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-27T11:27:00+00:00"
+     "actualizado": "2026-12-27T13:01:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 36,
-      "alcance": 24,
+      "visitas": 48,
+      "alcance": 37,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.6
+      "visionado_medio_s": 4.9
      },
      {
       "plataforma": "instagram",
@@ -439,15 +439,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 15,
-     "visitas_total": 4376,
-     "visitas_7d": 1577,
-     "publicados_7d": 12,
+     "publicaciones": 16,
+     "visitas_total": 4445,
+     "visitas_7d": 1646,
+     "publicados_7d": 13,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.6,
-     "actualizado": "2026-12-27T11:26:00+00:00"
+     "visionado_medio_s": 10.0,
+     "actualizado": "2026-12-27T13:00:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-27T12:15:36+00:00",
+      "titulo": "Reto #16 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/Dhc53nPoSah/",
+      "tipo": "reel",
+      "visitas": 69,
+      "alcance": 36,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.9
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-26T20:03:35+00:00",
@@ -860,12 +874,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 239,
-     "visitas_7d": 239,
+     "visitas_total": 269,
+     "visitas_7d": 269,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 7.1,
-     "actualizado": "2026-12-27T11:42:00+00:00"
+     "visionado_medio_s": 8.5,
+     "actualizado": "2026-12-27T13:00:00+00:00"
     },
     "publicaciones": [
      {
@@ -874,13 +888,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 28,
+      "alcance": 21,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 10.8
      },
      {
       "plataforma": "instagram",
@@ -888,13 +902,13 @@
       "titulo": "Juliane Koepcke tenía 17 años cuando el vuelo 508 de LANSA f",
       "enlace": "https://www.instagram.com/reel/DhaYTEtiMu8/",
       "tipo": "reel",
-      "visitas": 19,
-      "alcance": 16,
+      "visitas": 21,
+      "alcance": 18,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.8
+      "visionado_medio_s": 7.4
      },
      {
       "plataforma": "instagram",
