@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:08+00:00",
+ "generado": "2026-12-27T23:07+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -473,7 +473,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-27T21:19:00+00:00"
+     "actualizado": "2026-12-27T22:20:00+00:00"
     },
     "publicaciones": [
      {
@@ -756,10 +756,7 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -1027,9 +1024,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6485,
+     "visitas_recientes": 6732,
      "videos_recientes": 7,
-     "visitas_7d": 6485,
+     "visitas_7d": 6732,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1051,8 +1048,8 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 790,
-      "me_gusta": 9
+      "visitas": 1037,
+      "me_gusta": 10
      },
      {
       "plataforma": "youtube",
