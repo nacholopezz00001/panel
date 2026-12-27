@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T21:09+00:00",
+ "generado": "2026-12-27T22:08+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 34,
-     "visitas_total": 2442,
-     "visitas_7d": 1753,
+     "publicaciones": 35,
+     "visitas_total": 2449,
+     "visitas_7d": 1760,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-27T20:51:00+00:00"
+     "visionado_medio_s": 4.6,
+     "actualizado": "2026-12-27T22:06:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-27T21:24:22+00:00",
+      "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
+      "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
+      "tipo": "reel",
+      "visitas": 7,
+      "alcance": 2,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 3.2
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-27T16:00:16+00:00",
@@ -459,7 +473,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-27T20:17:00+00:00"
+     "actualizado": "2026-12-27T21:19:00+00:00"
     },
     "publicaciones": [
      {
@@ -899,12 +913,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 280,
-     "visitas_7d": 280,
+     "visitas_total": 282,
+     "visitas_7d": 282,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.6,
-     "actualizado": "2026-12-27T20:52:00+00:00"
+     "visionado_medio_s": 8.7,
+     "actualizado": "2026-12-27T22:06:00+00:00"
     },
     "publicaciones": [
      {
@@ -913,13 +927,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 39,
-      "alcance": 31,
+      "visitas": 41,
+      "alcance": 33,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.9
+      "visionado_medio_s": 10.0
      },
      {
       "plataforma": "instagram",
@@ -1013,9 +1027,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6434,
+     "visitas_recientes": 6485,
      "videos_recientes": 7,
-     "visitas_7d": 6434,
+     "visitas_7d": 6485,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1037,7 +1051,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 742,
+      "visitas": 790,
       "me_gusta": 9
      },
      {
@@ -1067,7 +1081,7 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1491,
+      "visitas": 1494,
       "me_gusta": 14,
       "visionado_medio_s": 22,
       "porcentaje_visto": 63.3,
@@ -1127,7 +1141,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
