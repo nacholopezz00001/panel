@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T18:05+00:00",
+ "generado": "2026-12-27T19:16+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 34,
-     "visitas_total": 2432,
-     "visitas_7d": 1743,
+     "visitas_total": 2439,
+     "visitas_7d": 1750,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-27T17:08:00+00:00"
+     "actualizado": "2026-12-27T18:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
       "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
       "tipo": "reel",
-      "visitas": 39,
-      "alcance": 32,
+      "visitas": 41,
+      "alcance": 37,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.2
+      "visionado_medio_s": 5.0
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 57,
-      "alcance": 48,
+      "visitas": 62,
+      "alcance": 49,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -454,12 +454,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 17,
-     "visitas_total": 4489,
-     "visitas_7d": 1690,
+     "visitas_total": 4610,
+     "visitas_7d": 1811,
      "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.5,
-     "actualizado": "2026-12-27T17:50:00+00:00"
+     "visionado_medio_s": 10.5,
+     "actualizado": "2026-12-27T19:02:00+00:00"
     },
     "publicaciones": [
      {
@@ -468,13 +468,13 @@
       "titulo": "Reto #17 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhdgJfOgllK/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
-      "comentarios": 1,
+      "visitas": 121,
+      "alcance": 98,
+      "me_gusta": 1,
+      "comentarios": 2,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 10.5
      },
      {
       "plataforma": "instagram",
@@ -708,13 +708,13 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5270,
+     "visitas_recientes": 4215,
      "videos_recientes": 15,
-     "visitas_7d": 5270,
+     "visitas_7d": 4215,
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
-      "visitas": 8549,
+      "visitas": 8545,
       "horas": 61.4,
       "duracion_media_s": 38,
       "porcentaje_visto": 28.7,
@@ -726,6 +726,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:22+00:00",
+      "titulo": "Reto #18 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/DvgD_cH7A_Y",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-27T16:00:16+00:00",
@@ -875,18 +884,6 @@
       "visionado_medio_s": 24,
       "porcentaje_visto": 84.3,
       "horas": 3.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-21T12:00:29+00:00",
-      "titulo": "Reto #5 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/RA4uNEhO_Ao",
-      "tipo": "short",
-      "visitas": 1055,
-      "me_gusta": 11,
-      "visionado_medio_s": 21,
-      "porcentaje_visto": 74.3,
-      "horas": 4.0
      }
     ]
    },
@@ -902,12 +899,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 277,
-     "visitas_7d": 277,
+     "visitas_total": 278,
+     "visitas_7d": 278,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.7,
-     "actualizado": "2026-12-27T17:08:00+00:00"
+     "actualizado": "2026-12-27T18:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -916,7 +913,7 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 36,
+      "visitas": 37,
       "alcance": 28,
       "me_gusta": 0,
       "comentarios": 1,
@@ -1016,13 +1013,13 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5683,
-     "videos_recientes": 6,
-     "visitas_7d": 5683,
-     "publicados_7d": 6,
+     "visitas_recientes": 5715,
+     "videos_recientes": 7,
+     "visitas_7d": 5715,
+     "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 4904,
+      "visitas": 4897,
       "horas": 15.5,
       "duracion_media_s": 22,
       "porcentaje_visto": 56.9,
@@ -1034,6 +1031,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:18+00:00",
+      "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
+      "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
+      "tipo": "short",
+      "visitas": 30,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-26T19:00:01+00:00",
@@ -1049,7 +1055,7 @@
       "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
       "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
       "tipo": "short",
-      "visitas": 355,
+      "visitas": 357,
       "me_gusta": 2
      },
      {
