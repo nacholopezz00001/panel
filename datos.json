@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T19:16+00:00",
+ "generado": "2026-12-27T20:06+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
      "publicaciones": 34,
-     "visitas_total": 2439,
-     "visitas_7d": 1750,
+     "visitas_total": 2442,
+     "visitas_7d": 1753,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-27T18:21:00+00:00"
+     "actualizado": "2026-12-27T19:48:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
       "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
       "tipo": "reel",
-      "visitas": 41,
-      "alcance": 37,
+      "visitas": 43,
+      "alcance": 38,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.0
+      "visionado_medio_s": 4.9
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 62,
-      "alcance": 49,
+      "visitas": 63,
+      "alcance": 51,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.8
+      "visionado_medio_s": 5.4
      },
      {
       "plataforma": "instagram",
@@ -96,7 +96,7 @@
       "enlace": "https://www.instagram.com/reel/DhYiuxTuVTm/",
       "tipo": "reel",
       "visitas": 132,
-      "alcance": 112,
+      "alcance": 113,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -714,15 +714,15 @@
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
-      "visitas": 8545,
-      "horas": 61.4,
+      "visitas": 8551,
+      "horas": 61.5,
       "duracion_media_s": 38,
       "porcentaje_visto": 28.7,
       "sus_ganados": 8,
       "sus_perdidos": 1
      },
-     "horas_largos_365": 35.8,
-     "visitas_shorts_90": 7636,
+     "horas_largos_365": 35.9,
+     "visitas_shorts_90": 7637,
      "analytics": true
     },
     "publicaciones": [
@@ -899,12 +899,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 278,
-     "visitas_7d": 278,
+     "visitas_total": 279,
+     "visitas_7d": 279,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.7,
-     "actualizado": "2026-12-27T18:21:00+00:00"
+     "actualizado": "2026-12-27T19:47:00+00:00"
     },
     "publicaciones": [
      {
@@ -913,13 +913,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 37,
-      "alcance": 28,
+      "visitas": 38,
+      "alcance": 30,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.4
+      "visionado_medio_s": 10.0
      },
      {
       "plataforma": "instagram",
@@ -1013,21 +1013,21 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5715,
+     "visitas_recientes": 5765,
      "videos_recientes": 7,
-     "visitas_7d": 5715,
+     "visitas_7d": 5765,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 4897,
-      "horas": 15.5,
+      "visitas": 5530,
+      "horas": 17.1,
       "duracion_media_s": 22,
-      "porcentaje_visto": 56.9,
+      "porcentaje_visto": 57.3,
       "sus_ganados": 6,
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 4904,
+     "visitas_shorts_90": 5537,
      "analytics": true
     },
     "publicaciones": [
@@ -1037,8 +1037,8 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 30,
-      "me_gusta": 0
+      "visitas": 80,
+      "me_gusta": 1
      },
      {
       "plataforma": "youtube",
@@ -1056,7 +1056,10 @@
       "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
       "tipo": "short",
       "visitas": 357,
-      "me_gusta": 2
+      "me_gusta": 2,
+      "visionado_medio_s": 18,
+      "porcentaje_visto": 45.2,
+      "horas": 0.3
      },
      {
       "plataforma": "youtube",
@@ -1066,9 +1069,9 @@
       "tipo": "short",
       "visitas": 1491,
       "me_gusta": 14,
-      "visionado_medio_s": 21,
-      "porcentaje_visto": 62.3,
-      "horas": 3.6
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 63.3,
+      "horas": 4.9
      },
      {
       "plataforma": "youtube",
