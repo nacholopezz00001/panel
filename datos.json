@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T15:08+00:00",
+ "generado": "2026-12-27T16:08+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 0,
-     "publicaciones": 33,
-     "visitas_total": 2390,
-     "visitas_7d": 1701,
-     "publicados_7d": 20,
+     "publicaciones": 34,
+     "visitas_total": 2392,
+     "visitas_7d": 1703,
+     "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-27T14:23:00+00:00"
+     "visionado_medio_s": 4.3,
+     "actualizado": "2026-12-27T16:00:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-27T16:00:16+00:00",
+      "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
+      "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-27T09:29:41+00:00",
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 54,
-      "alcance": 42,
+      "visitas": 56,
+      "alcance": 47,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.8
+      "visionado_medio_s": 4.9
      },
      {
       "plataforma": "instagram",
@@ -440,12 +454,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 16,
-     "visitas_total": 4465,
-     "visitas_7d": 1666,
+     "visitas_total": 4482,
+     "visitas_7d": 1683,
      "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2026-12-27T14:14:00+00:00"
+     "actualizado": "2026-12-27T15:19:00+00:00"
     },
     "publicaciones": [
      {
@@ -454,13 +468,13 @@
       "titulo": "Reto #16 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/Dhc53nPoSah/",
       "tipo": "reel",
-      "visitas": 89,
-      "alcance": 75,
+      "visitas": 106,
+      "alcance": 82,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.2
+      "visionado_medio_s": 7.6
      },
      {
       "plataforma": "instagram",
@@ -680,11 +694,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 5913,
+     "visitas_recientes": 5270,
      "videos_recientes": 15,
-     "visitas_7d": 5913,
+     "visitas_7d": 5270,
      "publicados_7d": 15,
-     "largos": 1,
+     "largos": 2,
      "a28": {
       "visitas": 8549,
       "horas": 61.4,
@@ -698,6 +712,18 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T16:00:16+00:00",
+      "titulo": "Encuentra el Diferente 🥂 Especial Año Nuevo | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
+      "tipo": "vídeo",
+      "visitas": 0,
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-27T12:00:15+00:00",
@@ -847,18 +873,6 @@
       "visionado_medio_s": 21,
       "porcentaje_visto": 74.3,
       "horas": 4.0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-20T19:00:06+00:00",
-      "titulo": "Reto #4 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/rlhyUk5mMn4",
-      "tipo": "short",
-      "visitas": 643,
-      "me_gusta": 4,
-      "visionado_medio_s": 18,
-      "porcentaje_visto": 62.5,
-      "horas": 1.6
      }
     ]
    },
@@ -874,12 +888,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 271,
-     "visitas_7d": 271,
+     "visitas_total": 276,
+     "visitas_7d": 276,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.9,
-     "actualizado": "2026-12-27T14:23:00+00:00"
+     "visionado_medio_s": 8.8,
+     "actualizado": "2026-12-27T15:45:00+00:00"
     },
     "publicaciones": [
      {
@@ -888,13 +902,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 30,
-      "alcance": 24,
+      "visitas": 35,
+      "alcance": 27,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 11.7
+      "visionado_medio_s": 10.7
      },
      {
       "plataforma": "instagram",
@@ -1090,7 +1104,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.9 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.3 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
