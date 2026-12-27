@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T08:23+00:00",
+ "generado": "2026-12-27T09:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -12,11 +12,11 @@
      "seguidores": 0,
      "publicaciones": 32,
      "visitas_total": 2335,
-     "visitas_7d": 1881,
-     "publicados_7d": 21,
+     "visitas_7d": 1762,
+     "publicados_7d": 20,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.9,
-     "actualizado": "2026-12-27T07:09:00+00:00"
+     "actualizado": "2026-12-27T08:55:00+00:00"
     },
     "publicaciones": [
      {
@@ -431,7 +431,7 @@
      "publicados_7d": 12,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.6,
-     "actualizado": "2026-12-27T07:06:00+00:00"
+     "actualizado": "2026-12-27T08:53:00+00:00"
     },
     "publicaciones": [
      {
@@ -854,7 +854,7 @@
      "publicados_7d": 6,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.2,
-     "actualizado": "2026-12-27T07:09:00+00:00"
+     "actualizado": "2026-12-27T08:55:00+00:00"
     },
     "publicaciones": [
      {
@@ -949,9 +949,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 3,
-     "visitas_recientes": 5658,
+     "visitas_recientes": 5672,
      "videos_recientes": 6,
-     "visitas_7d": 5658,
+     "visitas_7d": 5672,
      "publicados_7d": 6,
      "largos": 0,
      "a28": {
@@ -973,7 +973,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 117,
+      "visitas": 126,
       "me_gusta": 2
      },
      {
@@ -991,7 +991,7 @@
       "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
       "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
       "tipo": "short",
-      "visitas": 1482,
+      "visitas": 1486,
       "me_gusta": 14,
       "visionado_medio_s": 21,
       "porcentaje_visto": 62.3,
@@ -1003,7 +1003,7 @@
       "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
       "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
       "tipo": "short",
-      "visitas": 1240,
+      "visitas": 1241,
       "me_gusta": 6,
       "visionado_medio_s": 25,
       "porcentaje_visto": 61.7,
