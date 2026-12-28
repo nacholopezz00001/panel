@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T00:07+00:00",
+ "generado": "2026-12-28T01:49+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 35,
-     "visitas_total": 2468,
-     "visitas_7d": 1779,
+     "visitas_total": 2482,
+     "visitas_7d": 1793,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-27T23:19:00+00:00"
+     "visionado_medio_s": 4.7,
+     "actualizado": "2026-12-28T01:48:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
       "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
       "tipo": "reel",
-      "visitas": 24,
-      "alcance": 17,
+      "visitas": 34,
+      "alcance": 30,
       "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 6.9
+      "visionado_medio_s": 4.2
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
       "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
       "tipo": "reel",
-      "visitas": 45,
-      "alcance": 39,
+      "visitas": 46,
+      "alcance": 41,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 4.9
+      "visionado_medio_s": 4.8
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 63,
-      "alcance": 51,
+      "visitas": 66,
+      "alcance": 53,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.4
+      "visionado_medio_s": 5.2
      },
      {
       "plataforma": "instagram",
@@ -473,7 +473,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-27T23:42:00+00:00"
+     "actualizado": "2026-12-28T01:47:00+00:00"
     },
     "publicaciones": [
      {
@@ -913,12 +913,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 283,
-     "visitas_7d": 283,
+     "visitas_total": 284,
+     "visitas_7d": 284,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 8.7,
-     "actualizado": "2026-12-27T23:18:00+00:00"
+     "visionado_medio_s": 8.6,
+     "actualizado": "2026-12-28T01:47:00+00:00"
     },
     "publicaciones": [
      {
@@ -927,13 +927,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 42,
-      "alcance": 33,
+      "visitas": 43,
+      "alcance": 36,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.0
+      "visionado_medio_s": 9.6
      },
      {
       "plataforma": "instagram",
@@ -1026,10 +1026,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 3,
-     "visitas_recientes": 6802,
+     "suscriptores": 4,
+     "visitas_recientes": 6814,
      "videos_recientes": 7,
-     "visitas_7d": 6802,
+     "visitas_7d": 6814,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1051,7 +1051,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1063,
+      "visitas": 1060,
       "me_gusta": 10
      },
      {
@@ -1060,8 +1060,8 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 181,
-      "me_gusta": 2
+      "visitas": 196,
+      "me_gusta": 3
      },
      {
       "plataforma": "youtube",
@@ -1137,5 +1137,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.7 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
