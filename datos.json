@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T09:37+00:00",
+ "generado": "2026-12-28T11:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 36,
-     "visitas_total": 2528,
-     "visitas_7d": 1774,
+     "visitas_total": 2613,
+     "visitas_7d": 1859,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-28T08:34:00+00:00"
+     "visionado_medio_s": 5.3,
+     "actualizado": "2026-12-28T11:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Deja de intentar parecer perfecto. A la gente le gusta más a",
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
+      "visitas": 83,
+      "alcance": 74,
+      "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 4.8
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
       "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
       "tipo": "reel",
-      "visitas": 55,
-      "alcance": 49,
+      "visitas": 57,
+      "alcance": 51,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 5.1
+      "visionado_medio_s": 5.0
      },
      {
       "plataforma": "instagram",
@@ -68,7 +68,7 @@
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
       "visitas": 74,
-      "alcance": 61,
+      "alcance": 62,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -487,7 +487,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-28T08:53:00+00:00"
+     "actualizado": "2026-12-28T10:39:00+00:00"
     },
     "publicaciones": [
      {
@@ -927,12 +927,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 7,
-     "visitas_total": 287,
-     "visitas_7d": 287,
+     "visitas_total": 288,
+     "visitas_7d": 288,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.6,
-     "actualizado": "2026-12-28T09:21:00+00:00"
+     "actualizado": "2026-12-28T10:28:00+00:00"
     },
     "publicaciones": [
      {
@@ -941,13 +941,13 @@
       "titulo": "Phineas Gage, capataz de obras del ferrocarril, 13 de septie",
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
-      "visitas": 46,
-      "alcance": 39,
+      "visitas": 47,
+      "alcance": 40,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.4
+      "visionado_medio_s": 9.3
      },
      {
       "plataforma": "instagram",
@@ -1041,9 +1041,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6878,
+     "visitas_recientes": 6884,
      "videos_recientes": 7,
-     "visitas_7d": 6878,
+     "visitas_7d": 6884,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1074,7 +1074,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 233,
+      "visitas": 239,
       "me_gusta": 3
      },
      {
@@ -1151,11 +1151,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
