@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T15:22+00:00",
+ "generado": "2026-12-28T16:26+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 37,
-     "visitas_total": 2619,
-     "visitas_7d": 1745,
+     "visitas_total": 2637,
+     "visitas_7d": 1763,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-28T14:03:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-28T15:36:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Suscripciones que no usas, ajustes que nunca cambiaste… Lo q",
       "enlace": "https://www.instagram.com/reel/Dhfq6LgNphL/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 14,
+      "alcance": 12,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 2.2
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Deja de intentar parecer perfecto. A la gente le gusta más a",
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
-      "visitas": 87,
-      "alcance": 78,
+      "visitas": 90,
+      "alcance": 79,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.9
+      "visionado_medio_s": 5.1
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
       "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
       "tipo": "reel",
-      "visitas": 65,
-      "alcance": 50,
+      "visitas": 66,
+      "alcance": 52,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 10.3
+      "visionado_medio_s": 10.2
      },
      {
       "plataforma": "instagram",
@@ -501,7 +501,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.8,
-     "actualizado": "2026-12-28T14:40:00+00:00"
+     "actualizado": "2026-12-28T16:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -807,7 +807,10 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -949,12 +952,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 8,
-     "visitas_total": 289,
-     "visitas_7d": 281,
+     "visitas_total": 290,
+     "visitas_7d": 282,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 7.5,
-     "actualizado": "2026-12-28T14:42:00+00:00"
+     "actualizado": "2026-12-28T16:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -963,8 +966,8 @@
       "titulo": "Anatoli Bugorski, físico del Instituto de Física de Altas En",
       "enlace": "https://www.instagram.com/reel/DhfZ977hd8U/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 1,
+      "alcance": 1,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
@@ -1077,9 +1080,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6886,
+     "visitas_recientes": 6885,
      "videos_recientes": 7,
-     "visitas_7d": 6886,
+     "visitas_7d": 6885,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1110,7 +1113,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 241,
+      "visitas": 240,
       "me_gusta": 3
      },
      {
