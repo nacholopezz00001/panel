@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T06:29+00:00",
+ "generado": "2026-12-28T07:59+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 35,
-     "visitas_total": 2516,
-     "visitas_7d": 1827,
+     "visitas_total": 2526,
+     "visitas_7d": 1837,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.5,
-     "actualizado": "2026-12-28T05:47:00+00:00"
+     "visionado_medio_s": 5.4,
+     "actualizado": "2026-12-28T06:50:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
       "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
       "tipo": "reel",
-      "visitas": 57,
-      "alcance": 44,
+      "visitas": 62,
+      "alcance": 47,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 11.6
+      "visionado_medio_s": 10.7
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "Te lo contaron como prueba de que el autocontrol lo es todo.",
       "enlace": "https://www.instagram.com/reel/DhdTlQ7g7Ym/",
       "tipo": "reel",
-      "visitas": 51,
-      "alcance": 45,
+      "visitas": 55,
+      "alcance": 48,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -53,8 +53,8 @@
       "titulo": "Por eso «solo quedan 2 unidades» funciona tan bien contigo 🛒",
       "enlace": "https://www.instagram.com/reel/Dhcm4pDB4O-/",
       "tipo": "reel",
-      "visitas": 72,
-      "alcance": 59,
+      "visitas": 73,
+      "alcance": 60,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -473,7 +473,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-28T05:39:00+00:00"
+     "actualizado": "2026-12-28T07:58:00+00:00"
     },
     "publicaciones": [
      {
@@ -758,7 +758,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 8.6,
-     "actualizado": "2026-12-28T05:47:00+00:00"
+     "actualizado": "2026-12-28T06:50:00+00:00"
     },
     "publicaciones": [
      {
@@ -768,12 +768,12 @@
       "enlace": "https://www.instagram.com/reel/Dhc2DKhvjdF/",
       "tipo": "reel",
       "visitas": 45,
-      "alcance": 37,
+      "alcance": 38,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.6
+      "visionado_medio_s": 9.4
      },
      {
       "plataforma": "instagram",
@@ -867,10 +867,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
+     "visitas_recientes": 6878,
+     "videos_recientes": 7,
+     "visitas_7d": 6878,
+     "publicados_7d": 7,
      "largos": 0,
      "a28": {
       "visitas": 5530,
@@ -884,7 +884,86 @@
      "visitas_shorts_90": 5530,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:18+00:00",
+      "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
+      "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
+      "tipo": "short",
+      "visitas": 1083,
+      "me_gusta": 10
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:01+00:00",
+      "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
+      "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
+      "tipo": "short",
+      "visitas": 233,
+      "me_gusta": 3
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T19:00:27+00:00",
+      "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
+      "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
+      "tipo": "short",
+      "visitas": 357,
+      "me_gusta": 2,
+      "visionado_medio_s": 18,
+      "porcentaje_visto": 45.2,
+      "horas": 0.3
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
+      "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
+      "tipo": "short",
+      "visitas": 1500,
+      "me_gusta": 14,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 63.3,
+      "horas": 4.9
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T19:00:37+00:00",
+      "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
+      "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
+      "tipo": "short",
+      "visitas": 1241,
+      "me_gusta": 6,
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 61.7,
+      "horas": 4.5
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:23+00:00",
+      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
+      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
+      "tipo": "short",
+      "visitas": 1331,
+      "me_gusta": 11,
+      "visionado_medio_s": 19,
+      "porcentaje_visto": 46.7,
+      "horas": 4.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:16+00:00",
+      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
+      "tipo": "short",
+      "visitas": 1133,
+      "me_gusta": 9,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 61.6,
+      "horas": 3.4
+     }
+    ]
    },
    "tiktok": {
     "resumen": {
@@ -902,11 +981,6 @@
   {
    "nivel": "serio",
    "cuenta": "Reto en 5",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Parece Mentira",
    "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
   }
  ]
