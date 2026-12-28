@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T22:16+00:00",
+ "generado": "2026-12-28T23:20+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 38,
-     "visitas_total": 2659,
-     "visitas_7d": 1678,
+     "visitas_total": 2669,
+     "visitas_7d": 1688,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-28T21:14:00+00:00"
+     "visionado_medio_s": 5.4,
+     "actualizado": "2026-12-28T22:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Lo has visto en libros, documentales y películas. Pero la hi",
       "enlace": "https://www.instagram.com/reel/DhgUyvDpQ3U/",
       "tipo": "reel",
-      "visitas": 14,
-      "alcance": 6,
+      "visitas": 23,
+      "alcance": 20,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.2
+      "visionado_medio_s": 4.6
      },
      {
       "plataforma": "instagram",
@@ -53,8 +53,8 @@
       "titulo": "Deja de intentar parecer perfecto. A la gente le gusta más a",
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
-      "visitas": 94,
-      "alcance": 83,
+      "visitas": 95,
+      "alcance": 84,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
@@ -515,7 +515,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-28T21:13:00+00:00"
+     "actualizado": "2026-12-28T22:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -735,7 +735,7 @@
       "enlace": "https://www.instagram.com/reel/DhNf2cZwLgt/",
       "tipo": "reel",
       "visitas": 124,
-      "alcance": 111,
+      "alcance": 112,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
@@ -982,7 +982,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 13.6,
-     "actualizado": "2026-12-28T21:51:00+00:00"
+     "actualizado": "2026-12-28T23:18:00+00:00"
     },
     "publicaciones": [
      {
@@ -1105,9 +1105,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6941,
+     "visitas_recientes": 6949,
      "videos_recientes": 8,
-     "visitas_7d": 5808,
+     "visitas_7d": 5816,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1129,8 +1129,8 @@
       "titulo": "Metió la cabeza en un acelerador de partículas ⚛️ #shorts",
       "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
       "tipo": "short",
-      "visitas": 42,
-      "me_gusta": 1
+      "visitas": 50,
+      "me_gusta": 2
      },
      {
       "plataforma": "youtube",
