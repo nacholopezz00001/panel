@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T18:18+00:00",
+ "generado": "2026-12-28T19:27+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 37,
-     "visitas_total": 2640,
-     "visitas_7d": 1766,
+     "visitas_total": 2643,
+     "visitas_7d": 1769,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-28T17:22:00+00:00"
+     "actualizado": "2026-12-28T19:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -26,12 +26,12 @@
       "enlace": "https://www.instagram.com/reel/Dhfq6LgNphL/",
       "tipo": "reel",
       "visitas": 16,
-      "alcance": 13,
+      "alcance": 14,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.4
+      "visionado_medio_s": 2.6
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "Deja de intentar parecer perfecto. A la gente le gusta más a",
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
-      "visitas": 90,
-      "alcance": 80,
+      "visitas": 92,
+      "alcance": 81,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
@@ -53,13 +53,13 @@
       "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
       "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
       "tipo": "reel",
-      "visitas": 66,
-      "alcance": 52,
+      "visitas": 67,
+      "alcance": 53,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 10.2
+      "visionado_medio_s": 10.1
      },
      {
       "plataforma": "instagram",
@@ -171,7 +171,7 @@
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 3.6
+      "visionado_medio_s": 3.5
      },
      {
       "plataforma": "instagram",
@@ -495,15 +495,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 18,
+     "publicaciones": 19,
      "visitas_total": 4731,
      "visitas_7d": 1680,
-     "publicados_7d": 13,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.8,
-     "actualizado": "2026-12-28T17:21:00+00:00"
+     "visionado_medio_s": 8.8,
+     "actualizado": "2026-12-28T18:22:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-28T18:22:13+00:00",
+      "titulo": "Reto #19 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhgIoBThKQQ/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-28T11:26:59+00:00",
@@ -511,12 +525,12 @@
       "enlace": "https://www.instagram.com/reel/DhfZHCfOyRc/",
       "tipo": "reel",
       "visitas": 119,
-      "alcance": 103,
+      "alcance": 104,
       "me_gusta": 4,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.2
+      "visionado_medio_s": 7.1
      },
      {
       "plataforma": "instagram",
@@ -764,13 +778,13 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 3202,
+     "visitas_recientes": 2471,
      "videos_recientes": 15,
-     "visitas_7d": 3202,
+     "visitas_7d": 2471,
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
-      "visitas": 8551,
+      "visitas": 8545,
       "horas": 61.5,
       "duracion_media_s": 38,
       "porcentaje_visto": 28.7,
@@ -782,6 +796,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:00+00:00",
+      "titulo": "Reto #20 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/g7xtP81E5E0",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-28T12:00:02+00:00",
@@ -925,18 +948,6 @@
       "visionado_medio_s": 25,
       "porcentaje_visto": 87.0,
       "horas": 2.9
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T12:00:11+00:00",
-      "titulo": "Reto #7 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/jXcdyHI9ZEE",
-      "tipo": "short",
-      "visitas": 731,
-      "me_gusta": 6,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 70.7,
-      "horas": 2.4
      }
     ]
    },
@@ -957,7 +968,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 12.5,
-     "actualizado": "2026-12-28T17:22:00+00:00"
+     "actualizado": "2026-12-28T19:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -1080,13 +1091,13 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6889,
-     "videos_recientes": 7,
-     "visitas_7d": 6889,
+     "visitas_recientes": 6897,
+     "videos_recientes": 8,
+     "visitas_7d": 5764,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 5530,
+      "visitas": 5518,
       "horas": 17.1,
       "duracion_media_s": 22,
       "porcentaje_visto": 57.3,
@@ -1098,6 +1109,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:38+00:00",
+      "titulo": "Metió la cabeza en un acelerador de partículas ⚛️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
+      "tipo": "short",
+      "visitas": 3,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-27T19:00:18+00:00",
@@ -1113,8 +1133,8 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 246,
-      "me_gusta": 3
+      "visitas": 251,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
