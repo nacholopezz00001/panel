@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T16:26+00:00",
+ "generado": "2026-12-28T17:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 37,
-     "visitas_total": 2637,
-     "visitas_7d": 1763,
+     "visitas_total": 2640,
+     "visitas_7d": 1766,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-28T15:36:00+00:00"
+     "actualizado": "2026-12-28T17:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Suscripciones que no usas, ajustes que nunca cambiaste… Lo q",
       "enlace": "https://www.instagram.com/reel/Dhfq6LgNphL/",
       "tipo": "reel",
-      "visitas": 14,
-      "alcance": 12,
+      "visitas": 16,
+      "alcance": 13,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.2
+      "visionado_medio_s": 2.4
      },
      {
       "plataforma": "instagram",
@@ -40,12 +40,12 @@
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
       "visitas": 90,
-      "alcance": 79,
+      "alcance": 80,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.1
+      "visionado_medio_s": 5.0
      },
      {
       "plataforma": "instagram",
@@ -165,7 +165,7 @@
       "titulo": "«Esto me lo hago en una tarde.» Spoiler: no 😅",
       "enlace": "https://www.instagram.com/reel/DhXWR85hR18/",
       "tipo": "reel",
-      "visitas": 70,
+      "visitas": 71,
       "alcance": 61,
       "me_gusta": 0,
       "comentarios": 0,
@@ -496,12 +496,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 18,
-     "visitas_total": 4730,
-     "visitas_7d": 1807,
+     "visitas_total": 4731,
+     "visitas_7d": 1808,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.8,
-     "actualizado": "2026-12-28T16:23:00+00:00"
+     "actualizado": "2026-12-28T17:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -510,7 +510,7 @@
       "titulo": "Reto #18 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhfZHCfOyRc/",
       "tipo": "reel",
-      "visitas": 118,
+      "visitas": 119,
       "alcance": 103,
       "me_gusta": 4,
       "comentarios": 1,
@@ -956,8 +956,8 @@
      "visitas_7d": 282,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 7.5,
-     "actualizado": "2026-12-28T16:25:00+00:00"
+     "visionado_medio_s": 12.5,
+     "actualizado": "2026-12-28T17:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -967,12 +967,12 @@
       "enlace": "https://www.instagram.com/reel/DhfZ977hd8U/",
       "tipo": "reel",
       "visitas": 1,
-      "alcance": 1,
+      "alcance": 2,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 40.2
      },
      {
       "plataforma": "instagram",
@@ -1080,9 +1080,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6885,
+     "visitas_recientes": 6889,
      "videos_recientes": 7,
-     "visitas_7d": 6885,
+     "visitas_7d": 6889,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1104,7 +1104,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1083,
+      "visitas": 1081,
       "me_gusta": 10
      },
      {
@@ -1113,7 +1113,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 240,
+      "visitas": 246,
       "me_gusta": 3
      },
      {
