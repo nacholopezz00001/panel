@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T13:43+00:00",
+ "generado": "2026-12-28T15:22+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
-     "publicaciones": 36,
-     "visitas_total": 2616,
-     "visitas_7d": 1862,
+     "publicaciones": 37,
+     "visitas_total": 2619,
+     "visitas_7d": 1745,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-28T12:24:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-28T14:03:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-28T14:02:48+00:00",
+      "titulo": "Suscripciones que no usas, ajustes que nunca cambiaste… Lo q",
+      "enlace": "https://www.instagram.com/reel/Dhfq6LgNphL/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-28T08:34:31+00:00",
       "titulo": "Deja de intentar parecer perfecto. A la gente le gusta más a",
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
-      "visitas": 86,
-      "alcance": 76,
+      "visitas": 87,
+      "alcance": 78,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.0
+      "visionado_medio_s": 4.9
      },
      {
       "plataforma": "instagram",
@@ -39,13 +53,13 @@
       "titulo": "Tu cuerpo y tu mente están más conectados de lo que parece 🚶",
       "enlace": "https://www.instagram.com/reel/Dhd4rYgCbqO/",
       "tipo": "reel",
-      "visitas": 63,
-      "alcance": 49,
+      "visitas": 65,
+      "alcance": 50,
       "me_gusta": 3,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 10.4
+      "visionado_medio_s": 10.3
      },
      {
       "plataforma": "instagram",
@@ -482,12 +496,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 18,
-     "visitas_total": 4729,
-     "visitas_7d": 1806,
+     "visitas_total": 4730,
+     "visitas_7d": 1807,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 9.8,
-     "actualizado": "2026-12-28T13:42:00+00:00"
+     "actualizado": "2026-12-28T14:40:00+00:00"
     },
     "publicaciones": [
      {
@@ -496,8 +510,8 @@
       "titulo": "Reto #18 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhfZHCfOyRc/",
       "tipo": "reel",
-      "visitas": 117,
-      "alcance": 102,
+      "visitas": 118,
+      "alcance": 103,
       "me_gusta": 4,
       "comentarios": 1,
       "compartidos": 0,
@@ -793,10 +807,7 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -943,7 +954,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 7.5,
-     "actualizado": "2026-12-28T13:42:00+00:00"
+     "actualizado": "2026-12-28T14:42:00+00:00"
     },
     "publicaciones": [
      {
@@ -1066,9 +1077,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6884,
+     "visitas_recientes": 6886,
      "videos_recientes": 7,
-     "visitas_7d": 6884,
+     "visitas_7d": 6886,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1099,7 +1110,7 @@
       "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
       "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
       "tipo": "short",
-      "visitas": 239,
+      "visitas": 241,
       "me_gusta": 3
      },
      {
