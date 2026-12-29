@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T15:27+00:00",
+ "generado": "2026-12-29T16:25+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,22 +10,36 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
-     "publicaciones": 39,
-     "visitas_total": 2713,
-     "visitas_7d": 1489,
-     "publicados_7d": 20,
+     "publicaciones": 40,
+     "visitas_total": 2717,
+     "visitas_7d": 1493,
+     "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-29T14:23:00+00:00"
+     "visionado_medio_s": 4.6,
+     "actualizado": "2026-12-29T15:27:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-29T15:27:18+00:00",
+      "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
+      "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-29T09:41:04+00:00",
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 11,
+      "visitas": 13,
       "alcance": 9,
       "me_gusta": 0,
       "comentarios": 0,
@@ -39,13 +53,13 @@
       "titulo": "Lo has visto en libros, documentales y películas. Pero la hi",
       "enlace": "https://www.instagram.com/reel/DhgUyvDpQ3U/",
       "tipo": "reel",
-      "visitas": 52,
-      "alcance": 49,
+      "visitas": 54,
+      "alcance": 50,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.7
+      "visionado_medio_s": 4.6
      },
      {
       "plataforma": "instagram",
@@ -1002,12 +1016,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 9,
-     "visitas_total": 412,
-     "visitas_7d": 282,
+     "visitas_total": 413,
+     "visitas_7d": 283,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T15:25:00+00:00"
+     "actualizado": "2026-12-29T16:24:00+00:00"
     },
     "publicaciones": [
      {
@@ -1016,13 +1030,13 @@
       "titulo": "Mauro Prosperi, policía y pentatleta italiano, Marathon des ",
       "enlace": "https://www.instagram.com/reel/Dhh9uX8BYG1/",
       "tipo": "reel",
-      "visitas": 119,
-      "alcance": 103,
+      "visitas": 120,
+      "alcance": 105,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.9
+      "visionado_medio_s": 9.8
      },
      {
       "plataforma": "instagram",
@@ -1144,9 +1158,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 7192,
+     "visitas_recientes": 7191,
      "videos_recientes": 8,
-     "visitas_7d": 6059,
+     "visitas_7d": 6058,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1177,7 +1191,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1311,
+      "visitas": 1310,
       "me_gusta": 13
      },
      {
@@ -1266,5 +1280,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
