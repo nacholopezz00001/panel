@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:17+00:00",
+ "generado": "2026-12-29T19:29+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 40,
-     "visitas_total": 2721,
-     "visitas_7d": 1497,
+     "visitas_total": 2724,
+     "visitas_7d": 1500,
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-29T17:23:00+00:00"
+     "actualizado": "2026-12-29T19:07:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 2,
-      "alcance": 2,
+      "visitas": 4,
+      "alcance": 4,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.6
+      "visionado_medio_s": 1.4
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 14,
-      "alcance": 11,
+      "visitas": 15,
+      "alcance": 12,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.1
+      "visionado_medio_s": 6.6
      },
      {
       "plataforma": "instagram",
@@ -538,12 +538,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 21,
-     "visitas_total": 4993,
-     "visitas_7d": 1680,
+     "visitas_total": 5115,
+     "visitas_7d": 1802,
      "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.0,
-     "actualizado": "2026-12-29T17:34:00+00:00"
+     "visionado_medio_s": 10.1,
+     "actualizado": "2026-12-29T19:05:00+00:00"
     },
     "publicaciones": [
      {
@@ -552,13 +552,13 @@
       "titulo": "Reto #21 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/Dhin-wLqwyh/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 119,
+      "alcance": 101,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 10.2
      },
      {
       "plataforma": "instagram",
@@ -566,13 +566,13 @@
       "titulo": "Reto #20 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/Dhh9kbdzzOv/",
       "tipo": "reel",
-      "visitas": 124,
-      "alcance": 106,
+      "visitas": 127,
+      "alcance": 107,
       "me_gusta": 5,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 11.9
+      "visionado_medio_s": 11.8
      },
      {
       "plataforma": "instagram",
@@ -848,9 +848,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 1838,
+     "visitas_recientes": 1227,
      "videos_recientes": 15,
-     "visitas_7d": 1838,
+     "visitas_7d": 1227,
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
@@ -866,6 +866,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T19:00:00+00:00",
+      "titulo": "Reto #22 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/NeQ-f4sQqkI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-29T12:00:33+00:00",
@@ -1003,18 +1012,6 @@
       "visionado_medio_s": 281,
       "porcentaje_visto": 41.0,
       "horas": 0.2
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T12:00:32+00:00",
-      "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
-      "tipo": "short",
-      "visitas": 611,
-      "me_gusta": 6,
-      "visionado_medio_s": 18,
-      "porcentaje_visto": 64.2,
-      "horas": 1.8
      }
     ]
    },
@@ -1030,12 +1027,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 9,
-     "visitas_total": 413,
-     "visitas_7d": 283,
+     "visitas_total": 414,
+     "visitas_7d": 284,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T17:23:00+00:00"
+     "actualizado": "2026-12-29T19:07:00+00:00"
     },
     "publicaciones": [
      {
@@ -1044,7 +1041,7 @@
       "titulo": "Mauro Prosperi, policía y pentatleta italiano, Marathon des ",
       "enlace": "https://www.instagram.com/reel/Dhh9uX8BYG1/",
       "tipo": "reel",
-      "visitas": 120,
+      "visitas": 121,
       "alcance": 105,
       "me_gusta": 0,
       "comentarios": 1,
@@ -1171,10 +1168,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 4,
-     "visitas_recientes": 7191,
-     "videos_recientes": 8,
-     "visitas_7d": 6058,
+     "suscriptores": 5,
+     "visitas_recientes": 7217,
+     "videos_recientes": 9,
+     "visitas_7d": 4753,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1190,6 +1187,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T19:00:34+00:00",
+      "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
+      "tipo": "short",
+      "visitas": 26,
+      "me_gusta": 1
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-28T19:00:38+00:00",
