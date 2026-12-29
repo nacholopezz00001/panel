@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T17:24+00:00",
+ "generado": "2026-12-29T18:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -537,15 +537,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 20,
+     "publicaciones": 21,
      "visitas_total": 4993,
      "visitas_7d": 1680,
-     "publicados_7d": 13,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.2,
-     "actualizado": "2026-12-29T16:27:00+00:00"
+     "visionado_medio_s": 9.0,
+     "actualizado": "2026-12-29T17:34:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-29T17:34:41+00:00",
+      "titulo": "Reto #21 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/Dhin-wLqwyh/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-29T11:24:06+00:00",
@@ -1164,8 +1178,8 @@
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 5681,
-      "horas": 17.6,
+      "visitas": 5676,
+      "horas": 17.5,
       "duracion_media_s": 22,
       "porcentaje_visto": 57.2,
       "sus_ganados": 6,
