@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T22:13+00:00",
+ "generado": "2026-12-29T23:07+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 41,
-     "visitas_total": 2738,
-     "visitas_7d": 1396,
+     "visitas_total": 2849,
+     "visitas_7d": 1507,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-29T21:38:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-29T23:07:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Esa estantería algo torcida es tu favorita, ¿verdad? Hay una",
       "enlace": "https://www.instagram.com/reel/DhjDx_hJ_Kx/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 109,
+      "alcance": 97,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 4.6
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 10,
-      "alcance": 8,
+      "visitas": 12,
+      "alcance": 11,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.6
+      "visionado_medio_s": 2.8
      },
      {
       "plataforma": "instagram",
@@ -54,12 +54,12 @@
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
       "visitas": 23,
-      "alcance": 17,
+      "alcance": 18,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.2
+      "visionado_medio_s": 8.1
      },
      {
       "plataforma": "instagram",
@@ -557,7 +557,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-29T21:54:00+00:00"
+     "actualizado": "2026-12-29T23:05:00+00:00"
     },
     "publicaciones": [
      {
@@ -1049,7 +1049,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T21:56:00+00:00"
+     "actualizado": "2026-12-29T23:06:00+00:00"
     },
     "publicaciones": [
      {
@@ -1186,9 +1186,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 5,
-     "visitas_recientes": 7468,
+     "visitas_recientes": 7590,
      "videos_recientes": 9,
-     "visitas_7d": 5004,
+     "visitas_7d": 5126,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1210,7 +1210,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 277,
+      "visitas": 399,
       "me_gusta": 3
      },
      {
@@ -1320,11 +1320,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
