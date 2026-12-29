@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T02:50+00:00",
+ "generado": "2026-12-29T05:33+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 38,
-     "visitas_total": 2674,
-     "visitas_7d": 1693,
+     "visitas_total": 2694,
+     "visitas_7d": 1713,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-28T23:55:00+00:00"
+     "visionado_medio_s": 5.4,
+     "actualizado": "2026-12-29T05:08:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Lo has visto en libros, documentales y películas. Pero la hi",
       "enlace": "https://www.instagram.com/reel/DhgUyvDpQ3U/",
       "tipo": "reel",
-      "visitas": 27,
-      "alcance": 24,
+      "visitas": 45,
+      "alcance": 42,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.2
+      "visionado_medio_s": 4.7
      },
      {
       "plataforma": "instagram",
@@ -39,8 +39,8 @@
       "titulo": "Suscripciones que no usas, ajustes que nunca cambiaste… Lo q",
       "enlace": "https://www.instagram.com/reel/Dhfq6LgNphL/",
       "tipo": "reel",
-      "visitas": 16,
-      "alcance": 14,
+      "visitas": 18,
+      "alcance": 16,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -510,12 +510,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 19,
-     "visitas_total": 4866,
-     "visitas_7d": 1814,
+     "visitas_total": 4868,
+     "visitas_7d": 1816,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-28T23:54:00+00:00"
+     "actualizado": "2026-12-29T05:07:00+00:00"
     },
     "publicaciones": [
      {
@@ -524,13 +524,13 @@
       "titulo": "Reto #19 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhgIoBThKQQ/",
       "tipo": "reel",
-      "visitas": 130,
-      "alcance": 109,
+      "visitas": 131,
+      "alcance": 110,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 12.1
+      "visionado_medio_s": 12.0
      },
      {
       "plataforma": "instagram",
@@ -566,8 +566,8 @@
       "titulo": "Reto #16 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/Dhc53nPoSah/",
       "tipo": "reel",
-      "visitas": 114,
-      "alcance": 100,
+      "visitas": 115,
+      "alcance": 101,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
@@ -806,7 +806,7 @@
       "sus_perdidos": 1
      },
      "horas_largos_365": 36.7,
-     "visitas_shorts_90": 7633,
+     "visitas_shorts_90": 7627,
      "analytics": true
     },
     "publicaciones": [
@@ -844,7 +844,10 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -909,7 +912,7 @@
       "visitas": 577,
       "me_gusta": 0,
       "visionado_medio_s": 20,
-      "porcentaje_visto": 69.7,
+      "porcentaje_visto": 69.6,
       "horas": 1.7
      },
      {
@@ -979,7 +982,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.6,
-     "actualizado": "2026-12-29T00:46:00+00:00"
+     "actualizado": "2026-12-29T05:07:00+00:00"
     },
     "publicaciones": [
      {
@@ -1102,9 +1105,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 7113,
+     "visitas_recientes": 7185,
      "videos_recientes": 8,
-     "visitas_7d": 5980,
+     "visitas_7d": 6052,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1116,7 +1119,7 @@
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 5693,
+     "visitas_shorts_90": 5681,
      "analytics": true
     },
     "publicaciones": [
@@ -1135,7 +1138,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1232,
+      "visitas": 1304,
       "me_gusta": 13
      },
      {
@@ -1171,7 +1174,7 @@
       "visitas": 1500,
       "me_gusta": 14,
       "visionado_medio_s": 22,
-      "porcentaje_visto": 63.3,
+      "porcentaje_visto": 63.2,
       "horas": 4.9
      },
      {
@@ -1183,7 +1186,7 @@
       "visitas": 1241,
       "me_gusta": 6,
       "visionado_medio_s": 25,
-      "porcentaje_visto": 61.7,
+      "porcentaje_visto": 61.6,
       "horas": 4.5
      },
      {
