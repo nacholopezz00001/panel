@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:20+00:00",
+ "generado": "2026-12-29T21:18+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 40,
-     "visitas_total": 2724,
-     "visitas_7d": 1382,
+     "visitas_total": 2734,
+     "visitas_7d": 1392,
      "publicados_7d": 20,
      "compartidos_7d": 1,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-29T19:07:00+00:00"
+     "visionado_medio_s": 5.1,
+     "actualizado": "2026-12-29T20:37:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 4,
-      "alcance": 4,
+      "visitas": 9,
+      "alcance": 8,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 1.4
+      "visionado_medio_s": 2.6
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 15,
-      "alcance": 12,
+      "visitas": 20,
+      "alcance": 15,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 6.6
+      "visionado_medio_s": 9.0
      },
      {
       "plataforma": "instagram",
@@ -538,12 +538,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 21,
-     "visitas_total": 5115,
-     "visitas_7d": 1802,
+     "visitas_total": 5116,
+     "visitas_7d": 1803,
      "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.1,
-     "actualizado": "2026-12-29T19:05:00+00:00"
+     "visionado_medio_s": 10.0,
+     "actualizado": "2026-12-29T20:33:00+00:00"
     },
     "publicaciones": [
      {
@@ -553,12 +553,12 @@
       "enlace": "https://www.instagram.com/reel/Dhin-wLqwyh/",
       "tipo": "reel",
       "visitas": 119,
-      "alcance": 101,
+      "alcance": 102,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 10.2
+      "visionado_medio_s": 10.1
      },
      {
       "plataforma": "instagram",
@@ -594,8 +594,8 @@
       "titulo": "Reto #18 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhfZHCfOyRc/",
       "tipo": "reel",
-      "visitas": 120,
-      "alcance": 105,
+      "visitas": 121,
+      "alcance": 106,
       "me_gusta": 4,
       "comentarios": 1,
       "compartidos": 0,
@@ -1035,7 +1035,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T19:07:00+00:00"
+     "actualizado": "2026-12-29T20:37:00+00:00"
     },
     "publicaciones": [
      {
@@ -1045,12 +1045,12 @@
       "enlace": "https://www.instagram.com/reel/Dhh9uX8BYG1/",
       "tipo": "reel",
       "visitas": 121,
-      "alcance": 105,
+      "alcance": 106,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 9.8
+      "visionado_medio_s": 10.1
      },
      {
       "plataforma": "instagram",
@@ -1172,9 +1172,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 5,
-     "visitas_recientes": 7247,
+     "visitas_recientes": 7217,
      "videos_recientes": 9,
-     "visitas_7d": 4783,
+     "visitas_7d": 4753,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1196,7 +1196,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 56,
+      "visitas": 26,
       "me_gusta": 1
      },
      {
@@ -1306,11 +1306,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
