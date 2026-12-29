@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T00:22+00:00",
+ "generado": "2026-12-29T02:50+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -844,10 +844,7 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -977,12 +974,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 8,
-     "visitas_total": 292,
-     "visitas_7d": 284,
+     "visitas_total": 293,
+     "visitas_7d": 285,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 13.6,
-     "actualizado": "2026-12-28T23:18:00+00:00"
+     "visionado_medio_s": 11.6,
+     "actualizado": "2026-12-29T00:46:00+00:00"
     },
     "publicaciones": [
      {
@@ -991,13 +988,13 @@
       "titulo": "Anatoli Bugorski, físico del Instituto de Física de Altas En",
       "enlace": "https://www.instagram.com/reel/DhfZ977hd8U/",
       "tipo": "reel",
-      "visitas": 3,
-      "alcance": 3,
+      "visitas": 4,
+      "alcance": 4,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 49.0
+      "visionado_medio_s": 33.1
      },
      {
       "plataforma": "instagram",
@@ -1105,9 +1102,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 6943,
+     "visitas_recientes": 7113,
      "videos_recientes": 8,
-     "visitas_7d": 5810,
+     "visitas_7d": 5980,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1129,7 +1126,7 @@
       "titulo": "Metió la cabeza en un acelerador de partículas ⚛️ #shorts",
       "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
       "tipo": "short",
-      "visitas": 44,
+      "visitas": 63,
       "me_gusta": 2
      },
      {
@@ -1138,8 +1135,8 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1081,
-      "me_gusta": 10
+      "visitas": 1232,
+      "me_gusta": 13
      },
      {
       "plataforma": "youtube",
