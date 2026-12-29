@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T11:26+00:00",
+ "generado": "2026-12-29T12:21+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 39,
-     "visitas_total": 2709,
-     "visitas_7d": 1611,
+     "visitas_total": 2712,
+     "visitas_7d": 1614,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 5.0,
-     "actualizado": "2026-12-29T11:24:00+00:00"
+     "visionado_medio_s": 5.4,
+     "actualizado": "2026-12-29T12:20:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 7,
-      "alcance": 5,
+      "visitas": 10,
+      "alcance": 8,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.9
+      "visionado_medio_s": 6.9
      },
      {
       "plataforma": "instagram",
@@ -40,7 +40,7 @@
       "enlace": "https://www.instagram.com/reel/DhgUyvDpQ3U/",
       "tipo": "reel",
       "visitas": 52,
-      "alcance": 48,
+      "alcance": 49,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -820,9 +820,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 2471,
+     "visitas_recientes": 1838,
      "videos_recientes": 15,
-     "visitas_7d": 2471,
+     "visitas_7d": 1838,
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
@@ -838,6 +838,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T12:00:33+00:00",
+      "titulo": "Reto #21 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/PyjsvFiL4ww",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-28T19:00:00+00:00",
@@ -978,18 +987,6 @@
       "visionado_medio_s": 18,
       "porcentaje_visto": 64.2,
       "horas": 1.8
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-22T19:00:40+00:00",
-      "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
-      "tipo": "short",
-      "visitas": 633,
-      "me_gusta": 1,
-      "visionado_medio_s": 25,
-      "porcentaje_visto": 87.0,
-      "horas": 2.9
      }
     ]
    },
