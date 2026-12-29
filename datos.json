@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T19:29+00:00",
+ "generado": "2026-12-29T20:20+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -12,9 +12,9 @@
      "seguidores": 1,
      "publicaciones": 40,
      "visitas_total": 2724,
-     "visitas_7d": 1500,
-     "publicados_7d": 21,
-     "compartidos_7d": 3,
+     "visitas_7d": 1382,
+     "publicados_7d": 20,
+     "compartidos_7d": 1,
      "visionado_medio_s": 4.8,
      "actualizado": "2026-12-29T19:07:00+00:00"
     },
@@ -854,15 +854,15 @@
      "publicados_7d": 15,
      "largos": 2,
      "a28": {
-      "visitas": 8552,
-      "horas": 62.3,
+      "visitas": 8559,
+      "horas": 62.6,
       "duracion_media_s": 39,
       "porcentaje_visto": 28.9,
       "sus_ganados": 8,
       "sus_perdidos": 1
      },
-     "horas_largos_365": 36.7,
-     "visitas_shorts_90": 7627,
+     "horas_largos_365": 37.0,
+     "visitas_shorts_90": 7629,
      "analytics": true
     },
     "publicaciones": [
@@ -975,7 +975,10 @@
       "enlace": "https://www.youtube.com/shorts/W2jb1QqPQEo",
       "tipo": "short",
       "visitas": 2,
-      "me_gusta": 0
+      "me_gusta": 0,
+      "visionado_medio_s": 6,
+      "porcentaje_visto": 23.8,
+      "horas": 0.0
      },
      {
       "plataforma": "youtube",
@@ -1169,21 +1172,21 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 5,
-     "visitas_recientes": 7217,
+     "visitas_recientes": 7247,
      "videos_recientes": 9,
-     "visitas_7d": 4753,
+     "visitas_7d": 4783,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 5676,
-      "horas": 17.5,
-      "duracion_media_s": 22,
-      "porcentaje_visto": 57.2,
-      "sus_ganados": 6,
+      "visitas": 6883,
+      "horas": 21.7,
+      "duracion_media_s": 21,
+      "porcentaje_visto": 55.4,
+      "sus_ganados": 7,
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 5681,
+     "visitas_shorts_90": 6888,
      "analytics": true
     },
     "publicaciones": [
@@ -1193,7 +1196,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 26,
+      "visitas": 56,
       "me_gusta": 1
      },
      {
@@ -1212,7 +1215,10 @@
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
       "visitas": 1310,
-      "me_gusta": 13
+      "me_gusta": 13,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 46.6,
+      "horas": 3.6
      },
      {
       "plataforma": "youtube",
@@ -1222,9 +1228,9 @@
       "tipo": "short",
       "visitas": 256,
       "me_gusta": 4,
-      "visionado_medio_s": 22,
-      "porcentaje_visto": 58.5,
-      "horas": 0.3
+      "visionado_medio_s": 27,
+      "porcentaje_visto": 69.6,
+      "horas": 0.8
      },
      {
       "plataforma": "youtube",
@@ -1235,7 +1241,7 @@
       "visitas": 357,
       "me_gusta": 2,
       "visionado_medio_s": 17,
-      "porcentaje_visto": 44.8,
+      "porcentaje_visto": 44.1,
       "horas": 0.4
      },
      {
@@ -1247,8 +1253,8 @@
       "visitas": 1500,
       "me_gusta": 14,
       "visionado_medio_s": 22,
-      "porcentaje_visto": 63.2,
-      "horas": 4.9
+      "porcentaje_visto": 63.3,
+      "horas": 5.0
      },
      {
       "plataforma": "youtube",
