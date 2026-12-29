@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T16:25+00:00",
+ "generado": "2026-12-29T17:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 40,
-     "visitas_total": 2717,
-     "visitas_7d": 1493,
+     "visitas_total": 2721,
+     "visitas_7d": 1497,
      "publicados_7d": 21,
      "compartidos_7d": 3,
-     "visionado_medio_s": 4.6,
-     "actualizado": "2026-12-29T15:27:00+00:00"
+     "visionado_medio_s": 4.8,
+     "actualizado": "2026-12-29T17:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 2,
+      "alcance": 2,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 1.6
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 13,
-      "alcance": 9,
+      "visitas": 14,
+      "alcance": 11,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 6.3
+      "visionado_medio_s": 7.1
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Lo has visto en libros, documentales y películas. Pero la hi",
       "enlace": "https://www.instagram.com/reel/DhgUyvDpQ3U/",
       "tipo": "reel",
-      "visitas": 54,
-      "alcance": 50,
+      "visitas": 55,
+      "alcance": 52,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.6
+      "visionado_medio_s": 4.4
      },
      {
       "plataforma": "instagram",
@@ -539,11 +539,11 @@
      "seguidores": 2,
      "publicaciones": 20,
      "visitas_total": 4993,
-     "visitas_7d": 1817,
-     "publicados_7d": 14,
+     "visitas_7d": 1680,
+     "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.2,
-     "actualizado": "2026-12-29T14:59:00+00:00"
+     "actualizado": "2026-12-29T16:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -1021,7 +1021,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T16:24:00+00:00"
+     "actualizado": "2026-12-29T17:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -1284,7 +1284,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.6 s en los últimos reels. El gancho no retiene."
+   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
   }
  ]
 }
