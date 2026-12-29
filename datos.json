@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T06:54+00:00",
+ "generado": "2026-12-29T08:33+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -16,7 +16,7 @@
      "publicados_7d": 21,
      "compartidos_7d": 3,
      "visionado_medio_s": 5.4,
-     "actualizado": "2026-12-29T06:37:00+00:00"
+     "actualizado": "2026-12-29T07:53:00+00:00"
     },
     "publicaciones": [
      {
@@ -54,7 +54,7 @@
       "enlace": "https://www.instagram.com/reel/DhfFXv-hyTf/",
       "tipo": "reel",
       "visitas": 97,
-      "alcance": 85,
+      "alcance": 86,
       "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
@@ -515,7 +515,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-29T06:36:00+00:00"
+     "actualizado": "2026-12-29T07:52:00+00:00"
     },
     "publicaciones": [
      {
@@ -792,11 +792,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
-     "largos": 0,
+     "visitas_recientes": 2471,
+     "videos_recientes": 15,
+     "visitas_7d": 2471,
+     "publicados_7d": 15,
+     "largos": 2,
      "a28": {
       "visitas": 8552,
       "horas": 62.3,
@@ -809,7 +809,161 @@
      "visitas_shorts_90": 7627,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:00+00:00",
+      "titulo": "Reto #20 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/g7xtP81E5E0",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T12:00:02+00:00",
+      "titulo": "Reto #19 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/5CY8-XeWJwk",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:22+00:00",
+      "titulo": "Reto #18 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/DvgD_cH7A_Y",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T16:00:16+00:00",
+      "titulo": "Encuentra el Diferente 🥂 Especial Año Nuevo | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
+      "tipo": "vídeo",
+      "visitas": 0,
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T12:00:15+00:00",
+      "titulo": "Reto #17 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RpWGkbZbbqo",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:30+00:00",
+      "titulo": "Reto #16 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/QQt5ZtpC17E",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T12:00:35+00:00",
+      "titulo": "Reto #15 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/kh9JPPq3FgU",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T19:00:31+00:00",
+      "titulo": "Reto #14 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/tUhRUlaD31g",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T12:00:03+00:00",
+      "titulo": "Reto #13 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/tf2IoP-7LLc",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Reto #12 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/W2jb1QqPQEo",
+      "tipo": "short",
+      "visitas": 2,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-24T12:00:05+00:00",
+      "titulo": "Reto #11 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/gA2ya5S2i-Y",
+      "tipo": "short",
+      "visitas": 577,
+      "me_gusta": 0,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 69.6,
+      "horas": 1.7
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T19:00:32+00:00",
+      "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
+      "tipo": "short",
+      "visitas": 645,
+      "me_gusta": 3,
+      "visionado_medio_s": 16,
+      "porcentaje_visto": 58.3,
+      "horas": 1.6
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T16:00:09+00:00",
+      "titulo": "Encuentra el Diferente 🎅 Especial Nochebuena | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
+      "tipo": "vídeo",
+      "visitas": 3,
+      "me_gusta": 0,
+      "visionado_medio_s": 281,
+      "porcentaje_visto": 41.0,
+      "horas": 0.2
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T12:00:32+00:00",
+      "titulo": "Reto #9 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/r2vqbPzvELw",
+      "tipo": "short",
+      "visitas": 611,
+      "me_gusta": 6,
+      "visionado_medio_s": 18,
+      "porcentaje_visto": 64.2,
+      "horas": 1.8
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:40+00:00",
+      "titulo": "Reto #8 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/I9hSFiByxAk",
+      "tipo": "short",
+      "visitas": 633,
+      "me_gusta": 1,
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 87.0,
+      "horas": 2.9
+     }
+    ]
    },
    "tiktok": null
   },
@@ -828,7 +982,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.6,
-     "actualizado": "2026-12-29T06:37:00+00:00"
+     "actualizado": "2026-12-29T07:53:00+00:00"
     },
     "publicaciones": [
      {
@@ -951,10 +1105,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 4,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
+     "visitas_recientes": 7191,
+     "videos_recientes": 8,
+     "visitas_7d": 6058,
+     "publicados_7d": 7,
      "largos": 0,
      "a28": {
       "visitas": 5681,
@@ -968,7 +1122,98 @@
      "visitas_shorts_90": 5681,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:38+00:00",
+      "titulo": "Metió la cabeza en un acelerador de partículas ⚛️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
+      "tipo": "short",
+      "visitas": 63,
+      "me_gusta": 2
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:18+00:00",
+      "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
+      "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
+      "tipo": "short",
+      "visitas": 1310,
+      "me_gusta": 13
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:01+00:00",
+      "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
+      "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
+      "tipo": "short",
+      "visitas": 256,
+      "me_gusta": 4,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 58.5,
+      "horas": 0.3
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T19:00:27+00:00",
+      "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
+      "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
+      "tipo": "short",
+      "visitas": 357,
+      "me_gusta": 2,
+      "visionado_medio_s": 17,
+      "porcentaje_visto": 44.8,
+      "horas": 0.4
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
+      "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
+      "tipo": "short",
+      "visitas": 1500,
+      "me_gusta": 14,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 63.2,
+      "horas": 4.9
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T19:00:37+00:00",
+      "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
+      "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
+      "tipo": "short",
+      "visitas": 1241,
+      "me_gusta": 6,
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 61.6,
+      "horas": 4.5
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:23+00:00",
+      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
+      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
+      "tipo": "short",
+      "visitas": 1331,
+      "me_gusta": 11,
+      "visionado_medio_s": 19,
+      "porcentaje_visto": 46.7,
+      "horas": 4.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:16+00:00",
+      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
+      "tipo": "short",
+      "visitas": 1133,
+      "me_gusta": 9,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 61.6,
+      "horas": 3.4
+     }
+    ]
    },
    "tiktok": {
     "resumen": {
@@ -982,16 +1227,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "serio",
-   "cuenta": "Reto en 5",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Parece Mentira",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
-  }
- ]
+ "avisos": []
 }
