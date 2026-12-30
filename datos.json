@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T00:09+00:00",
+ "generado": "2026-12-30T01:43+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 41,
-     "visitas_total": 2849,
-     "visitas_7d": 1507,
+     "visitas_total": 2865,
+     "visitas_7d": 1523,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-29T23:07:00+00:00"
+     "visionado_medio_s": 5.3,
+     "actualizado": "2026-12-30T01:42:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Esa estantería algo torcida es tu favorita, ¿verdad? Hay una",
       "enlace": "https://www.instagram.com/reel/DhjDx_hJ_Kx/",
       "tipo": "reel",
-      "visitas": 109,
-      "alcance": 97,
+      "visitas": 117,
+      "alcance": 104,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.6
+      "visionado_medio_s": 4.5
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 12,
-      "alcance": 11,
+      "visitas": 16,
+      "alcance": 14,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.8
+      "visionado_medio_s": 3.1
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 23,
-      "alcance": 18,
+      "visitas": 27,
+      "alcance": 19,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.1
+      "visionado_medio_s": 8.4
      },
      {
       "plataforma": "instagram",
@@ -552,12 +552,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 21,
-     "visitas_total": 5116,
-     "visitas_7d": 1803,
+     "visitas_total": 5117,
+     "visitas_7d": 1804,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-29T23:05:00+00:00"
+     "actualizado": "2026-12-30T01:42:00+00:00"
     },
     "publicaciones": [
      {
@@ -567,7 +567,7 @@
       "enlace": "https://www.instagram.com/reel/Dhin-wLqwyh/",
       "tipo": "reel",
       "visitas": 119,
-      "alcance": 102,
+      "alcance": 103,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
@@ -692,13 +692,13 @@
       "titulo": "Reto #12 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhXzOU7Tk23/",
       "tipo": "reel",
-      "visitas": 124,
-      "alcance": 111,
+      "visitas": 125,
+      "alcance": 112,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 11.5
+      "visionado_medio_s": 11.4
      },
      {
       "plataforma": "instagram",
@@ -1049,7 +1049,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-29T23:06:00+00:00"
+     "actualizado": "2026-12-30T01:42:00+00:00"
     },
     "publicaciones": [
      {
@@ -1185,10 +1185,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 5,
-     "visitas_recientes": 7666,
+     "suscriptores": 6,
+     "visitas_recientes": 7878,
      "videos_recientes": 9,
-     "visitas_7d": 5202,
+     "visitas_7d": 5414,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1210,8 +1210,8 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 475,
-      "me_gusta": 3
+      "visitas": 687,
+      "me_gusta": 5
      },
      {
       "plataforma": "youtube",
