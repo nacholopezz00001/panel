@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:19+00:00",
+ "generado": "2026-12-30T12:16+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -567,8 +567,8 @@
      "seguidores": 2,
      "publicaciones": 21,
      "visitas_total": 5117,
-     "visitas_7d": 1804,
-     "publicados_7d": 14,
+     "visitas_7d": 1665,
+     "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
      "actualizado": "2026-12-30T11:15:00+00:00"
@@ -876,11 +876,11 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 1227,
+     "visitas_recientes": 1224,
      "videos_recientes": 15,
-     "visitas_7d": 1227,
+     "visitas_7d": 1224,
      "publicados_7d": 15,
-     "largos": 2,
+     "largos": 1,
      "a28": {
       "visitas": 8559,
       "horas": 62.6,
@@ -894,6 +894,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-30T12:00:36+00:00",
+      "titulo": "Reto #23 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/E942atRa9zI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-29T19:00:00+00:00",
@@ -1031,18 +1040,6 @@
       "visionado_medio_s": 16,
       "porcentaje_visto": 58.3,
       "horas": 1.6
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T16:00:09+00:00",
-      "titulo": "Encuentra el Diferente 🎅 Especial Nochebuena | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
-      "enlace": "https://www.youtube.com/watch?v=thXEzySAgho",
-      "tipo": "vídeo",
-      "visitas": 3,
-      "me_gusta": 0,
-      "visionado_medio_s": 281,
-      "porcentaje_visto": 41.0,
-      "horas": 0.2
      }
     ]
    },
