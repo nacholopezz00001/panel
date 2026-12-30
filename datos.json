@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T18:15+00:00",
+ "generado": "2026-12-30T19:29+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 2,
      "publicaciones": 43,
-     "visitas_total": 2998,
-     "visitas_7d": 1596,
+     "visitas_total": 3014,
+     "visitas_7d": 1612,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 4.8,
-     "actualizado": "2026-12-30T17:21:00+00:00"
+     "visionado_medio_s": 5.3,
+     "actualizado": "2026-12-30T19:04:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Un gorila delante de tus narices y no lo ves. No es broma: l",
       "enlace": "https://www.instagram.com/reel/Dhk97y5O6Sb/",
       "tipo": "reel",
-      "visitas": 20,
-      "alcance": 10,
+      "visitas": 29,
+      "alcance": 22,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.1
+      "visionado_medio_s": 8.3
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Deja de culparte por no tener fuerza de voluntad. Cambia el ",
       "enlace": "https://www.instagram.com/reel/DhkWXzchjId/",
       "tipo": "reel",
-      "visitas": 7,
-      "alcance": 5,
+      "visitas": 14,
+      "alcance": 9,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.5
+      "visionado_medio_s": 2.4
      },
      {
       "plataforma": "instagram",
@@ -580,12 +580,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 23,
-     "visitas_total": 5241,
-     "visitas_7d": 1789,
-     "publicados_7d": 15,
+     "visitas_total": 5371,
+     "visitas_7d": 1791,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 9.1,
-     "actualizado": "2026-12-30T17:20:00+00:00"
+     "visionado_medio_s": 10.3,
+     "actualizado": "2026-12-30T18:33:00+00:00"
     },
     "publicaciones": [
      {
@@ -594,13 +594,13 @@
       "titulo": "Reto #23 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhlLJPrILsq/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
-      "me_gusta": 0,
+      "visitas": 130,
+      "alcance": 111,
+      "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 12.1
      },
      {
       "plataforma": "instagram",
@@ -918,9 +918,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 1224,
+     "visitas_recientes": 579,
      "videos_recientes": 15,
-     "visitas_7d": 1224,
+     "visitas_7d": 579,
      "publicados_7d": 15,
      "largos": 1,
      "a28": {
@@ -936,6 +936,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-30T19:00:08+00:00",
+      "titulo": "Reto #24 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/rkF5Jenkf8I",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-30T12:00:36+00:00",
@@ -1070,18 +1079,6 @@
       "visionado_medio_s": 20,
       "porcentaje_visto": 69.6,
       "horas": 1.7
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-23T19:00:32+00:00",
-      "titulo": "Reto #10 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/saNATo2hOjo",
-      "tipo": "short",
-      "visitas": 645,
-      "me_gusta": 3,
-      "visionado_medio_s": 16,
-      "porcentaje_visto": 58.3,
-      "horas": 1.6
      }
     ]
    },
@@ -1102,7 +1099,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-30T17:20:00+00:00"
+     "actualizado": "2026-12-30T19:03:00+00:00"
     },
     "publicaciones": [
      {
@@ -1253,9 +1250,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8106,
-     "videos_recientes": 9,
-     "visitas_7d": 5642,
+     "visitas_recientes": 8163,
+     "videos_recientes": 10,
+     "visitas_7d": 4458,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1273,11 +1270,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-30T19:00:30+00:00",
+      "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
+      "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
+      "tipo": "short",
+      "visitas": 55,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-29T19:00:34+00:00",
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 914,
+      "visitas": 916,
       "me_gusta": 5
      },
      {
@@ -1387,11 +1393,5 @@
    }
   }
  ],
- "avisos": [
-  {
-   "nivel": "aviso",
-   "cuenta": "Mente en Claro",
-   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
-  }
- ]
+ "avisos": []
 }
