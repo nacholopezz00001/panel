@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T12:16+00:00",
+ "generado": "2026-12-30T13:37+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 2,
      "publicaciones": 42,
-     "visitas_total": 2972,
-     "visitas_7d": 1585,
+     "visitas_total": 2973,
+     "visitas_7d": 1586,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.5,
-     "actualizado": "2026-12-30T11:17:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-30T13:35:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Deja de culparte por no tener fuerza de voluntad. Cambia el ",
       "enlace": "https://www.instagram.com/reel/DhkWXzchjId/",
       "tipo": "reel",
-      "visitas": 1,
-      "alcance": 1,
+      "visitas": 2,
+      "alcance": 2,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 6.8
+      "visionado_medio_s": 3.8
      },
      {
       "plataforma": "instagram",
@@ -565,15 +565,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 21,
-     "visitas_total": 5117,
-     "visitas_7d": 1665,
-     "publicados_7d": 13,
+     "publicaciones": 22,
+     "visitas_total": 5238,
+     "visitas_7d": 1786,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-30T11:15:00+00:00"
+     "visionado_medio_s": 10.1,
+     "actualizado": "2026-12-30T13:34:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-30T11:53:30+00:00",
+      "titulo": "Reto #22 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhklvHMBjS5/",
+      "tipo": "reel",
+      "visitas": 121,
+      "alcance": 104,
+      "me_gusta": 3,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 12.1
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-29T17:34:41+00:00",
@@ -1054,15 +1068,29 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 9,
-     "visitas_total": 414,
-     "visitas_7d": 284,
-     "publicados_7d": 7,
+     "publicaciones": 10,
+     "visitas_total": 514,
+     "visitas_7d": 384,
+     "publicados_7d": 8,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-30T11:16:00+00:00"
+     "visionado_medio_s": 11.6,
+     "actualizado": "2026-12-30T13:35:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-30T12:10:41+00:00",
+      "titulo": "Poon Lim, camarero del mercante británico SS Benlomond, hund",
+      "enlace": "https://www.instagram.com/reel/DhknsfAN7Fe/",
+      "tipo": "reel",
+      "visitas": 100,
+      "alcance": 87,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 13.1
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-29T11:25:27+00:00",
@@ -1197,9 +1225,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8106,
+     "visitas_recientes": 8108,
      "videos_recientes": 9,
-     "visitas_7d": 5642,
+     "visitas_7d": 5644,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1221,7 +1249,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 914,
+      "visitas": 916,
       "me_gusta": 5
      },
      {
