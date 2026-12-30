@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:17+00:00",
+ "generado": "2026-12-30T22:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,28 +10,42 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 2,
-     "publicaciones": 43,
-     "visitas_total": 3018,
-     "visitas_7d": 1616,
+     "publicaciones": 44,
+     "visitas_total": 3020,
+     "visitas_7d": 1596,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.6,
-     "actualizado": "2026-12-30T20:34:00+00:00"
+     "visionado_medio_s": 5.0,
+     "actualizado": "2026-12-30T21:35:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-30T21:35:09+00:00",
+      "titulo": "El caramelo de la cuenta no es casualidad 🍬",
+      "enlace": "https://www.instagram.com/reel/DhloSh0hjoK/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-30T15:25:01+00:00",
       "titulo": "Un gorila delante de tus narices y no lo ves. No es broma: l",
       "enlace": "https://www.instagram.com/reel/Dhk97y5O6Sb/",
       "tipo": "reel",
-      "visitas": 31,
-      "alcance": 23,
+      "visitas": 33,
+      "alcance": 25,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.7
+      "visionado_medio_s": 8.2
      },
      {
       "plataforma": "instagram",
@@ -585,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2026-12-30T20:17:00+00:00"
+     "actualizado": "2026-12-30T21:27:00+00:00"
     },
     "publicaciones": [
      {
@@ -1250,9 +1264,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8196,
+     "visitas_recientes": 8258,
      "videos_recientes": 10,
-     "visitas_7d": 4491,
+     "visitas_7d": 4553,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1274,7 +1288,7 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 90,
+      "visitas": 151,
       "me_gusta": 0
      },
      {
@@ -1283,7 +1297,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 914,
+      "visitas": 915,
       "me_gusta": 5
      },
      {
