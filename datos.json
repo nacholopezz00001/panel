@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T19:29+00:00",
+ "generado": "2026-12-30T20:20+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -580,12 +580,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 23,
-     "visitas_total": 5371,
-     "visitas_7d": 1791,
+     "visitas_total": 5373,
+     "visitas_7d": 1793,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2026-12-30T18:33:00+00:00"
+     "actualizado": "2026-12-30T20:17:00+00:00"
     },
     "publicaciones": [
      {
@@ -594,13 +594,13 @@
       "titulo": "Reto #23 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhlLJPrILsq/",
       "tipo": "reel",
-      "visitas": 130,
-      "alcance": 111,
+      "visitas": 132,
+      "alcance": 113,
       "me_gusta": 2,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 12.1
+      "visionado_medio_s": 11.9
      },
      {
       "plataforma": "instagram",
@@ -1099,7 +1099,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-30T19:03:00+00:00"
+     "actualizado": "2026-12-30T19:58:00+00:00"
     },
     "publicaciones": [
      {
@@ -1250,21 +1250,21 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8163,
+     "visitas_recientes": 8174,
      "videos_recientes": 10,
-     "visitas_7d": 4458,
+     "visitas_7d": 4469,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 6883,
-      "horas": 21.7,
-      "duracion_media_s": 21,
-      "porcentaje_visto": 55.4,
+      "visitas": 7193,
+      "horas": 23.4,
+      "duracion_media_s": 22,
+      "porcentaje_visto": 56.8,
       "sus_ganados": 7,
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 6883,
+     "visitas_shorts_90": 7193,
      "analytics": true
     },
     "publicaciones": [
@@ -1274,7 +1274,7 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 55,
+      "visitas": 66,
       "me_gusta": 0
      },
      {
@@ -1293,7 +1293,10 @@
       "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
       "tipo": "short",
       "visitas": 63,
-      "me_gusta": 2
+      "me_gusta": 2,
+      "visionado_medio_s": 21,
+      "porcentaje_visto": 51.2,
+      "horas": 0.1
      },
      {
       "plataforma": "youtube",
@@ -1303,9 +1306,9 @@
       "tipo": "short",
       "visitas": 1311,
       "me_gusta": 13,
-      "visionado_medio_s": 20,
-      "porcentaje_visto": 46.6,
-      "horas": 3.6
+      "visionado_medio_s": 24,
+      "porcentaje_visto": 54.8,
+      "horas": 5.2
      },
      {
       "plataforma": "youtube",
@@ -1315,9 +1318,9 @@
       "tipo": "short",
       "visitas": 256,
       "me_gusta": 4,
-      "visionado_medio_s": 27,
-      "porcentaje_visto": 69.6,
-      "horas": 0.8
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 65.5,
+      "horas": 0.9
      },
      {
       "plataforma": "youtube",
