@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T06:26+00:00",
+ "generado": "2026-12-30T07:46+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
      "publicaciones": 41,
-     "visitas_total": 2900,
-     "visitas_7d": 1558,
+     "visitas_total": 2939,
+     "visitas_7d": 1597,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-30T05:29:00+00:00"
+     "visionado_medio_s": 5.2,
+     "actualizado": "2026-12-30T07:45:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,8 +25,8 @@
       "titulo": "Esa estantería algo torcida es tu favorita, ¿verdad? Hay una",
       "enlace": "https://www.instagram.com/reel/DhjDx_hJ_Kx/",
       "tipo": "reel",
-      "visitas": 122,
-      "alcance": 109,
+      "visitas": 124,
+      "alcance": 111,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
@@ -39,13 +39,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 44,
-      "alcance": 37,
-      "me_gusta": 0,
+      "visitas": 77,
+      "alcance": 68,
+      "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 3.6
+      "visionado_medio_s": 3.9
      },
      {
       "plataforma": "instagram",
@@ -53,13 +53,13 @@
       "titulo": "Piensa en alguien que te ayudó y al que nunca se lo agradeci",
       "enlace": "https://www.instagram.com/reel/DhhxxvxBqe3/",
       "tipo": "reel",
-      "visitas": 29,
-      "alcance": 23,
-      "me_gusta": 0,
+      "visitas": 33,
+      "alcance": 27,
+      "me_gusta": 1,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 7.9
+      "visionado_medio_s": 7.0
      },
      {
       "plataforma": "instagram",
@@ -557,7 +557,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-30T05:28:00+00:00"
+     "actualizado": "2026-12-30T07:45:00+00:00"
     },
     "publicaciones": [
      {
@@ -898,7 +898,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-30T05:29:00+00:00"
+     "actualizado": "2026-12-30T07:45:00+00:00"
     },
     "publicaciones": [
      {
@@ -1035,10 +1035,10 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 0,
-     "videos_recientes": 0,
-     "visitas_7d": 0,
-     "publicados_7d": 0,
+     "visitas_recientes": 8106,
+     "videos_recientes": 9,
+     "visitas_7d": 5642,
+     "publicados_7d": 7,
      "largos": 0,
      "a28": {
       "visitas": 6883,
@@ -1052,7 +1052,110 @@
      "visitas_shorts_90": 6883,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T19:00:34+00:00",
+      "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
+      "tipo": "short",
+      "visitas": 914,
+      "me_gusta": 5
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:38+00:00",
+      "titulo": "Metió la cabeza en un acelerador de partículas ⚛️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/KYZ4nnE7AOw",
+      "tipo": "short",
+      "visitas": 63,
+      "me_gusta": 2
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:18+00:00",
+      "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
+      "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
+      "tipo": "short",
+      "visitas": 1311,
+      "me_gusta": 13,
+      "visionado_medio_s": 20,
+      "porcentaje_visto": 46.6,
+      "horas": 3.6
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:01+00:00",
+      "titulo": "Cayó de un avión a 3.000 m… y sobrevivió #shorts",
+      "enlace": "https://www.youtube.com/shorts/9XU7B1ZQNMQ",
+      "tipo": "short",
+      "visitas": 256,
+      "me_gusta": 4,
+      "visionado_medio_s": 27,
+      "porcentaje_visto": 69.6,
+      "horas": 0.8
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-25T19:00:27+00:00",
+      "titulo": "Sobrevivió a las 2 bombas atómicas #shorts",
+      "enlace": "https://www.youtube.com/shorts/5-RhPzFQrjo",
+      "tipo": "short",
+      "visitas": 357,
+      "me_gusta": 2,
+      "visionado_medio_s": 17,
+      "porcentaje_visto": 44.1,
+      "horas": 0.4
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-24T19:00:39+00:00",
+      "titulo": "Este pollo vivió 18 meses SIN CABEZA 🐔 #shorts",
+      "enlace": "https://www.youtube.com/shorts/5O3F5ISSIzg",
+      "tipo": "short",
+      "visitas": 1500,
+      "me_gusta": 14,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 63.2,
+      "horas": 5.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-23T19:00:37+00:00",
+      "titulo": "Sobrevivió al Titanic… y a sus 2 gemelos 🚢 #shorts",
+      "enlace": "https://www.youtube.com/shorts/omTupo3MUCQ",
+      "tipo": "short",
+      "visitas": 1241,
+      "me_gusta": 6,
+      "visionado_medio_s": 25,
+      "porcentaje_visto": 61.6,
+      "horas": 4.5
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-22T19:00:23+00:00",
+      "titulo": "Le cayeron 7 RAYOS… y sobrevivió ⚡ #shorts",
+      "enlace": "https://www.youtube.com/shorts/-YM7DKNdIbI",
+      "tipo": "short",
+      "visitas": 1331,
+      "me_gusta": 11,
+      "visionado_medio_s": 19,
+      "porcentaje_visto": 46.7,
+      "horas": 4.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-21T19:00:16+00:00",
+      "titulo": "Este hombre se comió un AVIÓN ✈️ #shorts",
+      "enlace": "https://www.youtube.com/shorts/_ZlWqo7f-f0",
+      "tipo": "short",
+      "visitas": 1133,
+      "me_gusta": 9,
+      "visionado_medio_s": 22,
+      "porcentaje_visto": 61.6,
+      "horas": 3.4
+     }
+    ]
    },
    "tiktok": {
     "resumen": {
@@ -1070,11 +1173,6 @@
   {
    "nivel": "serio",
    "cuenta": "Reto en 5",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Parece Mentira",
    "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
   }
  ]
