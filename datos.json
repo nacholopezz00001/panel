@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T20:20+00:00",
+ "generado": "2026-12-30T21:17+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -11,12 +11,12 @@
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 2,
      "publicaciones": 43,
-     "visitas_total": 3014,
-     "visitas_7d": 1612,
+     "visitas_total": 3018,
+     "visitas_7d": 1616,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.3,
-     "actualizado": "2026-12-30T19:04:00+00:00"
+     "visionado_medio_s": 5.6,
+     "actualizado": "2026-12-30T20:34:00+00:00"
     },
     "publicaciones": [
      {
@@ -25,13 +25,13 @@
       "titulo": "Un gorila delante de tus narices y no lo ves. No es broma: l",
       "enlace": "https://www.instagram.com/reel/Dhk97y5O6Sb/",
       "tipo": "reel",
-      "visitas": 29,
-      "alcance": 22,
+      "visitas": 31,
+      "alcance": 23,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 8.3
+      "visionado_medio_s": 8.7
      },
      {
       "plataforma": "instagram",
@@ -39,13 +39,13 @@
       "titulo": "Deja de culparte por no tener fuerza de voluntad. Cambia el ",
       "enlace": "https://www.instagram.com/reel/DhkWXzchjId/",
       "tipo": "reel",
-      "visitas": 14,
-      "alcance": 9,
+      "visitas": 16,
+      "alcance": 12,
       "me_gusta": 0,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.4
+      "visionado_medio_s": 4.3
      },
      {
       "plataforma": "instagram",
@@ -1099,7 +1099,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-30T19:58:00+00:00"
+     "actualizado": "2026-12-30T21:16:00+00:00"
     },
     "publicaciones": [
      {
@@ -1250,9 +1250,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8174,
+     "visitas_recientes": 8196,
      "videos_recientes": 10,
-     "visitas_7d": 4469,
+     "visitas_7d": 4491,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1274,7 +1274,7 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 66,
+      "visitas": 90,
       "me_gusta": 0
      },
      {
@@ -1283,7 +1283,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 916,
+      "visitas": 914,
       "me_gusta": 5
      },
      {
