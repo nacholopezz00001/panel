@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T09:23+00:00",
+ "generado": "2026-12-30T10:22+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -10,15 +10,29 @@
      "usuario": "menteenclaro4",
      "enlace": "https://www.instagram.com/menteenclaro4/",
      "seguidores": 1,
-     "publicaciones": 41,
-     "visitas_total": 2958,
-     "visitas_7d": 1616,
+     "publicaciones": 42,
+     "visitas_total": 2965,
+     "visitas_7d": 1578,
      "publicados_7d": 21,
      "compartidos_7d": 1,
-     "visionado_medio_s": 5.2,
-     "actualizado": "2026-12-30T08:42:00+00:00"
+     "visionado_medio_s": 4.8,
+     "actualizado": "2026-12-30T09:39:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-30T09:39:14+00:00",
+      "titulo": "Deja de culparte por no tener fuerza de voluntad. Cambia el ",
+      "enlace": "https://www.instagram.com/reel/DhkWXzchjId/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-29T21:37:37+00:00",
@@ -39,13 +53,13 @@
       "titulo": "Cuando a un amigo le pasa algo, lo ves clarísimo. Cuando te ",
       "enlace": "https://www.instagram.com/reel/DhiZaIrxjNW/",
       "tipo": "reel",
-      "visitas": 95,
-      "alcance": 84,
+      "visitas": 102,
+      "alcance": 92,
       "me_gusta": 2,
       "comentarios": 0,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 4.1
+      "visionado_medio_s": 4.2
      },
      {
       "plataforma": "instagram",
@@ -557,7 +571,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.0,
-     "actualizado": "2026-12-30T08:41:00+00:00"
+     "actualizado": "2026-12-30T09:37:00+00:00"
     },
     "publicaciones": [
      {
@@ -1049,7 +1063,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.4,
-     "actualizado": "2026-12-30T08:42:00+00:00"
+     "actualizado": "2026-12-30T09:38:00+00:00"
     },
     "publicaciones": [
      {
@@ -1320,5 +1334,11 @@
    }
   }
  ],
- "avisos": []
+ "avisos": [
+  {
+   "nivel": "aviso",
+   "cuenta": "Mente en Claro",
+   "texto": "Instagram: visionado medio de 4.8 s en los últimos reels. El gancho no retiene."
+  }
+ ]
 }
