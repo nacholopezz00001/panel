@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T19:23+00:00",
+ "generado": "2026-12-31T20:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-31T18:56:00+00:00"
+     "actualizado": "2026-12-31T20:12:00+00:00"
     },
     "publicaciones": [
      {
@@ -1285,22 +1285,22 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 6,
-     "visitas_recientes": 8387,
+     "suscriptores": 7,
+     "visitas_recientes": 8675,
      "videos_recientes": 11,
-     "visitas_7d": 3182,
+     "visitas_7d": 3470,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 7192,
-      "horas": 23.4,
+      "visitas": 8107,
+      "horas": 26.9,
       "duracion_media_s": 22,
-      "porcentaje_visto": 56.8,
-      "sus_ganados": 7,
+      "porcentaje_visto": 55.3,
+      "sus_ganados": 9,
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 7193,
+     "visitas_shorts_90": 8108,
      "analytics": true
     },
     "publicaciones": [
@@ -1310,8 +1310,8 @@
       "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
       "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
       "tipo": "short",
-      "visitas": 18,
-      "me_gusta": 0
+      "visitas": 306,
+      "me_gusta": 3
      },
      {
       "plataforma": "youtube",
@@ -1329,7 +1329,10 @@
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
       "visitas": 939,
-      "me_gusta": 5
+      "me_gusta": 5,
+      "visionado_medio_s": 19,
+      "porcentaje_visto": 46.1,
+      "horas": 3.5
      },
      {
       "plataforma": "youtube",
