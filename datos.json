@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T12:19+00:00",
+ "generado": "2026-12-31T13:38+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -593,15 +593,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 23,
+     "publicaciones": 24,
      "visitas_total": 5374,
      "visitas_7d": 1665,
-     "publicados_7d": 13,
+     "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.3,
-     "actualizado": "2026-12-31T11:18:00+00:00"
+     "visionado_medio_s": 9.4,
+     "actualizado": "2026-12-31T12:43:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2026-12-31T12:42:57+00:00",
+      "titulo": "Reto #24 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhnQLvuvhvZ/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-30T17:20:26+00:00",
@@ -1105,12 +1119,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 11,
-     "visitas_total": 527,
-     "visitas_7d": 389,
-     "publicados_7d": 8,
+     "visitas_total": 625,
+     "visitas_7d": 448,
+     "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-31T11:21:00+00:00"
+     "visionado_medio_s": 11.1,
+     "actualizado": "2026-12-31T12:42:00+00:00"
     },
     "publicaciones": [
      {
@@ -1119,13 +1133,13 @@
       "titulo": "La «Gran Guerra del Emú», Australia Occidental, noviembre-di",
       "enlace": "https://www.instagram.com/reel/DhnG3Zxh07L/",
       "tipo": "reel",
-      "visitas": 0,
-      "alcance": 0,
+      "visitas": 98,
+      "alcance": 92,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 0.0
+      "visionado_medio_s": 5.4
      },
      {
       "plataforma": "instagram",
@@ -1275,9 +1289,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8340,
+     "visitas_recientes": 8346,
      "videos_recientes": 10,
-     "visitas_7d": 4635,
+     "visitas_7d": 4641,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1308,7 +1322,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 915,
+      "visitas": 921,
       "me_gusta": 5
      },
      {
