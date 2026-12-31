@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T09:25+00:00",
+ "generado": "2026-12-31T10:25+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -12,8 +12,8 @@
      "seguidores": 2,
      "publicaciones": 44,
      "visitas_total": 3230,
-     "visitas_7d": 1806,
-     "publicados_7d": 21,
+     "visitas_7d": 1693,
+     "publicados_7d": 20,
      "compartidos_7d": 1,
      "visionado_medio_s": 5.7,
      "actualizado": "2026-12-31T06:28:00+00:00"
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2026-12-31T07:47:00+00:00"
+     "actualizado": "2026-12-31T09:29:00+00:00"
     },
     "publicaciones": [
      {
@@ -1020,10 +1020,7 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -1113,7 +1110,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.5,
-     "actualizado": "2026-12-31T07:48:00+00:00"
+     "actualizado": "2026-12-31T09:40:00+00:00"
     },
     "publicaciones": [
      {
