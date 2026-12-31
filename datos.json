@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T18:16+00:00",
+ "generado": "2026-12-31T19:23+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -594,12 +594,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 24,
-     "visitas_total": 5518,
-     "visitas_7d": 1809,
-     "publicados_7d": 14,
+     "visitas_total": 5519,
+     "visitas_7d": 1668,
+     "publicados_7d": 13,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2026-12-31T17:20:00+00:00"
+     "actualizado": "2026-12-31T18:56:00+00:00"
     },
     "publicaciones": [
      {
@@ -608,13 +608,13 @@
       "titulo": "Reto #24 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhnQLvuvhvZ/",
       "tipo": "reel",
-      "visitas": 144,
-      "alcance": 107,
+      "visitas": 145,
+      "alcance": 108,
       "me_gusta": 5,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 11.0
+      "visionado_medio_s": 10.9
      },
      {
       "plataforma": "instagram",
@@ -946,9 +946,9 @@
      "enlace": "https://www.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
-     "visitas_recientes": 2,
+     "visitas_recientes": 0,
      "videos_recientes": 15,
-     "visitas_7d": 2,
+     "visitas_7d": 0,
      "publicados_7d": 15,
      "largos": 1,
      "a28": {
@@ -964,6 +964,15 @@
      "analytics": true
     },
     "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-31T19:00:04+00:00",
+      "titulo": "Reto #26 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/4-ZIkNQoWrk",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
      {
       "plataforma": "youtube",
       "fecha": "2026-12-31T12:00:31+00:00",
@@ -1092,18 +1101,6 @@
       "tipo": "short",
       "visitas": 0,
       "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-24T19:00:39+00:00",
-      "titulo": "Reto #12 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/W2jb1QqPQEo",
-      "tipo": "short",
-      "visitas": 2,
-      "me_gusta": 0,
-      "visionado_medio_s": 6,
-      "porcentaje_visto": 23.8,
-      "horas": 0.0
      }
     ]
    },
@@ -1124,7 +1121,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-31T17:21:00+00:00"
+     "actualizado": "2026-12-31T18:58:00+00:00"
     },
     "publicaciones": [
      {
@@ -1289,13 +1286,13 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 6,
-     "visitas_recientes": 8389,
-     "videos_recientes": 10,
-     "visitas_7d": 4684,
+     "visitas_recientes": 8387,
+     "videos_recientes": 11,
+     "visitas_7d": 3182,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 7193,
+      "visitas": 7192,
       "horas": 23.4,
       "duracion_media_s": 22,
       "porcentaje_visto": 56.8,
@@ -1309,11 +1306,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2026-12-31T19:00:11+00:00",
+      "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
+      "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
+      "tipo": "short",
+      "visitas": 18,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-30T19:00:30+00:00",
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 233,
+      "visitas": 238,
       "me_gusta": 0
      },
      {
@@ -1322,7 +1328,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 964,
+      "visitas": 939,
       "me_gusta": 5
      },
      {
