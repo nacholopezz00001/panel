@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T20:15+00:00",
+ "generado": "2026-12-31T21:14+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -12,8 +12,8 @@
      "seguidores": 2,
      "publicaciones": 44,
      "visitas_total": 3230,
-     "visitas_7d": 1580,
-     "publicados_7d": 19,
+     "visitas_7d": 1464,
+     "publicados_7d": 18,
      "compartidos_7d": 1,
      "visionado_medio_s": 5.7,
      "actualizado": "2026-12-31T06:28:00+00:00"
@@ -1121,7 +1121,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2026-12-31T18:58:00+00:00"
+     "actualizado": "2026-12-31T20:15:00+00:00"
     },
     "publicaciones": [
      {
@@ -1285,10 +1285,10 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 7,
-     "visitas_recientes": 8675,
+     "suscriptores": 8,
+     "visitas_recientes": 9248,
      "videos_recientes": 11,
-     "visitas_7d": 3470,
+     "visitas_7d": 4043,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1310,8 +1310,8 @@
       "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
       "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
       "tipo": "short",
-      "visitas": 306,
-      "me_gusta": 3
+      "visitas": 803,
+      "me_gusta": 9
      },
      {
       "plataforma": "youtube",
@@ -1319,8 +1319,8 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 238,
-      "me_gusta": 0
+      "visitas": 242,
+      "me_gusta": 1
      },
      {
       "plataforma": "youtube",
@@ -1328,7 +1328,7 @@
       "titulo": "9 días perdido en el Sáhara… y sobrevivió 🏜️ #shorts",
       "enlace": "https://www.youtube.com/shorts/mLtozbh1N2E",
       "tipo": "short",
-      "visitas": 939,
+      "visitas": 1011,
       "me_gusta": 5,
       "visionado_medio_s": 19,
       "porcentaje_visto": 46.1,
