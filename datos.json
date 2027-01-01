@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T22:11+00:00",
+ "generado": "2027-01-01T23:09+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -1424,7 +1424,7 @@
       "me_gusta": 13,
       "visionado_medio_s": 24,
       "porcentaje_visto": 54.8,
-      "horas": 5.2
+      "horas": 5.1
      },
      {
       "plataforma": "youtube",
@@ -1516,7 +1516,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 39 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 40 h. ¿Se ha parado el repo?"
   }
  ]
 }
