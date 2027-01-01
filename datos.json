@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T10:26+00:00",
+ "generado": "2027-01-01T11:21+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.2,
-     "actualizado": "2027-01-01T10:24:00+00:00"
+     "actualizado": "2027-01-01T11:19:00+00:00"
     },
     "publicaciones": [
      {
@@ -1129,15 +1129,29 @@
      "usuario": "parecementira5",
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
-     "publicaciones": 11,
+     "publicaciones": 12,
      "visitas_total": 631,
      "visitas_7d": 454,
-     "publicados_7d": 7,
+     "publicados_7d": 8,
      "compartidos_7d": 0,
-     "visionado_medio_s": 11.2,
-     "actualizado": "2027-01-01T10:25:00+00:00"
+     "visionado_medio_s": 10.2,
+     "actualizado": "2027-01-01T11:21:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2027-01-01T11:20:57+00:00",
+      "titulo": "La gran inundación de melaza de Boston, 15 de enero de 1919,",
+      "enlace": "https://www.instagram.com/reel/DhprmB0h1SP/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2026-12-31T11:21:30+00:00",
@@ -1462,7 +1476,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 27 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 28 h. ¿Se ha parado el repo?"
   }
  ]
 }
