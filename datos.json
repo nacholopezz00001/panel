@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T09:27+00:00",
+ "generado": "2027-01-01T10:26+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.2,
-     "actualizado": "2027-01-01T09:24:00+00:00"
+     "actualizado": "2027-01-01T10:24:00+00:00"
     },
     "publicaciones": [
      {
@@ -1135,7 +1135,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2027-01-01T07:48:00+00:00"
+     "actualizado": "2027-01-01T10:25:00+00:00"
     },
     "publicaciones": [
      {
@@ -1300,9 +1300,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9417,
+     "visitas_recientes": 9418,
      "videos_recientes": 11,
-     "visitas_7d": 4212,
+     "visitas_7d": 4213,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1333,7 +1333,7 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 284,
+      "visitas": 285,
       "me_gusta": 0
      },
      {
@@ -1462,7 +1462,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 26 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 27 h. ¿Se ha parado el repo?"
   }
  ]
 }
