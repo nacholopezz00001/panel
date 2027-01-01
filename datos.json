@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:08+00:00",
+ "generado": "2027-01-01T01:47+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.2,
-     "actualizado": "2027-01-01T00:05:00+00:00"
+     "actualizado": "2027-01-01T01:20:00+00:00"
     },
     "publicaciones": [
      {
@@ -1066,10 +1066,7 @@
       "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
       "tipo": "vídeo",
       "visitas": 0,
-      "me_gusta": 0,
-      "visionado_medio_s": 0,
-      "porcentaje_visto": 0,
-      "horas": 0.0
+      "me_gusta": 0
      },
      {
       "plataforma": "youtube",
@@ -1135,7 +1132,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 11.2,
-     "actualizado": "2027-01-01T00:05:00+00:00"
+     "actualizado": "2027-01-01T01:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -1299,7 +1296,7 @@
      "usuario": "parecementira5",
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
-     "suscriptores": 7,
+     "suscriptores": 8,
      "visitas_recientes": 9356,
      "videos_recientes": 11,
      "visitas_7d": 4151,
@@ -1314,7 +1311,7 @@
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 8108,
+     "visitas_shorts_90": 8107,
      "analytics": true
     },
     "publicaciones": [
