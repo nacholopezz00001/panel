@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T16:24+00:00",
+ "generado": "2027-01-01T17:18+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.6,
-     "actualizado": "2027-01-01T16:21:00+00:00"
+     "actualizado": "2027-01-01T17:16:00+00:00"
     },
     "publicaciones": [
      {
@@ -1144,12 +1144,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 12,
-     "visitas_total": 637,
-     "visitas_7d": 417,
+     "visitas_total": 638,
+     "visitas_7d": 418,
      "publicados_7d": 7,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.4,
-     "actualizado": "2027-01-01T15:41:00+00:00"
+     "visionado_medio_s": 10.5,
+     "actualizado": "2027-01-01T17:16:00+00:00"
     },
     "publicaciones": [
      {
@@ -1158,13 +1158,13 @@
       "titulo": "La gran inundación de melaza de Boston, 15 de enero de 1919,",
       "enlace": "https://www.instagram.com/reel/DhprmB0h1SP/",
       "tipo": "reel",
-      "visitas": 6,
-      "alcance": 6,
+      "visitas": 7,
+      "alcance": 7,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 2.4
+      "visionado_medio_s": 2.7
      },
      {
       "plataforma": "instagram",
@@ -1328,9 +1328,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9420,
+     "visitas_recientes": 9421,
      "videos_recientes": 11,
-     "visitas_7d": 4215,
+     "visitas_7d": 4216,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1361,7 +1361,7 @@
       "titulo": "133 días SOLO en una balsa en el océano 🌊 #shorts",
       "enlace": "https://www.youtube.com/shorts/9FvhR6aAsk4",
       "tipo": "short",
-      "visitas": 287,
+      "visitas": 288,
       "me_gusta": 0
      },
      {
@@ -1490,7 +1490,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 33 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 34 h. ¿Se ha parado el repo?"
   }
  ]
 }
