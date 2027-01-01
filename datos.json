@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:08+00:00",
+ "generado": "2027-01-01T19:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -593,15 +593,29 @@
      "usuario": "reto_en5",
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
-     "publicaciones": 26,
+     "publicaciones": 27,
      "visitas_total": 5756,
-     "visitas_7d": 1780,
+     "visitas_7d": 1655,
      "publicados_7d": 14,
      "compartidos_7d": 0,
-     "visionado_medio_s": 10.6,
-     "actualizado": "2027-01-01T17:16:00+00:00"
+     "visionado_medio_s": 9.5,
+     "actualizado": "2027-01-01T19:22:00+00:00"
     },
     "publicaciones": [
+     {
+      "plataforma": "instagram",
+      "fecha": "2027-01-01T19:22:02+00:00",
+      "titulo": "Reto #27 👀 ¿Cuántos encontraste en 5 segundos?",
+      "enlace": "https://www.instagram.com/reel/DhqipqdNeRQ/",
+      "tipo": "reel",
+      "visitas": 0,
+      "alcance": 0,
+      "me_gusta": 0,
+      "comentarios": 1,
+      "compartidos": 0,
+      "guardados": 0,
+      "visionado_medio_s": 0.0
+     },
      {
       "plataforma": "instagram",
       "fecha": "2027-01-01T13:36:01+00:00",
@@ -994,6 +1008,15 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2027-01-01T19:00:26+00:00",
+      "titulo": "Reto #28 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RIyGBgn7UPI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2027-01-01T12:00:32+00:00",
       "titulo": "Reto #27 👀 ¿Encuentras el emoji distinto en 5 segundos?",
       "enlace": "https://www.youtube.com/shorts/Y_YFR7vEvTw",
@@ -1120,15 +1143,6 @@
       "tipo": "short",
       "visitas": 0,
       "me_gusta": 0
-     },
-     {
-      "plataforma": "youtube",
-      "fecha": "2026-12-25T19:00:31+00:00",
-      "titulo": "Reto #14 👀 ¿Encuentras el emoji distinto en 5 segundos?",
-      "enlace": "https://www.youtube.com/shorts/tUhRUlaD31g",
-      "tipo": "short",
-      "visitas": 0,
-      "me_gusta": 0
      }
     ]
    },
@@ -1149,7 +1163,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.5,
-     "actualizado": "2027-01-01T17:16:00+00:00"
+     "actualizado": "2027-01-01T19:22:00+00:00"
     },
     "publicaciones": [
      {
@@ -1328,13 +1342,13 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9421,
-     "videos_recientes": 11,
-     "visitas_7d": 4216,
+     "visitas_recientes": 9428,
+     "videos_recientes": 12,
+     "visitas_7d": 3866,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
-      "visitas": 8107,
+      "visitas": 8106,
       "horas": 26.9,
       "duracion_media_s": 22,
       "porcentaje_visto": 55.3,
@@ -1348,11 +1362,20 @@
     "publicaciones": [
      {
       "plataforma": "youtube",
+      "fecha": "2027-01-01T19:00:32+00:00",
+      "titulo": "Una ola de MELAZA arrasó Boston 🍯 #shorts",
+      "enlace": "https://www.youtube.com/shorts/M7Kvbm2_Qmo",
+      "tipo": "short",
+      "visitas": 6,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
       "fecha": "2026-12-31T19:00:11+00:00",
       "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
       "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
       "tipo": "short",
-      "visitas": 927,
+      "visitas": 928,
       "me_gusta": 7
      },
      {
@@ -1490,7 +1513,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 35 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 36 h. ¿Se ha parado el repo?"
   }
  ]
 }
