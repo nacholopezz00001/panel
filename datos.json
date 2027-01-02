@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T03:19+00:00",
+ "generado": "2027-01-02T04:24+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -989,10 +989,10 @@
      "studio": "https://studio.youtube.com/channel/UCFdRMLE00DDzShHQR-4BqgQ",
      "suscriptores": 7,
      "visitas_recientes": 0,
-     "videos_recientes": 0,
+     "videos_recientes": 15,
      "visitas_7d": 0,
-     "publicados_7d": 0,
-     "largos": 0,
+     "publicados_7d": 15,
+     "largos": 1,
      "a28": {
       "visitas": 8559,
       "horas": 62.6,
@@ -1005,7 +1005,146 @@
      "visitas_shorts_90": 7629,
      "analytics": true
     },
-    "publicaciones": []
+    "publicaciones": [
+     {
+      "plataforma": "youtube",
+      "fecha": "2027-01-01T19:00:26+00:00",
+      "titulo": "Reto #28 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RIyGBgn7UPI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2027-01-01T12:00:32+00:00",
+      "titulo": "Reto #27 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/Y_YFR7vEvTw",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-31T19:00:04+00:00",
+      "titulo": "Reto #26 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/4-ZIkNQoWrk",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-31T12:00:31+00:00",
+      "titulo": "Reto #25 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/5JKggV5eMko",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-30T19:00:08+00:00",
+      "titulo": "Reto #24 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/rkF5Jenkf8I",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-30T12:00:36+00:00",
+      "titulo": "Reto #23 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/E942atRa9zI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T19:00:00+00:00",
+      "titulo": "Reto #22 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/NeQ-f4sQqkI",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-29T12:00:33+00:00",
+      "titulo": "Reto #21 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/PyjsvFiL4ww",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T19:00:00+00:00",
+      "titulo": "Reto #20 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/g7xtP81E5E0",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-28T12:00:02+00:00",
+      "titulo": "Reto #19 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/5CY8-XeWJwk",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T19:00:22+00:00",
+      "titulo": "Reto #18 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/DvgD_cH7A_Y",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T16:00:16+00:00",
+      "titulo": "Encuentra el Diferente 🥂 Especial Año Nuevo | Fácil, Medio, Difícil, IMPOSIBLE | Quiz de Emojis",
+      "enlace": "https://www.youtube.com/watch?v=rnUl3rEr0FM",
+      "tipo": "vídeo",
+      "visitas": 0,
+      "me_gusta": 0,
+      "visionado_medio_s": 0,
+      "porcentaje_visto": 0,
+      "horas": 0.0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-27T12:00:15+00:00",
+      "titulo": "Reto #17 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/RpWGkbZbbqo",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T19:00:30+00:00",
+      "titulo": "Reto #16 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/QQt5ZtpC17E",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     },
+     {
+      "plataforma": "youtube",
+      "fecha": "2026-12-26T12:00:35+00:00",
+      "titulo": "Reto #15 👀 ¿Encuentras el emoji distinto en 5 segundos?",
+      "enlace": "https://www.youtube.com/shorts/kh9JPPq3FgU",
+      "tipo": "short",
+      "visitas": 0,
+      "me_gusta": 0
+     }
+    ]
    },
    "tiktok": null
   },
@@ -1024,7 +1163,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2027-01-02T02:57:00+00:00"
+     "actualizado": "2027-01-02T04:23:00+00:00"
     },
     "publicaciones": [
      {
@@ -1034,12 +1173,12 @@
       "enlace": "https://www.instagram.com/reel/DhprmB0h1SP/",
       "tipo": "reel",
       "visitas": 12,
-      "alcance": 11,
+      "alcance": 12,
       "me_gusta": 0,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 0,
-      "visionado_medio_s": 5.8
+      "visionado_medio_s": 5.5
      },
      {
       "plataforma": "instagram",
@@ -1238,12 +1377,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 44 h. ¿Se ha parado el repo?"
-  },
-  {
-   "nivel": "serio",
-   "cuenta": "Reto en 5",
-   "texto": "YouTube: no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
+   "texto": "Instagram: las estadísticas tienen 45 h. ¿Se ha parado el repo?"
   },
   {
    "nivel": "serio",
