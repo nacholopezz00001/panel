@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T05:20+00:00",
+ "generado": "2027-01-02T06:15+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2027-01-02T04:38:00+00:00"
+     "actualizado": "2027-01-02T06:13:00+00:00"
     },
     "publicaciones": [
      {
@@ -1238,7 +1238,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 46 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 47 h. ¿Se ha parado el repo?"
   },
   {
    "nivel": "serio",
