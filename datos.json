@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T08:23+00:00",
+ "generado": "2027-01-02T09:16+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2027-01-02T08:00:00+00:00"
+     "actualizado": "2027-01-02T09:15:00+00:00"
     },
     "publicaciones": [
      {
@@ -1163,7 +1163,7 @@
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.8,
-     "actualizado": "2027-01-02T07:33:00+00:00"
+     "actualizado": "2027-01-02T08:59:00+00:00"
     },
     "publicaciones": [
      {
@@ -1342,9 +1342,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9507,
+     "visitas_recientes": 9581,
      "videos_recientes": 12,
-     "visitas_7d": 3944,
+     "visitas_7d": 4018,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1375,8 +1375,8 @@
       "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
       "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
       "tipo": "short",
-      "visitas": 928,
-      "me_gusta": 7
+      "visitas": 1002,
+      "me_gusta": 10
      },
      {
       "plataforma": "youtube",
@@ -1516,7 +1516,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 49 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 50 h. ¿Se ha parado el repo?"
   }
  ]
 }
