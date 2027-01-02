@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T00:07+00:00",
+ "generado": "2027-01-02T01:38+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -594,12 +594,12 @@
      "enlace": "https://www.instagram.com/reto_en5/",
      "seguidores": 2,
      "publicaciones": 27,
-     "visitas_total": 5873,
-     "visitas_7d": 1772,
+     "visitas_total": 5874,
+     "visitas_7d": 1773,
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2027-01-01T23:19:00+00:00"
+     "actualizado": "2027-01-02T01:36:00+00:00"
     },
     "publicaciones": [
      {
@@ -650,13 +650,13 @@
       "titulo": "Reto #24 👀 ¿Cuántos encontraste en 5 segundos?",
       "enlace": "https://www.instagram.com/reel/DhnQLvuvhvZ/",
       "tipo": "reel",
-      "visitas": 147,
-      "alcance": 110,
+      "visitas": 148,
+      "alcance": 111,
       "me_gusta": 5,
       "comentarios": 1,
       "compartidos": 0,
       "guardados": 1,
-      "visionado_medio_s": 10.9
+      "visionado_medio_s": 10.8
      },
      {
       "plataforma": "instagram",
@@ -875,7 +875,7 @@
       "enlace": "https://www.instagram.com/reel/DhSiVrtNqjq/",
       "tipo": "reel",
       "visitas": 139,
-      "alcance": 108,
+      "alcance": 109,
       "me_gusta": 4,
       "comentarios": 1,
       "compartidos": 0,
@@ -1158,12 +1158,12 @@
      "enlace": "https://www.instagram.com/parecementira5/",
      "seguidores": 0,
      "publicaciones": 12,
-     "visitas_total": 640,
-     "visitas_7d": 420,
+     "visitas_total": 642,
+     "visitas_7d": 422,
      "publicados_7d": 7,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.9,
-     "actualizado": "2027-01-01T23:20:00+00:00"
+     "actualizado": "2027-01-02T01:12:00+00:00"
     },
     "publicaciones": [
      {
@@ -1172,7 +1172,7 @@
       "titulo": "La gran inundación de melaza de Boston, 15 de enero de 1919,",
       "enlace": "https://www.instagram.com/reel/DhprmB0h1SP/",
       "tipo": "reel",
-      "visitas": 9,
+      "visitas": 11,
       "alcance": 9,
       "me_gusta": 0,
       "comentarios": 1,
@@ -1342,9 +1342,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9476,
+     "visitas_recientes": 9473,
      "videos_recientes": 12,
-     "visitas_7d": 3914,
+     "visitas_7d": 3911,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1356,7 +1356,7 @@
       "sus_perdidos": 3
      },
      "horas_largos_365": 0.0,
-     "visitas_shorts_90": 8343,
+     "visitas_shorts_90": 8342,
      "analytics": true
     },
     "publicaciones": [
@@ -1366,7 +1366,7 @@
       "titulo": "Una ola de MELAZA arrasó Boston 🍯 #shorts",
       "enlace": "https://www.youtube.com/shorts/M7Kvbm2_Qmo",
       "tipo": "short",
-      "visitas": 49,
+      "visitas": 45,
       "me_gusta": 1
      },
      {
@@ -1420,7 +1420,7 @@
       "titulo": "Una barra de hierro le atravesó la CABEZA 😳 #shorts",
       "enlace": "https://www.youtube.com/shorts/XqSrJp8nt5E",
       "tipo": "short",
-      "visitas": 1312,
+      "visitas": 1313,
       "me_gusta": 13,
       "visionado_medio_s": 24,
       "porcentaje_visto": 54.8,
@@ -1516,7 +1516,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 41 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 43 h. ¿Se ha parado el repo?"
   }
  ]
 }
