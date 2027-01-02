@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T10:11+00:00",
+ "generado": "2027-01-02T11:08+00:00",
  "cuentas": [
   {
    "id": "menteenclaro",
@@ -599,7 +599,7 @@
      "publicados_7d": 14,
      "compartidos_7d": 0,
      "visionado_medio_s": 10.3,
-     "actualizado": "2027-01-02T09:15:00+00:00"
+     "actualizado": "2027-01-02T10:21:00+00:00"
     },
     "publicaciones": [
      {
@@ -1342,9 +1342,9 @@
      "enlace": "https://www.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "studio": "https://studio.youtube.com/channel/UC8Dx4HDwrrPEuQH2V8xfYpQ",
      "suscriptores": 8,
-     "visitas_recientes": 9612,
+     "visitas_recientes": 9642,
      "videos_recientes": 12,
-     "visitas_7d": 4049,
+     "visitas_7d": 4079,
      "publicados_7d": 7,
      "largos": 0,
      "a28": {
@@ -1366,7 +1366,7 @@
       "titulo": "Una ola de MELAZA arrasó Boston 🍯 #shorts",
       "enlace": "https://www.youtube.com/shorts/M7Kvbm2_Qmo",
       "tipo": "short",
-      "visitas": 77,
+      "visitas": 78,
       "me_gusta": 1
      },
      {
@@ -1375,7 +1375,7 @@
       "titulo": "Australia PERDIÓ una guerra contra los emús 🐦 #shorts",
       "enlace": "https://www.youtube.com/shorts/-ZwBcs68I5I",
       "tipo": "short",
-      "visitas": 1033,
+      "visitas": 1062,
       "me_gusta": 10
      },
      {
@@ -1516,7 +1516,7 @@
   {
    "nivel": "aviso",
    "cuenta": "Mente en Claro",
-   "texto": "Instagram: las estadísticas tienen 51 h. ¿Se ha parado el repo?"
+   "texto": "Instagram: las estadísticas tienen 52 h. ¿Se ha parado el repo?"
   }
  ]
 }
